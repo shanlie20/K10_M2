@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Tanya Jawab Hak Cipta Foto</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 820px; margin: 0 auto; padding: 16px; background: #f5f5f4; color: #1c1917; }
+  h1 { font-size: 20px; }
+  #percakapan { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+  .gelembung { padding: 12px 14px; border-radius: 10px; background: #fff; border: 1px solid #d6d3d1; }
+  .pengguna { align-self: flex-end; background: #dbeafe; border-color: #bfdbfe; max-width: 85%; }
+  .label { font-size: 12px; font-weight: 600; color: #57534e; margin: 10px 0 4px; }
+  .jawaban { font-size: 16px; }
+  .abstain { display: inline-block; font-size: 12px; background: #fef3c7; border: 1px solid #fcd34d; border-radius: 6px; padding: 1px 8px; margin-bottom: 6px; }
+  .galat { background: #fee2e2; border-color: #fca5a5; }
+  .peringatan { font-size: 13px; color: #92400e; }
+  button.sitasi { font: inherit; font-size: 12px; margin: 2px 4px 2px 0; padding: 2px 8px; border: 1px solid #a8a29e; border-radius: 6px; background: #fafaf9; cursor: pointer; }
+  button.sitasi.terbuka { background: #e7e5e4; }
+  .lencana { font-size: 12px; background: #dcfce7; border: 1px solid #86efac; border-radius: 6px; padding: 1px 6px; margin-left: 4px; }
+  .isi-chunk { white-space: pre-wrap; font-size: 13px; background: #fafaf9; border-left: 3px solid #a8a29e; padding: 8px 10px; margin: 4px 0; }
+  ol { margin: 4px 0; padding-left: 22px; }
+  form { display: flex; gap: 8px; flex-wrap: wrap; }
+  input[type=text] { flex: 1; min-width: 240px; padding: 10px; font-size: 15px; border: 1px solid #a8a29e; border-radius: 8px; }
+  #kirim { padding: 10px 18px; font-size: 15px; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; cursor: pointer; }
+  #kirim:disabled { background: #93c5fd; cursor: wait; }
+  label.opsi { font-size: 13px; display: flex; align-items: center; gap: 4px; width: 100%; }
+</style>
+</head>
+<body>
+<h1>Tanya Jawab Hak Cipta Foto</h1>
+<div id="percakapan"></div>
+<form id="form">
+  <input type="text" id="pertanyaan" placeholder="Tulis pertanyaan..." autocomplete="off" required>
+  <button type="submit" id="kirim">Kirim</button>
+  <label class="opsi"><input type="checkbox" id="tanpa"> Tanpa retrieval (Qwen menjawab tanpa korpus)</label>
+</form>
+<script>
+const percakapan = document.getElementById("percakapan");
+const form = document.getElementById("form");
+const kolom = document.getElementById("pertanyaan");
+const tombol = document.getElementById("kirim");
+
+function el(tag, kelas, teks) {
+  const e = document.createElement(tag);
+  if (kelas) e.className = kelas;
+  if (teks !== undefined) e.textContent = teks;
+  return e;
+}
+
+// Semua teks dari server dimasukkan lewat textContent agar isi chunk tidak dijalankan sebagai HTML.
+function tombolSitasi(id, chunk, wadahIsi) {
+  const b = el("button", "sitasi", id);
+  b.type = "button";
+  b.onclick = () => {
+    const sudah = wadahIsi.querySelector('[data-id="' + id + '"]');
+    if (sudah) { sudah.remove(); b.classList.remove("terbuka"); return; }
+    const isi = el("div", "isi-chunk", id + ": " + (chunk[id] || "(isi chunk tidak tersedia)"));
+    isi.dataset.id = id;
+    wadahIsi.appendChild(isi);
+    b.classList.add("terbuka");
+  };
+  return b;
+}
+
+function baris(judul, anak) {
+  const w = document.createElement("div");
+  w.appendChild(el("div", "label", judul));
+  anak.forEach(a => w.appendChild(a));
+  return w;
+}
+
+function tampilkanJawaban(data) {
+  const k = data.keluaran;
+  const g = el("div", "gelembung");
+  if (k.abstain) g.appendChild(el("div", "abstain", "Sistem menolak menjawab (bukti tidak cukup)"));
+  g.appendChild(el("div", "jawaban", k.jawaban));
+  const wadahIsi = document.createElement("div");
+
+  if (k.sitasi && k.sitasi.length) {
+    g.appendChild(baris("Sitasi (klik untuk membuka isi chunk)", k.sitasi.map(i => tombolSitasi(i, data.chunk, wadahIsi))));
+  }
+  if (k.langkah_penalaran && k.langkah_penalaran.length) {
+    const ol = document.createElement("ol");
+    k.langkah_penalaran.forEach(l => {
+      const li = document.createElement("li");
+      li.appendChild(el("span", "", l.klaim + " "));
+      (l.sitasi || []).forEach(i => li.appendChild(tombolSitasi(i, data.chunk, wadahIsi)));
+      if (l.aturan) li.appendChild(el("span", "lencana", l.aturan));
+      ol.appendChild(li);
+    });
+    g.appendChild(baris("Rantai penalaran", [ol]));
+  }
+  if (k.chunk_terambil && k.chunk_terambil.length) {
+    g.appendChild(baris("Chunk terambil", k.chunk_terambil.map(i => tombolSitasi(i, data.chunk, wadahIsi))));
+  }
+  g.appendChild(wadahIsi);
+  if (data.peringatan && data.peringatan.length) {
+    g.appendChild(el("div", "peringatan", "Peringatan format: " + data.peringatan.join("; ")));
+  }
+  percakapan.appendChild(g);
+}
+
+form.onsubmit = async (e) => {
+  e.preventDefault();
+  const pertanyaan = kolom.value.trim();
+  if (!pertanyaan) return;
+  percakapan.appendChild(el("div", "gelembung pengguna", pertanyaan));
+  kolom.value = "";
+  tombol.disabled = true;
+  tombol.textContent = "Menunggu...";
+  try {
+    const r = await fetch("/tanya", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ pertanyaan, tanpa_retrieval: document.getElementById("tanpa").checked })
+    });
+    const data = await r.json();
+    if (!r.ok) percakapan.appendChild(el("div", "gelembung galat", "Galat: " + data.galat));
+    else tampilkanJawaban(data);
+  } catch (err) {
+    percakapan.appendChild(el("div", "gelembung galat", "Tidak dapat menghubungi server: " + err));
+  }
+  tombol.disabled = false;
+  tombol.textContent = "Kirim";
+  window.scrollTo(0, document.body.scrollHeight);
+};
+</script>
+</body>
+</html>

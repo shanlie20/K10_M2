@@ -1,5 +1,7 @@
 import config
+import generasi
 import llm
+import validator
 
 
 def ambil_chunk(pertanyaan, chunks, k=config.JUMLAH_CHUNK):
@@ -30,7 +32,9 @@ def buat_jawaban(pertanyaan, chunk_terambil):
 
     Prompt dan cara memastikan sitasi serta ID aturan valid ditentukan oleh kelompok.
     """
-    raise NotImplementedError("buat_jawaban belum diimplementasikan")
+    # Prompt dan pembacaan keluaran Qwen ada di generasi.py, pemeriksaan sitasi dan aturan di validator.py.
+    hasil = generasi.buat_jawaban_llm(pertanyaan, chunk_terambil)
+    return validator.validasi_dan_perbaiki(hasil, chunk_terambil)
 
 
 def jawab_tanpa_retrieval(pertanyaan):

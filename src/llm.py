@@ -49,7 +49,8 @@ def chat(pesan_sistem, pesan_pengguna, format_json=False):
         "options": {"temperature": config.TEMPERATURE},
     }
     if format_json:
-        payload["format"] = "json"
+        # format_json boleh berupa skema JSON (dict) agar keluaran dikunci ke bentuk dan nilai tertentu.
+        payload["format"] = format_json if isinstance(format_json, dict) else "json"
     data = _post("/api/chat", payload)
     return _buang_think(data["message"]["content"])
 

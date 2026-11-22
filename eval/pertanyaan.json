@@ -14,5 +14,37 @@
     "jawaban_benar": "abstain",
     "aturan_terkait": [],
     "sumber_terkait": []
+  },
+  {
+    "id": "Q20",
+    "jenis": "twist",
+    "pertanyaan": "Warta IFN memublikasikan sebuah ilustrasi karya mahasiswa di situs webnya tanpa mencantumkan nama pembuatnya. Apakah publikasi itu memenuhi kebijakan penggunaan foto dan ilustrasi Warta IFN?",
+    "jawaban_benar": "Tidak. Pasal K1 mewajibkan setiap foto atau ilustrasi yang dipublikasikan di Warta IFN mencantumkan nama pembuatnya, sehingga publikasi tanpa nama pembuat tidak memenuhi kebijakan.",
+    "aturan_terkait": ["R17"],
+    "sumber_terkait": ["S2", "S3"]
+  },
+  {
+    "id": "Q21",
+    "jenis": "twist",
+    "pertanyaan": "Warta IFN mengunggah foto kegiatan seminar di akun media sosial resminya tanpa nama fotografer. Apakah kewajiban mencantumkan nama pembuat menurut kebijakan Warta IFN juga berlaku di akun media sosial, atau hanya di situs web?",
+    "jawaban_benar": "Berlaku juga di akun media sosial. Kebijakan berlaku untuk foto dan ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN, sehingga unggahan tanpa nama fotografer tidak memenuhi Pasal K1.",
+    "aturan_terkait": ["R17"],
+    "sumber_terkait": ["S2", "S3"]
+  },
+  {
+    "id": "Q22",
+    "jenis": "twist",
+    "pertanyaan": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 10 September 2026. Sampai tanggal berapa lisensi itu berlaku menurut kebijakan Warta IFN?",
+    "jawaban_benar": "Sampai 10 September 2027. Pasal K2 menetapkan lisensi internal berlaku 12 bulan sejak tanggal pemberian.",
+    "aturan_terkait": ["R18"],
+    "sumber_terkait": ["S2", "S3"]
+  },
+  {
+    "id": "Q23",
+    "jenis": "twist",
+    "pertanyaan": "Lisensi internal atas sebuah foto diberikan kepada Warta IFN pada 15 Januari 2026. Warta IFN ingin memakai foto itu untuk publikasi pada 20 Februari 2027. Apakah lisensinya masih berlaku saat itu?",
+    "jawaban_benar": "Tidak. Lisensi internal berlaku 12 bulan sejak pemberian (Pasal K2), jadi berakhir pada 15 Januari 2027 dan sudah lewat pada 20 Februari 2027.",
+    "aturan_terkait": ["R18"],
+    "sumber_terkait": ["S2", "S3"]
   }
 ]
