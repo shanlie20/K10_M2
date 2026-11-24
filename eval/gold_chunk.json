@@ -1,0 +1,1371 @@
+{
+  "catatan": "Dibangun otomatis oleh src/gold_chunk.py dari data/chunks.jsonl. 'peta' memetakan Pasal, ayat, angka, bagian S2, dan aturan S3 ke ID chunk. 'aturan' memetakan tiap aturan Rn ke chunk aturannya dan ke chunk sumber yang dirujuk kolom Sumber. Jalankan ulang bila korpus berubah.",
+  "jumlah_chunk": 193,
+  "aturan": {
+    "R1": {
+      "chunk_aturan": "S3_c01",
+      "rujukan": "S1 Pasal 40 ayat (1) huruf k, l",
+      "chunk_rujukan": [
+        "S1_c069"
+      ]
+    },
+    "R2": {
+      "chunk_aturan": "S3_c02",
+      "rujukan": "S1 Pasal 40 ayat (1) huruf f",
+      "chunk_rujukan": [
+        "S1_c069"
+      ]
+    },
+    "R3": {
+      "chunk_aturan": "S3_c03",
+      "rujukan": "S1 Pasal 1 angka 10",
+      "chunk_rujukan": [
+        "S1_c010"
+      ]
+    },
+    "R4": {
+      "chunk_aturan": "S3_c04",
+      "rujukan": "S1 Pasal 41 huruf a, b",
+      "chunk_rujukan": [
+        "S1_c071"
+      ]
+    },
+    "R5": {
+      "chunk_aturan": "S3_c05",
+      "rujukan": "S1 Pasal 40 ayat (1) huruf n, ayat (2)",
+      "chunk_rujukan": [
+        "S1_c069",
+        "S1_c070"
+      ]
+    },
+    "R6": {
+      "chunk_aturan": "S3_c06",
+      "rujukan": "S1 Pasal 36",
+      "chunk_rujukan": [
+        "S1_c065"
+      ]
+    },
+    "R7": {
+      "chunk_aturan": "S3_c07",
+      "rujukan": "S1 Pasal 5 ayat (1) huruf a",
+      "chunk_rujukan": [
+        "S1_c032"
+      ]
+    },
+    "R8": {
+      "chunk_aturan": "S3_c08",
+      "rujukan": "S1 Pasal 9 ayat (1)",
+      "chunk_rujukan": [
+        "S1_c037"
+      ]
+    },
+    "R9": {
+      "chunk_aturan": "S3_c09",
+      "rujukan": "S1 Pasal 59 ayat (1) huruf a, b",
+      "chunk_rujukan": [
+        "S1_c091"
+      ]
+    },
+    "R10": {
+      "chunk_aturan": "S3_c10",
+      "rujukan": "S1 Pasal 1 angka 24",
+      "chunk_rujukan": [
+        "S1_c024"
+      ]
+    },
+    "R11": {
+      "chunk_aturan": "S3_c11",
+      "rujukan": "S1 Pasal 9 ayat (2)",
+      "chunk_rujukan": [
+        "S1_c037"
+      ]
+    },
+    "R12": {
+      "chunk_aturan": "S3_c12",
+      "rujukan": "S1 Pasal 80 ayat (1)",
+      "chunk_rujukan": [
+        "S1_c112"
+      ]
+    },
+    "R13": {
+      "chunk_aturan": "S3_c13",
+      "rujukan": "S1 Pasal 12 ayat (1)",
+      "chunk_rujukan": [
+        "S1_c040"
+      ]
+    },
+    "R14": {
+      "chunk_aturan": "S3_c14",
+      "rujukan": "S1 Pasal 12 ayat (2)",
+      "chunk_rujukan": [
+        "S1_c040"
+      ]
+    },
+    "R15": {
+      "chunk_aturan": "S3_c15",
+      "rujukan": "S1 Pasal 44 ayat (1) huruf a",
+      "chunk_rujukan": [
+        "S1_c074"
+      ]
+    },
+    "R16": {
+      "chunk_aturan": "S3_c16",
+      "rujukan": "S1 Pasal 7 ayat (2), (3)",
+      "chunk_rujukan": [
+        "S1_c035"
+      ]
+    },
+    "R17": {
+      "chunk_aturan": "S3_c17",
+      "rujukan": "S2 Pasal K1",
+      "chunk_rujukan": [
+        "S2_c02"
+      ]
+    },
+    "R18": {
+      "chunk_aturan": "S3_c18",
+      "rujukan": "S2 Pasal K2",
+      "chunk_rujukan": [
+        "S2_c03"
+      ]
+    }
+  },
+  "peta": {
+    "S1 Pasal 1": [
+      "S1_c001",
+      "S1_c002",
+      "S1_c003",
+      "S1_c004",
+      "S1_c005",
+      "S1_c006",
+      "S1_c007",
+      "S1_c008",
+      "S1_c009",
+      "S1_c010",
+      "S1_c011",
+      "S1_c012",
+      "S1_c013",
+      "S1_c014",
+      "S1_c015",
+      "S1_c016",
+      "S1_c017",
+      "S1_c018",
+      "S1_c019",
+      "S1_c020",
+      "S1_c021",
+      "S1_c022",
+      "S1_c023",
+      "S1_c024",
+      "S1_c025",
+      "S1_c026",
+      "S1_c027",
+      "S1_c028"
+    ],
+    "S1 Pasal 1 angka 1": [
+      "S1_c001"
+    ],
+    "S1 Pasal 1 angka 2": [
+      "S1_c002"
+    ],
+    "S1 Pasal 1 angka 3": [
+      "S1_c003"
+    ],
+    "S1 Pasal 1 angka 4": [
+      "S1_c004"
+    ],
+    "S1 Pasal 1 angka 5": [
+      "S1_c005"
+    ],
+    "S1 Pasal 1 angka 6": [
+      "S1_c006"
+    ],
+    "S1 Pasal 1 angka 7": [
+      "S1_c007"
+    ],
+    "S1 Pasal 1 angka 8": [
+      "S1_c008"
+    ],
+    "S1 Pasal 1 angka 9": [
+      "S1_c009"
+    ],
+    "S1 Pasal 1 angka 10": [
+      "S1_c010"
+    ],
+    "S1 Pasal 1 angka 11": [
+      "S1_c011"
+    ],
+    "S1 Pasal 1 angka 12": [
+      "S1_c012"
+    ],
+    "S1 Pasal 1 angka 13": [
+      "S1_c013"
+    ],
+    "S1 Pasal 1 angka 14": [
+      "S1_c014"
+    ],
+    "S1 Pasal 1 angka 15": [
+      "S1_c015"
+    ],
+    "S1 Pasal 1 angka 16": [
+      "S1_c016"
+    ],
+    "S1 Pasal 1 angka 17": [
+      "S1_c017"
+    ],
+    "S1 Pasal 1 angka 18": [
+      "S1_c018"
+    ],
+    "S1 Pasal 1 angka 19": [
+      "S1_c019"
+    ],
+    "S1 Pasal 1 angka 20": [
+      "S1_c020"
+    ],
+    "S1 Pasal 1 angka 21": [
+      "S1_c021"
+    ],
+    "S1 Pasal 1 angka 22": [
+      "S1_c022"
+    ],
+    "S1 Pasal 1 angka 23": [
+      "S1_c023"
+    ],
+    "S1 Pasal 1 angka 24": [
+      "S1_c024"
+    ],
+    "S1 Pasal 1 angka 25": [
+      "S1_c025"
+    ],
+    "S1 Pasal 1 angka 26": [
+      "S1_c026"
+    ],
+    "S1 Pasal 1 angka 27": [
+      "S1_c027"
+    ],
+    "S1 Pasal 1 angka 28": [
+      "S1_c028"
+    ],
+    "S1 Pasal 2": [
+      "S1_c029"
+    ],
+    "S1 Pasal 3": [
+      "S1_c030"
+    ],
+    "S1 Pasal 4": [
+      "S1_c031"
+    ],
+    "S1 Pasal 5": [
+      "S1_c032",
+      "S1_c033"
+    ],
+    "S1 Pasal 5 ayat (1)": [
+      "S1_c032"
+    ],
+    "S1 Pasal 5 ayat (2)": [
+      "S1_c032"
+    ],
+    "S1 Pasal 5 ayat (3)": [
+      "S1_c033"
+    ],
+    "S1 Pasal 6": [
+      "S1_c034"
+    ],
+    "S1 Pasal 7": [
+      "S1_c035"
+    ],
+    "S1 Pasal 7 ayat (1)": [
+      "S1_c035"
+    ],
+    "S1 Pasal 7 ayat (2)": [
+      "S1_c035"
+    ],
+    "S1 Pasal 7 ayat (3)": [
+      "S1_c035"
+    ],
+    "S1 Pasal 8": [
+      "S1_c036"
+    ],
+    "S1 Pasal 9": [
+      "S1_c037"
+    ],
+    "S1 Pasal 9 ayat (1)": [
+      "S1_c037"
+    ],
+    "S1 Pasal 9 ayat (2)": [
+      "S1_c037"
+    ],
+    "S1 Pasal 9 ayat (3)": [
+      "S1_c037"
+    ],
+    "S1 Pasal 10": [
+      "S1_c038"
+    ],
+    "S1 Pasal 11": [
+      "S1_c039"
+    ],
+    "S1 Pasal 11 ayat (1)": [
+      "S1_c039"
+    ],
+    "S1 Pasal 11 ayat (2)": [
+      "S1_c039"
+    ],
+    "S1 Pasal 12": [
+      "S1_c040"
+    ],
+    "S1 Pasal 12 ayat (1)": [
+      "S1_c040"
+    ],
+    "S1 Pasal 12 ayat (2)": [
+      "S1_c040"
+    ],
+    "S1 Pasal 13": [
+      "S1_c041"
+    ],
+    "S1 Pasal 14": [
+      "S1_c042"
+    ],
+    "S1 Pasal 15": [
+      "S1_c043"
+    ],
+    "S1 Pasal 15 ayat (1)": [
+      "S1_c043"
+    ],
+    "S1 Pasal 15 ayat (2)": [
+      "S1_c043"
+    ],
+    "S1 Pasal 16": [
+      "S1_c044"
+    ],
+    "S1 Pasal 16 ayat (1)": [
+      "S1_c044"
+    ],
+    "S1 Pasal 16 ayat (2)": [
+      "S1_c044"
+    ],
+    "S1 Pasal 16 ayat (3)": [
+      "S1_c044"
+    ],
+    "S1 Pasal 16 ayat (4)": [
+      "S1_c044"
+    ],
+    "S1 Pasal 17": [
+      "S1_c045"
+    ],
+    "S1 Pasal 17 ayat (1)": [
+      "S1_c045"
+    ],
+    "S1 Pasal 17 ayat (2)": [
+      "S1_c045"
+    ],
+    "S1 Pasal 18": [
+      "S1_c046"
+    ],
+    "S1 Pasal 19": [
+      "S1_c047"
+    ],
+    "S1 Pasal 19 ayat (1)": [
+      "S1_c047"
+    ],
+    "S1 Pasal 19 ayat (2)": [
+      "S1_c047"
+    ],
+    "S1 Pasal 20": [
+      "S1_c048"
+    ],
+    "S1 Pasal 21": [
+      "S1_c049"
+    ],
+    "S1 Pasal 22": [
+      "S1_c050"
+    ],
+    "S1 Pasal 23": [
+      "S1_c051",
+      "S1_c052"
+    ],
+    "S1 Pasal 23 ayat (1)": [
+      "S1_c051"
+    ],
+    "S1 Pasal 23 ayat (2)": [
+      "S1_c051"
+    ],
+    "S1 Pasal 23 ayat (3)": [
+      "S1_c051"
+    ],
+    "S1 Pasal 23 ayat (4)": [
+      "S1_c052"
+    ],
+    "S1 Pasal 23 ayat (5)": [
+      "S1_c052"
+    ],
+    "S1 Pasal 24": [
+      "S1_c053"
+    ],
+    "S1 Pasal 24 ayat (1)": [
+      "S1_c053"
+    ],
+    "S1 Pasal 24 ayat (2)": [
+      "S1_c053"
+    ],
+    "S1 Pasal 24 ayat (3)": [
+      "S1_c053"
+    ],
+    "S1 Pasal 24 ayat (4)": [
+      "S1_c053"
+    ],
+    "S1 Pasal 25": [
+      "S1_c054"
+    ],
+    "S1 Pasal 25 ayat (1)": [
+      "S1_c054"
+    ],
+    "S1 Pasal 25 ayat (2)": [
+      "S1_c054"
+    ],
+    "S1 Pasal 25 ayat (3)": [
+      "S1_c054"
+    ],
+    "S1 Pasal 26": [
+      "S1_c055"
+    ],
+    "S1 Pasal 27": [
+      "S1_c056"
+    ],
+    "S1 Pasal 27 ayat (1)": [
+      "S1_c056"
+    ],
+    "S1 Pasal 27 ayat (2)": [
+      "S1_c056"
+    ],
+    "S1 Pasal 27 ayat (3)": [
+      "S1_c056"
+    ],
+    "S1 Pasal 28": [
+      "S1_c057"
+    ],
+    "S1 Pasal 29": [
+      "S1_c058"
+    ],
+    "S1 Pasal 30": [
+      "S1_c059"
+    ],
+    "S1 Pasal 31": [
+      "S1_c060"
+    ],
+    "S1 Pasal 32": [
+      "S1_c061"
+    ],
+    "S1 Pasal 33": [
+      "S1_c062"
+    ],
+    "S1 Pasal 33 ayat (1)": [
+      "S1_c062"
+    ],
+    "S1 Pasal 33 ayat (2)": [
+      "S1_c062"
+    ],
+    "S1 Pasal 34": [
+      "S1_c063"
+    ],
+    "S1 Pasal 35": [
+      "S1_c064"
+    ],
+    "S1 Pasal 35 ayat (1)": [
+      "S1_c064"
+    ],
+    "S1 Pasal 35 ayat (2)": [
+      "S1_c064"
+    ],
+    "S1 Pasal 35 ayat (3)": [
+      "S1_c064"
+    ],
+    "S1 Pasal 36": [
+      "S1_c065"
+    ],
+    "S1 Pasal 37": [
+      "S1_c066"
+    ],
+    "S1 Pasal 38": [
+      "S1_c067"
+    ],
+    "S1 Pasal 38 ayat (1)": [
+      "S1_c067"
+    ],
+    "S1 Pasal 38 ayat (2)": [
+      "S1_c067"
+    ],
+    "S1 Pasal 38 ayat (3)": [
+      "S1_c067"
+    ],
+    "S1 Pasal 38 ayat (4)": [
+      "S1_c067"
+    ],
+    "S1 Pasal 39": [
+      "S1_c068"
+    ],
+    "S1 Pasal 39 ayat (1)": [
+      "S1_c068"
+    ],
+    "S1 Pasal 39 ayat (2)": [
+      "S1_c068"
+    ],
+    "S1 Pasal 39 ayat (3)": [
+      "S1_c068"
+    ],
+    "S1 Pasal 39 ayat (4)": [
+      "S1_c068"
+    ],
+    "S1 Pasal 39 ayat (5)": [
+      "S1_c068"
+    ],
+    "S1 Pasal 40": [
+      "S1_c069",
+      "S1_c070"
+    ],
+    "S1 Pasal 40 ayat (1)": [
+      "S1_c069"
+    ],
+    "S1 Pasal 40 ayat (2)": [
+      "S1_c070"
+    ],
+    "S1 Pasal 40 ayat (3)": [
+      "S1_c070"
+    ],
+    "S1 Pasal 41": [
+      "S1_c071"
+    ],
+    "S1 Pasal 42": [
+      "S1_c072"
+    ],
+    "S1 Pasal 43": [
+      "S1_c073"
+    ],
+    "S1 Pasal 44": [
+      "S1_c074",
+      "S1_c075"
+    ],
+    "S1 Pasal 44 ayat (1)": [
+      "S1_c074"
+    ],
+    "S1 Pasal 44 ayat (2)": [
+      "S1_c075"
+    ],
+    "S1 Pasal 44 ayat (3)": [
+      "S1_c075"
+    ],
+    "S1 Pasal 44 ayat (4)": [
+      "S1_c075"
+    ],
+    "S1 Pasal 45": [
+      "S1_c076"
+    ],
+    "S1 Pasal 45 ayat (1)": [
+      "S1_c076"
+    ],
+    "S1 Pasal 45 ayat (2)": [
+      "S1_c076"
+    ],
+    "S1 Pasal 46": [
+      "S1_c077"
+    ],
+    "S1 Pasal 46 ayat (1)": [
+      "S1_c077"
+    ],
+    "S1 Pasal 46 ayat (2)": [
+      "S1_c077"
+    ],
+    "S1 Pasal 47": [
+      "S1_c078"
+    ],
+    "S1 Pasal 48": [
+      "S1_c079"
+    ],
+    "S1 Pasal 49": [
+      "S1_c080"
+    ],
+    "S1 Pasal 49 ayat (1)": [
+      "S1_c080"
+    ],
+    "S1 Pasal 49 ayat (2)": [
+      "S1_c080"
+    ],
+    "S1 Pasal 49 ayat (3)": [
+      "S1_c080"
+    ],
+    "S1 Pasal 49 ayat (4)": [
+      "S1_c080"
+    ],
+    "S1 Pasal 50": [
+      "S1_c081"
+    ],
+    "S1 Pasal 51": [
+      "S1_c082"
+    ],
+    "S1 Pasal 51 ayat (1)": [
+      "S1_c082"
+    ],
+    "S1 Pasal 51 ayat (2)": [
+      "S1_c082"
+    ],
+    "S1 Pasal 52": [
+      "S1_c083"
+    ],
+    "S1 Pasal 53": [
+      "S1_c084"
+    ],
+    "S1 Pasal 53 ayat (1)": [
+      "S1_c084"
+    ],
+    "S1 Pasal 53 ayat (2)": [
+      "S1_c084"
+    ],
+    "S1 Pasal 54": [
+      "S1_c085"
+    ],
+    "S1 Pasal 55": [
+      "S1_c086"
+    ],
+    "S1 Pasal 55 ayat (1)": [
+      "S1_c086"
+    ],
+    "S1 Pasal 55 ayat (2)": [
+      "S1_c086"
+    ],
+    "S1 Pasal 55 ayat (3)": [
+      "S1_c086"
+    ],
+    "S1 Pasal 55 ayat (4)": [
+      "S1_c086"
+    ],
+    "S1 Pasal 56": [
+      "S1_c087"
+    ],
+    "S1 Pasal 56 ayat (1)": [
+      "S1_c087"
+    ],
+    "S1 Pasal 56 ayat (2)": [
+      "S1_c087"
+    ],
+    "S1 Pasal 57": [
+      "S1_c088"
+    ],
+    "S1 Pasal 57 ayat (1)": [
+      "S1_c088"
+    ],
+    "S1 Pasal 57 ayat (2)": [
+      "S1_c088"
+    ],
+    "S1 Pasal 58": [
+      "S1_c089",
+      "S1_c090"
+    ],
+    "S1 Pasal 58 ayat (1)": [
+      "S1_c089"
+    ],
+    "S1 Pasal 58 ayat (2)": [
+      "S1_c089"
+    ],
+    "S1 Pasal 58 ayat (3)": [
+      "S1_c090"
+    ],
+    "S1 Pasal 59": [
+      "S1_c091"
+    ],
+    "S1 Pasal 59 ayat (1)": [
+      "S1_c091"
+    ],
+    "S1 Pasal 59 ayat (2)": [
+      "S1_c091"
+    ],
+    "S1 Pasal 60": [
+      "S1_c092"
+    ],
+    "S1 Pasal 60 ayat (1)": [
+      "S1_c092"
+    ],
+    "S1 Pasal 60 ayat (2)": [
+      "S1_c092"
+    ],
+    "S1 Pasal 60 ayat (3)": [
+      "S1_c092"
+    ],
+    "S1 Pasal 61": [
+      "S1_c093"
+    ],
+    "S1 Pasal 61 ayat (1)": [
+      "S1_c093"
+    ],
+    "S1 Pasal 61 ayat (2)": [
+      "S1_c093"
+    ],
+    "S1 Pasal 62": [
+      "S1_c094"
+    ],
+    "S1 Pasal 63": [
+      "S1_c095"
+    ],
+    "S1 Pasal 63 ayat (1)": [
+      "S1_c095"
+    ],
+    "S1 Pasal 63 ayat (2)": [
+      "S1_c095"
+    ],
+    "S1 Pasal 64": [
+      "S1_c096"
+    ],
+    "S1 Pasal 64 ayat (1)": [
+      "S1_c096"
+    ],
+    "S1 Pasal 64 ayat (2)": [
+      "S1_c096"
+    ],
+    "S1 Pasal 65": [
+      "S1_c097"
+    ],
+    "S1 Pasal 66": [
+      "S1_c098"
+    ],
+    "S1 Pasal 66 ayat (1)": [
+      "S1_c098"
+    ],
+    "S1 Pasal 66 ayat (2)": [
+      "S1_c098"
+    ],
+    "S1 Pasal 67": [
+      "S1_c099"
+    ],
+    "S1 Pasal 67 ayat (1)": [
+      "S1_c099"
+    ],
+    "S1 Pasal 67 ayat (2)": [
+      "S1_c099"
+    ],
+    "S1 Pasal 67 ayat (3)": [
+      "S1_c099"
+    ],
+    "S1 Pasal 68": [
+      "S1_c100"
+    ],
+    "S1 Pasal 68 ayat (1)": [
+      "S1_c100"
+    ],
+    "S1 Pasal 68 ayat (2)": [
+      "S1_c100"
+    ],
+    "S1 Pasal 68 ayat (3)": [
+      "S1_c100"
+    ],
+    "S1 Pasal 68 ayat (4)": [
+      "S1_c100"
+    ],
+    "S1 Pasal 69": [
+      "S1_c101"
+    ],
+    "S1 Pasal 69 ayat (1)": [
+      "S1_c101"
+    ],
+    "S1 Pasal 69 ayat (2)": [
+      "S1_c101"
+    ],
+    "S1 Pasal 69 ayat (3)": [
+      "S1_c101"
+    ],
+    "S1 Pasal 69 ayat (4)": [
+      "S1_c101"
+    ],
+    "S1 Pasal 70": [
+      "S1_c102"
+    ],
+    "S1 Pasal 71": [
+      "S1_c103"
+    ],
+    "S1 Pasal 71 ayat (1)": [
+      "S1_c103"
+    ],
+    "S1 Pasal 71 ayat (2)": [
+      "S1_c103"
+    ],
+    "S1 Pasal 72": [
+      "S1_c104"
+    ],
+    "S1 Pasal 73": [
+      "S1_c105"
+    ],
+    "S1 Pasal 74": [
+      "S1_c106"
+    ],
+    "S1 Pasal 74 ayat (1)": [
+      "S1_c106"
+    ],
+    "S1 Pasal 74 ayat (2)": [
+      "S1_c106"
+    ],
+    "S1 Pasal 75": [
+      "S1_c107"
+    ],
+    "S1 Pasal 76": [
+      "S1_c108"
+    ],
+    "S1 Pasal 76 ayat (1)": [
+      "S1_c108"
+    ],
+    "S1 Pasal 76 ayat (2)": [
+      "S1_c108"
+    ],
+    "S1 Pasal 76 ayat (3)": [
+      "S1_c108"
+    ],
+    "S1 Pasal 77": [
+      "S1_c109"
+    ],
+    "S1 Pasal 78": [
+      "S1_c110"
+    ],
+    "S1 Pasal 78 ayat (1)": [
+      "S1_c110"
+    ],
+    "S1 Pasal 78 ayat (2)": [
+      "S1_c110"
+    ],
+    "S1 Pasal 79": [
+      "S1_c111"
+    ],
+    "S1 Pasal 80": [
+      "S1_c112",
+      "S1_c113"
+    ],
+    "S1 Pasal 80 ayat (1)": [
+      "S1_c112"
+    ],
+    "S1 Pasal 80 ayat (2)": [
+      "S1_c112"
+    ],
+    "S1 Pasal 80 ayat (3)": [
+      "S1_c112"
+    ],
+    "S1 Pasal 80 ayat (4)": [
+      "S1_c112"
+    ],
+    "S1 Pasal 80 ayat (5)": [
+      "S1_c113"
+    ],
+    "S1 Pasal 81": [
+      "S1_c114"
+    ],
+    "S1 Pasal 82": [
+      "S1_c115"
+    ],
+    "S1 Pasal 82 ayat (1)": [
+      "S1_c115"
+    ],
+    "S1 Pasal 82 ayat (2)": [
+      "S1_c115"
+    ],
+    "S1 Pasal 82 ayat (3)": [
+      "S1_c115"
+    ],
+    "S1 Pasal 83": [
+      "S1_c116"
+    ],
+    "S1 Pasal 83 ayat (1)": [
+      "S1_c116"
+    ],
+    "S1 Pasal 83 ayat (2)": [
+      "S1_c116"
+    ],
+    "S1 Pasal 83 ayat (3)": [
+      "S1_c116"
+    ],
+    "S1 Pasal 83 ayat (4)": [
+      "S1_c116"
+    ],
+    "S1 Pasal 84": [
+      "S1_c117"
+    ],
+    "S1 Pasal 85": [
+      "S1_c118"
+    ],
+    "S1 Pasal 86": [
+      "S1_c119",
+      "S1_c120",
+      "S1_c121"
+    ],
+    "S1 Pasal 86 ayat (1)": [
+      "S1_c119"
+    ],
+    "S1 Pasal 86 ayat (2)": [
+      "S1_c120"
+    ],
+    "S1 Pasal 86 ayat (3)": [
+      "S1_c120"
+    ],
+    "S1 Pasal 86 ayat (4)": [
+      "S1_c121"
+    ],
+    "S1 Pasal 86 ayat (5)": [
+      "S1_c121"
+    ],
+    "S1 Pasal 86 ayat (6)": [
+      "S1_c121"
+    ],
+    "S1 Pasal 87": [
+      "S1_c122"
+    ],
+    "S1 Pasal 87 ayat (1)": [
+      "S1_c122"
+    ],
+    "S1 Pasal 87 ayat (2)": [
+      "S1_c122"
+    ],
+    "S1 Pasal 87 ayat (3)": [
+      "S1_c122"
+    ],
+    "S1 Pasal 87 ayat (4)": [
+      "S1_c122"
+    ],
+    "S1 Pasal 88": [
+      "S1_c123",
+      "S1_c124"
+    ],
+    "S1 Pasal 88 ayat (1)": [
+      "S1_c123"
+    ],
+    "S1 Pasal 88 ayat (2)": [
+      "S1_c123"
+    ],
+    "S1 Pasal 88 ayat (3)": [
+      "S1_c124"
+    ],
+    "S1 Pasal 89": [
+      "S1_c125"
+    ],
+    "S1 Pasal 89 ayat (1)": [
+      "S1_c125"
+    ],
+    "S1 Pasal 89 ayat (2)": [
+      "S1_c125"
+    ],
+    "S1 Pasal 89 ayat (3)": [
+      "S1_c125"
+    ],
+    "S1 Pasal 89 ayat (4)": [
+      "S1_c125"
+    ],
+    "S1 Pasal 90": [
+      "S1_c126"
+    ],
+    "S1 Pasal 91": [
+      "S1_c127"
+    ],
+    "S1 Pasal 91 ayat (1)": [
+      "S1_c127"
+    ],
+    "S1 Pasal 91 ayat (2)": [
+      "S1_c127"
+    ],
+    "S1 Pasal 92": [
+      "S1_c128"
+    ],
+    "S1 Pasal 92 ayat (1)": [
+      "S1_c128"
+    ],
+    "S1 Pasal 92 ayat (2)": [
+      "S1_c128"
+    ],
+    "S1 Pasal 93": [
+      "S1_c129"
+    ],
+    "S1 Pasal 94": [
+      "S1_c130"
+    ],
+    "S1 Pasal 95": [
+      "S1_c131"
+    ],
+    "S1 Pasal 95 ayat (1)": [
+      "S1_c131"
+    ],
+    "S1 Pasal 95 ayat (2)": [
+      "S1_c131"
+    ],
+    "S1 Pasal 95 ayat (3)": [
+      "S1_c131"
+    ],
+    "S1 Pasal 95 ayat (4)": [
+      "S1_c131"
+    ],
+    "S1 Pasal 96": [
+      "S1_c132"
+    ],
+    "S1 Pasal 96 ayat (1)": [
+      "S1_c132"
+    ],
+    "S1 Pasal 96 ayat (2)": [
+      "S1_c132"
+    ],
+    "S1 Pasal 96 ayat (3)": [
+      "S1_c132"
+    ],
+    "S1 Pasal 97": [
+      "S1_c133"
+    ],
+    "S1 Pasal 97 ayat (1)": [
+      "S1_c133"
+    ],
+    "S1 Pasal 97 ayat (2)": [
+      "S1_c133"
+    ],
+    "S1 Pasal 98": [
+      "S1_c134"
+    ],
+    "S1 Pasal 98 ayat (1)": [
+      "S1_c134"
+    ],
+    "S1 Pasal 98 ayat (2)": [
+      "S1_c134"
+    ],
+    "S1 Pasal 99": [
+      "S1_c135"
+    ],
+    "S1 Pasal 99 ayat (1)": [
+      "S1_c135"
+    ],
+    "S1 Pasal 100": [
+      "S1_c136"
+    ],
+    "S1 Pasal 100 ayat (1)": [
+      "S1_c136"
+    ],
+    "S1 Pasal 100 ayat (2)": [
+      "S1_c136"
+    ],
+    "S1 Pasal 100 ayat (3)": [
+      "S1_c136"
+    ],
+    "S1 Pasal 100 ayat (4)": [
+      "S1_c136"
+    ],
+    "S1 Pasal 100 ayat (5)": [
+      "S1_c136"
+    ],
+    "S1 Pasal 100 ayat (6)": [
+      "S1_c136"
+    ],
+    "S1 Pasal 101": [
+      "S1_c137"
+    ],
+    "S1 Pasal 101 ayat (1)": [
+      "S1_c137"
+    ],
+    "S1 Pasal 101 ayat (2)": [
+      "S1_c137"
+    ],
+    "S1 Pasal 101 ayat (3)": [
+      "S1_c137"
+    ],
+    "S1 Pasal 101 ayat (4)": [
+      "S1_c137"
+    ],
+    "S1 Pasal 102": [
+      "S1_c138"
+    ],
+    "S1 Pasal 102 ayat (1)": [
+      "S1_c138"
+    ],
+    "S1 Pasal 102 ayat (2)": [
+      "S1_c138"
+    ],
+    "S1 Pasal 102 ayat (3)": [
+      "S1_c138"
+    ],
+    "S1 Pasal 102 ayat (4)": [
+      "S1_c138"
+    ],
+    "S1 Pasal 102 ayat (5)": [
+      "S1_c138"
+    ],
+    "S1 Pasal 103": [
+      "S1_c139",
+      "S1_c140"
+    ],
+    "S1 Pasal 103 ayat (1)": [
+      "S1_c139"
+    ],
+    "S1 Pasal 103 ayat (2)": [
+      "S1_c139"
+    ],
+    "S1 Pasal 103 ayat (3)": [
+      "S1_c139"
+    ],
+    "S1 Pasal 103 ayat (4)": [
+      "S1_c139"
+    ],
+    "S1 Pasal 103 ayat (5)": [
+      "S1_c140"
+    ],
+    "S1 Pasal 104": [
+      "S1_c141"
+    ],
+    "S1 Pasal 104 ayat (1)": [
+      "S1_c141"
+    ],
+    "S1 Pasal 104 ayat (2)": [
+      "S1_c141"
+    ],
+    "S1 Pasal 104 ayat (3)": [
+      "S1_c141"
+    ],
+    "S1 Pasal 104 ayat (4)": [
+      "S1_c141"
+    ],
+    "S1 Pasal 105": [
+      "S1_c142"
+    ],
+    "S1 Pasal 106": [
+      "S1_c143"
+    ],
+    "S1 Pasal 107": [
+      "S1_c144"
+    ],
+    "S1 Pasal 107 ayat (1)": [
+      "S1_c144"
+    ],
+    "S1 Pasal 107 ayat (2)": [
+      "S1_c144"
+    ],
+    "S1 Pasal 108": [
+      "S1_c145",
+      "S1_c146"
+    ],
+    "S1 Pasal 108 ayat (1)": [
+      "S1_c145"
+    ],
+    "S1 Pasal 108 ayat (2)": [
+      "S1_c145"
+    ],
+    "S1 Pasal 108 ayat (3)": [
+      "S1_c145"
+    ],
+    "S1 Pasal 108 ayat (4)": [
+      "S1_c145"
+    ],
+    "S1 Pasal 108 ayat (5)": [
+      "S1_c146"
+    ],
+    "S1 Pasal 108 ayat (6)": [
+      "S1_c146"
+    ],
+    "S1 Pasal 109": [
+      "S1_c147",
+      "S1_c148"
+    ],
+    "S1 Pasal 109 ayat (1)": [
+      "S1_c147"
+    ],
+    "S1 Pasal 109 ayat (2)": [
+      "S1_c147"
+    ],
+    "S1 Pasal 109 ayat (3)": [
+      "S1_c147"
+    ],
+    "S1 Pasal 109 ayat (4)": [
+      "S1_c148"
+    ],
+    "S1 Pasal 109 ayat (5)": [
+      "S1_c148"
+    ],
+    "S1 Pasal 110": [
+      "S1_c149",
+      "S1_c150",
+      "S1_c151"
+    ],
+    "S1 Pasal 110 ayat (1)": [
+      "S1_c149"
+    ],
+    "S1 Pasal 110 ayat (2)": [
+      "S1_c150"
+    ],
+    "S1 Pasal 110 ayat (3)": [
+      "S1_c151"
+    ],
+    "S1 Pasal 110 ayat (4)": [
+      "S1_c151"
+    ],
+    "S1 Pasal 110 ayat (5)": [
+      "S1_c151"
+    ],
+    "S1 Pasal 110 ayat (6)": [
+      "S1_c151"
+    ],
+    "S1 Pasal 111": [
+      "S1_c152"
+    ],
+    "S1 Pasal 111 ayat (1)": [
+      "S1_c152"
+    ],
+    "S1 Pasal 111 ayat (2)": [
+      "S1_c152"
+    ],
+    "S1 Pasal 112": [
+      "S1_c153"
+    ],
+    "S1 Pasal 113": [
+      "S1_c154",
+      "S1_c155"
+    ],
+    "S1 Pasal 113 ayat (1)": [
+      "S1_c154"
+    ],
+    "S1 Pasal 113 ayat (2)": [
+      "S1_c154"
+    ],
+    "S1 Pasal 113 ayat (3)": [
+      "S1_c155"
+    ],
+    "S1 Pasal 113 ayat (4)": [
+      "S1_c155"
+    ],
+    "S1 Pasal 114": [
+      "S1_c156"
+    ],
+    "S1 Pasal 115": [
+      "S1_c157"
+    ],
+    "S1 Pasal 116": [
+      "S1_c158",
+      "S1_c159"
+    ],
+    "S1 Pasal 116 ayat (1)": [
+      "S1_c158"
+    ],
+    "S1 Pasal 116 ayat (2)": [
+      "S1_c158"
+    ],
+    "S1 Pasal 116 ayat (3)": [
+      "S1_c158"
+    ],
+    "S1 Pasal 116 ayat (4)": [
+      "S1_c159"
+    ],
+    "S1 Pasal 117": [
+      "S1_c160"
+    ],
+    "S1 Pasal 117 ayat (1)": [
+      "S1_c160"
+    ],
+    "S1 Pasal 117 ayat (2)": [
+      "S1_c160"
+    ],
+    "S1 Pasal 117 ayat (3)": [
+      "S1_c160"
+    ],
+    "S1 Pasal 118": [
+      "S1_c161"
+    ],
+    "S1 Pasal 118 ayat (1)": [
+      "S1_c161"
+    ],
+    "S1 Pasal 118 ayat (2)": [
+      "S1_c161"
+    ],
+    "S1 Pasal 119": [
+      "S1_c162"
+    ],
+    "S1 Pasal 120": [
+      "S1_c163"
+    ],
+    "S1 Pasal 121": [
+      "S1_c164"
+    ],
+    "S1 Pasal 122": [
+      "S1_c165"
+    ],
+    "S1 Pasal 123": [
+      "S1_c166"
+    ],
+    "S1 Pasal 124": [
+      "S1_c167"
+    ],
+    "S1 Pasal 125": [
+      "S1_c168"
+    ],
+    "S1 Pasal 126": [
+      "S1_c169"
+    ],
+    "S2 Pembuka": [
+      "S2_c01"
+    ],
+    "S2 Ruang lingkup": [
+      "S2_c01",
+      "S2_c02",
+      "S2_c03"
+    ],
+    "S2 Pasal K1": [
+      "S2_c02"
+    ],
+    "S2 Pasal K2": [
+      "S2_c03"
+    ],
+    "S2 Contoh penerapan 1": [
+      "S2_c04"
+    ],
+    "S2 Contoh penerapan 2": [
+      "S2_c05"
+    ],
+    "S2 Definisi": [
+      "S2_c06"
+    ],
+    "S3 R1": [
+      "S3_c01"
+    ],
+    "S3 R2": [
+      "S3_c02"
+    ],
+    "S3 R3": [
+      "S3_c03"
+    ],
+    "S3 R4": [
+      "S3_c04"
+    ],
+    "S3 R5": [
+      "S3_c05"
+    ],
+    "S3 R6": [
+      "S3_c06"
+    ],
+    "S3 R7": [
+      "S3_c07"
+    ],
+    "S3 R8": [
+      "S3_c08"
+    ],
+    "S3 R9": [
+      "S3_c09"
+    ],
+    "S3 R10": [
+      "S3_c10"
+    ],
+    "S3 R11": [
+      "S3_c11"
+    ],
+    "S3 R12": [
+      "S3_c12"
+    ],
+    "S3 R13": [
+      "S3_c13"
+    ],
+    "S3 R14": [
+      "S3_c14"
+    ],
+    "S3 R15": [
+      "S3_c15"
+    ],
+    "S3 R16": [
+      "S3_c16"
+    ],
+    "S3 R17": [
+      "S3_c17"
+    ],
+    "S3 R18": [
+      "S3_c18"
+    ]
+  }
+}
