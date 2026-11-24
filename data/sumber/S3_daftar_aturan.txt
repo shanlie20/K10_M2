@@ -1,0 +1,18 @@
+R1. Karya fotografi dan Potret adalah Ciptaan yang dilindungi. Sumber: S1 Pasal 40 ayat (1) huruf k, l.
+R2. Gambar adalah karya seni rupa yang dilindungi. Sumber: S1 Pasal 40 ayat (1) huruf f.
+R3. Potret adalah karya fotografi dengan objek manusia. Sumber: S1 Pasal 1 angka 10.
+R4. Hasil karya yang belum berwujud nyata, serta ide, konsep, metode, atau data, tidak dilindungi Hak Cipta. Sumber: S1 Pasal 41 huruf a, b.
+R5. Terjemahan, tafsir, saduran, adaptasi, aransemen, modifikasi, dan karya hasil transformasi (karya turunan) dilindungi sebagai Ciptaan tersendiri tanpa mengurangi Hak Cipta atas Ciptaan asli. Sumber: S1 Pasal 40 ayat (1) huruf n, ayat (2).
+R6. Kecuali diperjanjikan lain, Pencipta ciptaan yang dibuat dalam hubungan kerja atau berdasarkan pesanan adalah pihak yang membuat Ciptaan. Sumber: S1 Pasal 36. Catatan: non-OWL.
+R7. Pencipta berhak mencantumkan atau tidak mencantumkan namanya pada Ciptaan. Sumber: S1 Pasal 5 ayat (1) huruf a.
+R8. Penggandaan, pengumuman, komunikasi, dan pengadaptasian Ciptaan adalah perbuatan hak ekonomi. Sumber: S1 Pasal 9 ayat (1).
+R9. Pelindungan karya fotografi dan Potret berlaku 50 tahun sejak pertama kali diumumkan. Sumber: S1 Pasal 59 ayat (1) huruf a, b. Catatan: non-OWL.
+R10. Penggunaan Ciptaan dengan tujuan komersial adalah Penggunaan Secara Komersial. Sumber: S1 Pasal 1 angka 24.
+R11. Penggunaan Ciptaan yang memperoleh izin dari Pencipta atau Pemegang Hak Cipta adalah Penggunaan Berizin. Sumber: S1 Pasal 9 ayat (2).
+R12. Pemegang Hak Cipta dapat memberikan Lisensi kepada pihak lain. Sumber: S1 Pasal 80 ayat (1).
+R13. Penggunaan Potret untuk reklame atau periklanan secara komersial memerlukan persetujuan tertulis dari orang yang dipotret. Sumber: S1 Pasal 12 ayat (1).
+R14. Potret yang memuat dua orang atau lebih memerlukan persetujuan dari semua orang yang ada dalam Potret. Sumber: S1 Pasal 12 ayat (2). Catatan: non-OWL.
+R15. Penggunaan Ciptaan untuk pendidikan tidak dianggap pelanggaran jika sumbernya dicantumkan lengkap. Sumber: S1 Pasal 44 ayat (1) huruf a. Catatan: non-OWL.
+R16. Penggunaan yang menghilangkan, mengubah, atau merusak informasi elektronik Hak Cipta yang dimiliki Pencipta adalah pelanggaran. Sumber: S1 Pasal 7 ayat (2), (3).
+R17. Di Media Kampus (fiktif), setiap foto atau ilustrasi yang dipublikasikan wajib mencantumkan nama pembuatnya. Sumber: S2 Pasal K1. Catatan: twist.
+R18. Di Media Kampus (fiktif), Lisensi internal atas foto berlaku 12 bulan sejak diberikan. Sumber: S2 Pasal K2. Catatan: twist.
