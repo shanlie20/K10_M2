@@ -2,18 +2,154 @@
   {
     "id": "Q01",
     "jenis": "cq",
-    "pertanyaan": "Telur dadar dengan skor langkah 98, 30, dan 100 mendapat medali apa?",
-    "jawaban_benar": "Perunggu",
-    "aturan_terkait": ["R7", "R9"],
+    "pertanyaan": "Apakah gambar atau ilustrasi dilindungi sebagai Ciptaan?",
+    "jawaban_benar": "Ya. Gambar adalah karya seni rupa yang dilindungi sebagai Ciptaan.",
+    "aturan_terkait": ["R2"],
     "sumber_terkait": ["S1", "S3"]
   },
   {
     "id": "Q02",
-    "jenis": "tak_terjawab",
-    "pertanyaan": "Berapa harga bahan untuk membuat omurice?",
-    "jawaban_benar": "abstain",
-    "aturan_terkait": [],
-    "sumber_terkait": []
+    "jenis": "cq",
+    "pertanyaan": "Apakah foto yang objeknya manusia termasuk Potret, dan apakah foto itu dilindungi sebagai Ciptaan?",
+    "jawaban_benar": "Ya. Potret adalah karya fotografi dengan objek manusia, dan karya fotografi serta Potret adalah Ciptaan yang dilindungi.",
+    "aturan_terkait": ["R1", "R3"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q03",
+    "jenis": "cq",
+    "pertanyaan": "Apakah ide, konsep, atau data dilindungi sebagai Ciptaan?",
+    "jawaban_benar": "Tidak. Hasil karya yang belum berwujud nyata, serta ide, konsep, metode, atau data, tidak dilindungi Hak Cipta.",
+    "aturan_terkait": ["R4"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q04",
+    "jenis": "cq",
+    "pertanyaan": "Sebuah foto asli dimodifikasi menjadi karya kedua, lalu karya kedua itu diadaptasi lagi menjadi karya ketiga. Apakah karya kedua dan ketiga dilindungi sebagai Ciptaan?",
+    "jawaban_benar": "Ya. Keduanya karya turunan, dan karya turunan dilindungi sebagai Ciptaan tersendiri tanpa mengurangi Hak Cipta atas Ciptaan asli.",
+    "aturan_terkait": ["R5", "R1"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q05",
+    "jenis": "cq",
+    "pertanyaan": "Warta IFN memuat sebuah ilustrasi karya Sari dengan keterangan \"Ilustrasi: Sari\" dan sebuah foto karya Budi tanpa keterangan nama apa pun. Publikasi mana yang memenuhi kewajiban mencantumkan nama pembuat?",
+    "jawaban_benar": "Hanya ilustrasi karya Sari. Foto karya Budi tidak memenuhi Pasal K1, karena setiap foto atau ilustrasi yang dipublikasikan wajib mencantumkan nama pembuatnya.",
+    "aturan_terkait": ["R17"],
+    "sumber_terkait": ["S2", "S3"]
+  },
+  {
+    "id": "Q06",
+    "jenis": "cq",
+    "pertanyaan": "Berapa masa berlaku Lisensi internal atas foto di Warta IFN?",
+    "jawaban_benar": "12 bulan sejak tanggal pemberian.",
+    "aturan_terkait": ["R18"],
+    "sumber_terkait": ["S2", "S3"]
+  },
+  {
+    "id": "Q07",
+    "jenis": "cq",
+    "pertanyaan": "Apakah karya fotografi yang pertama kali diumumkan pada tahun 1970 masih berada dalam masa pelindungan pada tahun 2026?",
+    "jawaban_benar": "Tidak. Pelindungan karya fotografi berlaku 50 tahun sejak pertama kali diumumkan, sehingga berakhir pada 2020 dan sudah lewat pada 2026.",
+    "aturan_terkait": ["R9"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q08",
+    "jenis": "cq",
+    "pertanyaan": "Seseorang mengubah informasi elektronik Hak Cipta yang dilekatkan Pencipta pada sebuah foto. Apakah perbuatan itu pelanggaran?",
+    "jawaban_benar": "Ya. Penggunaan yang menghilangkan, mengubah, atau merusak informasi elektronik Hak Cipta yang dimiliki Pencipta adalah pelanggaran.",
+    "aturan_terkait": ["R16"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q09",
+    "jenis": "cq",
+    "pertanyaan": "Satu pengguna memakai foto dengan izin langsung dari Pencipta, dan pengguna lain memakai foto yang sama berdasarkan Lisensi dari Pemegang Hak Cipta. Apakah keduanya Penggunaan Berizin?",
+    "jawaban_benar": "Ya. Pemegang Hak Cipta dapat memberikan Lisensi, yaitu izin tertulis kepada pihak lain, dan penggunaan yang memperoleh izin dari Pencipta atau Pemegang Hak Cipta adalah Penggunaan Berizin.",
+    "aturan_terkait": ["R11", "R12"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q10",
+    "jenis": "cq",
+    "pertanyaan": "Sebuah foto yang memuat dua orang dipakai untuk iklan komersial. Hanya satu dari dua orang itu yang memberi persetujuan. Apakah persetujuan yang diperlukan sudah terpenuhi?",
+    "jawaban_benar": "Tidak. Penggunaan Potret untuk iklan komersial memerlukan persetujuan tertulis, dan Potret yang memuat dua orang atau lebih memerlukan persetujuan dari semua orang yang ada dalam Potret. Satu orang belum menyetujui.",
+    "aturan_terkait": ["R3", "R10", "R13", "R14"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q11",
+    "jenis": "cq",
+    "pertanyaan": "Dua penggunaan Ciptaan untuk pendidikan: yang satu mencantumkan sumber secara lengkap, yang lain tidak mencantumkan sumber. Penggunaan mana yang tidak dianggap pelanggaran?",
+    "jawaban_benar": "Penggunaan yang mencantumkan sumber secara lengkap. Penggunaan tanpa sumber tidak memenuhi syarat.",
+    "aturan_terkait": ["R15"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q12",
+    "jenis": "cq",
+    "pertanyaan": "Warta IFN memakai sebuah foto untuk iklan produk berbayar, sedangkan seorang dosen memakai foto yang sama untuk slide kuliah tanpa tujuan komersial. Penggunaan mana yang tergolong Penggunaan Secara Komersial?",
+    "jawaban_benar": "Penggunaan untuk iklan produk berbayar. Penggunaan untuk slide kuliah tanpa tujuan komersial bukan Penggunaan Secara Komersial.",
+    "aturan_terkait": ["R10"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q13",
+    "jenis": "cq",
+    "pertanyaan": "Siapa Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain?",
+    "jawaban_benar": "Pihak yang membuat Ciptaan, yaitu fotografer yang membuat foto itu.",
+    "aturan_terkait": ["R6"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q14",
+    "jenis": "cq",
+    "pertanyaan": "Pihak mana yang berhak mencantumkan atau tidak mencantumkan namanya pada sebuah foto yang dibuat fotografer berdasarkan pesanan, kecuali diperjanjikan lain?",
+    "jawaban_benar": "Pencipta. Karena pada foto pesanan Pencipta adalah pihak yang membuat Ciptaan, fotografer yang membuatnya berhak mencantumkan atau tidak mencantumkan namanya.",
+    "aturan_terkait": ["R7", "R6"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q15",
+    "jenis": "cq",
+    "pertanyaan": "Perbuatan apa saja yang tergolong perbuatan hak ekonomi atas sebuah Ciptaan?",
+    "jawaban_benar": "Penggandaan, pengumuman, komunikasi, dan pengadaptasian Ciptaan.",
+    "aturan_terkait": ["R8"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q16",
+    "jenis": "parafrase",
+    "pertanyaan": "Kalau seseorang baru punya gagasan atau konsep, apakah itu sudah menjadi Ciptaan yang dilindungi Hak Cipta?",
+    "jawaban_benar": "Tidak. Ide, konsep, metode, atau data tidak dilindungi Hak Cipta.",
+    "aturan_terkait": ["R4"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q17",
+    "jenis": "parafrase",
+    "pertanyaan": "Sejak lisensi internal atas sebuah foto diberikan kepada Warta IFN, berapa lama lisensi itu berlaku?",
+    "jawaban_benar": "12 bulan sejak tanggal pemberian.",
+    "aturan_terkait": ["R18"],
+    "sumber_terkait": ["S2", "S3"]
+  },
+  {
+    "id": "Q18",
+    "jenis": "parafrase",
+    "pertanyaan": "Sebuah foto pertama kali dipublikasikan pada 1970. Apakah pelindungan hak ciptanya sudah habis pada 2026?",
+    "jawaban_benar": "Ya. Pelindungan karya fotografi berlaku 50 tahun sejak pertama kali diumumkan, sehingga berakhir pada 2020.",
+    "aturan_terkait": ["R9"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q19",
+    "jenis": "parafrase",
+    "pertanyaan": "Seorang editor menghapus keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto. Apakah itu termasuk pelanggaran?",
+    "jawaban_benar": "Ya. Menghilangkan informasi elektronik Hak Cipta yang dimiliki Pencipta adalah pelanggaran.",
+    "aturan_terkait": ["R16"],
+    "sumber_terkait": ["S1", "S3"]
   },
   {
     "id": "Q20",
@@ -46,5 +182,69 @@
     "jawaban_benar": "Tidak. Lisensi internal berlaku 12 bulan sejak pemberian (Pasal K2), jadi berakhir pada 15 Januari 2027 dan sudah lewat pada 20 Februari 2027.",
     "aturan_terkait": ["R18"],
     "sumber_terkait": ["S2", "S3"]
+  },
+  {
+    "id": "Q24",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa tarif lisensi foto yang harus dibayar Warta IFN kepada fotografer?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q25",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Apakah foto berlisensi Creative Commons boleh dipublikasikan Warta IFN tanpa izin fotografernya?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q26",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa lama pelindungan hak cipta atas sebuah foto menurut hukum Amerika Serikat?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q27",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Bagaimana prosedur Warta IFN memperpanjang lisensi internal atas sebuah foto setelah masa berlakunya habis?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q28",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Siapa yang dapat memberikan lisensi internal atas foto kepada Warta IFN, dan sampai tanggal berapa berlakunya lisensi yang diberikan pada 15 Juni 2026?",
+    "jawaban_benar": "Pencipta atau Pemegang Hak Cipta yang dapat memberikan lisensi internal. Lisensi yang diberikan pada 15 Juni 2026 berlaku 12 bulan, yaitu sampai 15 Juni 2027.",
+    "aturan_terkait": ["R12", "R18"],
+    "sumber_terkait": ["S1", "S2", "S3"]
+  },
+  {
+    "id": "Q29",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Warta IFN ingin memakai foto seorang mahasiswa sebagai gambar utama iklan komersial penerimaan mahasiswa baru. Foto itu termasuk karya apa, dan persetujuan apa yang diperlukan?",
+    "jawaban_benar": "Foto itu adalah Potret, yaitu karya fotografi dengan objek manusia. Penggunaan Potret untuk reklame atau periklanan secara komersial memerlukan persetujuan tertulis dari orang yang dipotret.",
+    "aturan_terkait": ["R3", "R13"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q30",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Seorang mahasiswa menggambar sebuah ilustrasi digital yang kemudian dimuat di situs web Warta IFN tanpa nama pembuatnya. Apakah gambar itu dilindungi Hak Cipta, dan apakah pemuatannya memenuhi kebijakan Warta IFN?",
+    "jawaban_benar": "Gambar adalah karya seni rupa yang dilindungi Hak Cipta. Pemuatan tanpa nama pembuat tidak memenuhi kebijakan Warta IFN, karena Pasal K1 mewajibkan setiap foto atau ilustrasi yang dipublikasikan mencantumkan nama pembuatnya.",
+    "aturan_terkait": ["R2", "R17"],
+    "sumber_terkait": ["S1", "S2", "S3"]
+  },
+  {
+    "id": "Q31",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN?",
+    "jawaban_benar": "Hasil modifikasi adalah karya turunan yang dilindungi sebagai Ciptaan tersendiri, tanpa mengurangi Hak Cipta atas Ciptaan asli. Warta IFN wajib mencantumkan nama pembuatnya (Pasal K1).",
+    "aturan_terkait": ["R5", "R17"],
+    "sumber_terkait": ["S1", "S2", "S3"]
   }
 ]
