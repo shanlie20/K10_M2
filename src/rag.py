@@ -42,7 +42,7 @@ def _embed_batch(daftar):
 
 def _vektor_chunk(chunks):
     cache = _muat_cache()
-    kunci = [_sidik(c["teks"]) for c in chunks]
+    kunci = [_sidik(AWALAN_DOKUMEN + c["teks"]) for c in chunks]
     belum = [i for i, k in enumerate(kunci) if k not in cache]
     if belum:
         vektor = _embed_batch([AWALAN_DOKUMEN + chunks[i]["teks"] for i in belum])
@@ -99,21 +99,29 @@ def _normalisasi(skor):
         return [0.0] * len(skor)
     return [(x - lo) / (hi - lo) for x in skor]
 
-def ambil_chunk(pertanyaan, chunks, k=config.JUMLAH_CHUNK, bobot_embedding=config.BOBOT_EMBEDDING):
-    if not chunks:
-        return []
+
+def hitung_komponen(pertanyaan, chunks, pakai_embedding=True):
     leksikal = _normalisasi(_skor_bm25(pertanyaan, chunks))
-    if bobot_embedding > 0:
-        padat = _normalisasi(_skor_embedding(pertanyaan, chunks))
-    else:
-        padat = [0.0] * len(chunks)
-    rujukan = _skor_rujukan(pertanyaan, chunks)
+    padat = _normalisasi(_skor_embedding(pertanyaan, chunks)) if pakai_embedding else [0.0] * len(chunks)
+    return padat, leksikal, _skor_rujukan(pertanyaan, chunks)
+
+
+def urutkan(chunks, komponen, bobot_embedding=config.BOBOT_EMBEDDING, k=config.JUMLAH_CHUNK):
+    padat, leksikal, rujukan = komponen
     total = [
         bobot_embedding * p + (1 - bobot_embedding) * l + BOBOT_PASAL * r
         for p, l, r in zip(padat, leksikal, rujukan)
     ]
     urutan = sorted(range(len(chunks)), key=lambda i: (-total[i], chunks[i]["id"]))
     return [chunks[i] for i in urutan[:k]]
+
+
+def ambil_chunk(pertanyaan, chunks, k=config.JUMLAH_CHUNK, bobot_embedding=config.BOBOT_EMBEDDING):
+    if not chunks:
+        return []
+    komponen = hitung_komponen(pertanyaan, chunks, pakai_embedding=bobot_embedding > 0)
+    return urutkan(chunks, komponen, bobot_embedding, k)
+
 
 def buat_jawaban(pertanyaan, chunk_terambil):
     hasil = generasi.buat_jawaban_llm(pertanyaan, chunk_terambil)

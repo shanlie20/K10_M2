@@ -1,0 +1,452 @@
+{
+  "k": 8,
+  "bobot_embedding": 0.2,
+  "recall_rata": 0.8788359788359789,
+  "hit_rata": 1.0,
+  "recall_aturan_rata": 0.9444444444444444,
+  "tabel": {
+    "0.0": {
+      "1": {
+        "recall": 0.30714285714285716,
+        "recall_aturan": 0.6141975308641975
+      },
+      "3": {
+        "recall": 0.58994708994709,
+        "recall_aturan": 0.845679012345679
+      },
+      "5": {
+        "recall": 0.652910052910053,
+        "recall_aturan": 0.882716049382716
+      },
+      "8": {
+        "recall": 0.8436507936507937,
+        "recall_aturan": 0.9135802469135803
+      },
+      "10": {
+        "recall": 0.8917989417989418,
+        "recall_aturan": 0.9629629629629629
+      }
+    },
+    "0.2": {
+      "1": {
+        "recall": 0.2886243386243386,
+        "recall_aturan": 0.5864197530864198
+      },
+      "3": {
+        "recall": 0.58994708994709,
+        "recall_aturan": 0.8641975308641975
+      },
+      "5": {
+        "recall": 0.6806878306878308,
+        "recall_aturan": 0.882716049382716
+      },
+      "8": {
+        "recall": 0.8788359788359789,
+        "recall_aturan": 0.9444444444444444
+      },
+      "10": {
+        "recall": 0.9047619047619047,
+        "recall_aturan": 0.9629629629629629
+      }
+    },
+    "0.4": {
+      "1": {
+        "recall": 0.23306878306878306,
+        "recall_aturan": 0.47530864197530864
+      },
+      "3": {
+        "recall": 0.5917989417989418,
+        "recall_aturan": 0.8333333333333334
+      },
+      "5": {
+        "recall": 0.6732804232804233,
+        "recall_aturan": 0.882716049382716
+      },
+      "8": {
+        "recall": 0.8695767195767196,
+        "recall_aturan": 0.9444444444444444
+      },
+      "10": {
+        "recall": 0.8955026455026455,
+        "recall_aturan": 0.9629629629629629
+      }
+    },
+    "0.6": {
+      "1": {
+        "recall": 0.23306878306878306,
+        "recall_aturan": 0.47530864197530864
+      },
+      "3": {
+        "recall": 0.5124338624338625,
+        "recall_aturan": 0.8148148148148148
+      },
+      "5": {
+        "recall": 0.626984126984127,
+        "recall_aturan": 0.8641975308641975
+      },
+      "8": {
+        "recall": 0.8251322751322752,
+        "recall_aturan": 0.9135802469135803
+      },
+      "10": {
+        "recall": 0.8677248677248677,
+        "recall_aturan": 0.9814814814814815
+      }
+    },
+    "0.8": {
+      "1": {
+        "recall": 0.20529100529100527,
+        "recall_aturan": 0.4197530864197531
+      },
+      "3": {
+        "recall": 0.4476190476190476,
+        "recall_aturan": 0.7592592592592593
+      },
+      "5": {
+        "recall": 0.5383597883597884,
+        "recall_aturan": 0.845679012345679
+      },
+      "8": {
+        "recall": 0.7753968253968254,
+        "recall_aturan": 0.9197530864197531
+      },
+      "10": {
+        "recall": 0.7828042328042328,
+        "recall_aturan": 0.9320987654320988
+      }
+    },
+    "1.0": {
+      "1": {
+        "recall": 0.15555555555555556,
+        "recall_aturan": 0.308641975308642
+      },
+      "3": {
+        "recall": 0.358994708994709,
+        "recall_aturan": 0.7129629629629629
+      },
+      "5": {
+        "recall": 0.396031746031746,
+        "recall_aturan": 0.7129629629629629
+      },
+      "8": {
+        "recall": 0.5753968253968255,
+        "recall_aturan": 0.8518518518518519
+      },
+      "10": {
+        "recall": 0.666137566137566,
+        "recall_aturan": 0.9012345679012346
+      }
+    }
+  },
+  "per_pertanyaan": {
+    "Q01": {
+      "jenis": "cq",
+      "target": [
+        "S1_c069",
+        "S3_c02"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q02": {
+      "jenis": "cq",
+      "target": [
+        "S1_c010",
+        "S1_c069",
+        "S3_c01",
+        "S3_c03"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q03": {
+      "jenis": "cq",
+      "target": [
+        "S1_c071",
+        "S3_c04"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q04": {
+      "jenis": "cq",
+      "target": [
+        "S1_c069",
+        "S1_c070",
+        "S3_c01",
+        "S3_c05"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q05": {
+      "jenis": "cq",
+      "target": [
+        "S2_c02",
+        "S3_c17"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q06": {
+      "jenis": "cq",
+      "target": [
+        "S2_c03",
+        "S3_c18"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q07": {
+      "jenis": "cq",
+      "target": [
+        "S1_c091",
+        "S3_c09"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q08": {
+      "jenis": "cq",
+      "target": [
+        "S1_c035",
+        "S3_c16"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q09": {
+      "jenis": "cq",
+      "target": [
+        "S1_c020",
+        "S1_c037",
+        "S1_c112",
+        "S3_c11",
+        "S3_c12"
+      ],
+      "hilang": [
+        "S1_c037",
+        "S3_c12"
+      ],
+      "kelompok_belum": []
+    },
+    "Q10": {
+      "jenis": "cq",
+      "target": [
+        "S1_c010",
+        "S1_c024",
+        "S1_c040",
+        "S3_c03",
+        "S3_c10",
+        "S3_c13",
+        "S3_c14"
+      ],
+      "hilang": [
+        "S1_c010",
+        "S1_c024",
+        "S3_c03",
+        "S3_c10"
+      ],
+      "kelompok_belum": [
+        [
+          "S1_c010",
+          "S3_c03"
+        ],
+        [
+          "S1_c024",
+          "S3_c10"
+        ]
+      ]
+    },
+    "Q11": {
+      "jenis": "cq",
+      "target": [
+        "S1_c074",
+        "S3_c15"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q12": {
+      "jenis": "cq",
+      "target": [
+        "S1_c024",
+        "S3_c10"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q13": {
+      "jenis": "cq",
+      "target": [
+        "S1_c065",
+        "S3_c06"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q14": {
+      "jenis": "cq",
+      "target": [
+        "S1_c032",
+        "S1_c065",
+        "S3_c06",
+        "S3_c07"
+      ],
+      "hilang": [
+        "S1_c032"
+      ],
+      "kelompok_belum": []
+    },
+    "Q15": {
+      "jenis": "cq",
+      "target": [
+        "S1_c037",
+        "S3_c08"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q16": {
+      "jenis": "parafrase",
+      "target": [
+        "S1_c071",
+        "S3_c04"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q17": {
+      "jenis": "parafrase",
+      "target": [
+        "S2_c03",
+        "S3_c18"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q18": {
+      "jenis": "parafrase",
+      "target": [
+        "S1_c091",
+        "S3_c09"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q19": {
+      "jenis": "parafrase",
+      "target": [
+        "S1_c035",
+        "S3_c16"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q20": {
+      "jenis": "twist",
+      "target": [
+        "S2_c02",
+        "S3_c17"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q21": {
+      "jenis": "twist",
+      "target": [
+        "S2_c02",
+        "S3_c17"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q22": {
+      "jenis": "twist",
+      "target": [
+        "S2_c03",
+        "S3_c18"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q23": {
+      "jenis": "twist",
+      "target": [
+        "S2_c03",
+        "S3_c18"
+      ],
+      "hilang": [],
+      "kelompok_belum": []
+    },
+    "Q28": {
+      "jenis": "multi_sumber",
+      "target": [
+        "S1_c112",
+        "S2_c03",
+        "S2_c06",
+        "S3_c12",
+        "S3_c18"
+      ],
+      "hilang": [
+        "S3_c12"
+      ],
+      "kelompok_belum": []
+    },
+    "Q29": {
+      "jenis": "multi_sumber",
+      "target": [
+        "S1_c010",
+        "S1_c040",
+        "S3_c03",
+        "S3_c13"
+      ],
+      "hilang": [
+        "S1_c010",
+        "S3_c03",
+        "S3_c13"
+      ],
+      "kelompok_belum": [
+        [
+          "S1_c010",
+          "S3_c03"
+        ]
+      ]
+    },
+    "Q30": {
+      "jenis": "multi_sumber",
+      "target": [
+        "S1_c069",
+        "S2_c02",
+        "S3_c02",
+        "S3_c17"
+      ],
+      "hilang": [
+        "S1_c069",
+        "S3_c02"
+      ],
+      "kelompok_belum": [
+        [
+          "S1_c069",
+          "S3_c02"
+        ]
+      ]
+    },
+    "Q31": {
+      "jenis": "multi_sumber",
+      "target": [
+        "S1_c069",
+        "S1_c070",
+        "S2_c02",
+        "S3_c05",
+        "S3_c17"
+      ],
+      "hilang": [
+        "S1_c070",
+        "S3_c05",
+        "S3_c17"
+      ],
+      "kelompok_belum": []
+    }
+  }
+}
