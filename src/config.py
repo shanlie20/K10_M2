@@ -8,8 +8,8 @@ MODEL_EMBEDDING = "nomic-embed-text"
 TEMPERATURE = 0
 TIMEOUT_DETIK = 300
 
-JUMLAH_CHUNK = 5
-BOBOT_EMBEDDING = 0.6
+JUMLAH_CHUNK = 8
+BOBOT_EMBEDDING = 0.2
 
 PATH_SUMBER = ROOT / "data" / "sumber"
 PATH_CHUNKS = ROOT / "data" / "chunks.jsonl"
