@@ -9,6 +9,7 @@ TEMPERATURE = 0
 TIMEOUT_DETIK = 300
 
 JUMLAH_CHUNK = 5
+BOBOT_EMBEDDING = 0.6
 
 PATH_SUMBER = ROOT / "data" / "sumber"
 PATH_CHUNKS = ROOT / "data" / "chunks.jsonl"
