@@ -1,0 +1,44 @@
+{
+  "akurasi": [
+    {
+      "jenis": "cq",
+      "jumlah": 15,
+      "prolog": "belum ada",
+      "qwen_tanpa_retrieval": "0/0 (15 belum dinilai)",
+      "rag": "0/0 (15 belum dinilai)"
+    },
+    {
+      "jenis": "parafrase",
+      "jumlah": 4,
+      "prolog": "belum ada",
+      "qwen_tanpa_retrieval": "0/0 (4 belum dinilai)",
+      "rag": "0/0 (4 belum dinilai)"
+    },
+    {
+      "jenis": "twist",
+      "jumlah": 4,
+      "prolog": "Tidak diuji",
+      "qwen_tanpa_retrieval": "0/0 (4 belum dinilai)",
+      "rag": "0/0 (4 belum dinilai)"
+    },
+    {
+      "jenis": "tak_terjawab",
+      "jumlah": 4,
+      "prolog": "Tidak diuji",
+      "qwen_tanpa_retrieval": "0/0 (4 belum dinilai)",
+      "rag": "0/0 (4 belum dinilai)"
+    },
+    {
+      "jenis": "multi_sumber",
+      "jumlah": 4,
+      "prolog": "Tidak diuji",
+      "qwen_tanpa_retrieval": "0/0 (4 belum dinilai)",
+      "rag": "0/0 (4 belum dinilai)"
+    }
+  ],
+  "kesalahan_rag": {},
+  "peringatan": [
+    "benar_rag belum diisi: Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29, Q30, Q31",
+    "D:\\Semester7\\K10_M2\\eval\\hasil_prolog.json belum ada, kolom Prolog kosong"
+  ]
+}
