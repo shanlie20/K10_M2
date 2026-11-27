@@ -47,8 +47,8 @@ def _urai_pasal_uu(teks):
     hasil = []
     bab = bagian = paragraf = ""
     judul = []
-    mode = None # "bab", "bagian", "paragraf" saat membaca judul
-    aktif = None # [nomor, konteks, baris] untuk Pasal yang sedang dibaca
+    mode = None
+    aktif = None
 
     def tutup_judul():
         nonlocal bab, bagian, paragraf
@@ -155,7 +155,7 @@ def _pecah_uu(path):
     return hasil
 
 def _pecah_kebijakan(path):
-    segmen = [["judul", "", []]]   # [jenis, label, baris]
+    segmen = [["judul", "", []]]
     for baris in _baca_pdf(path).split("\n"):
         baris = baris.strip()
         if not baris:

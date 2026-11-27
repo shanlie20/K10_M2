@@ -1,4 +1,3 @@
-# Antarmuka percakapan lokal (B04): python src/ui.py [port], lalu buka http://127.0.0.1:8000 di browser.
 import json
 import sys
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -11,7 +10,6 @@ from llm import OllamaError
 HALAMAN = Path(__file__).with_name("ui.html")
 GALAT_WAJAR = (OllamaError, FileNotFoundError, NotImplementedError, ValueError, RuntimeError)
 
-# Chunk dimuat sekali saat pertanyaan pertama masuk.
 CHUNKS = None
 
 
@@ -22,7 +20,6 @@ def muat_chunks():
     return CHUNKS
 
 
-# Jalankan satu pertanyaan dan sertakan isi chunk terambil agar sitasi dapat dibuka di halaman.
 def tanya(pertanyaan, tanpa_retrieval):
     chunks = None if tanpa_retrieval else muat_chunks()
     keluaran, peringatan = jalankan(pertanyaan, tanpa_retrieval=tanpa_retrieval, chunks=chunks)

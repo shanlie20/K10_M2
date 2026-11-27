@@ -1,13 +1,10 @@
-# Pembentukan jawaban dari chunk terambil: prompt ke Qwen, baca JSON, ulang satu kali (T10).
 import json
 import re
 
 import llm
 
-# Daftar aturan final R1 sampai R18 (beku sejak Milestone 1), satu-satunya ID aturan yang sah.
 ID_ATURAN_SAH = tuple(f"R{i}" for i in range(1, 19))
 POLA_ID_ATURAN = re.compile(r"\bR(\d+)\b")
-# Rujukan "Sumber: S1 Pasal ..." pada chunk aturan, dan kepala chunk S1 serta S2.
 POLA_SUMBER = re.compile(r"Sumber: (S\d+) Pasal (K?\d+)(.*?)(?:\. Catatan|\.?$)")
 POLA_KEPALA_S1 = re.compile(r"^UU 28/2014, (?:.*?, )?Pasal (\d+)(?: ayat \((\d+)\)(?: sampai \((\d+)\))?| angka (\d+))?\.")
 POLA_KEPALA_S2 = re.compile(r"\(S2\), Pasal (K\d+)\.")
@@ -53,7 +50,6 @@ CATATAN_ULANG = (
     "Balas ulang hanya dengan satu objek JSON sesuai format."
 )
 
-# Prompt pemeriksaan kecukupan konteks (T13): hanya menilai bisa dijawab atau tidak, belum menjawab.
 PROMPT_CUKUP = (
     "Kamu menilai apakah KONTEKS memuat aturan, definisi, atau fakta yang dapat dipakai untuk menjawab "
     "PERTANYAAN. Jangan menjawab pertanyaannya.\n"
@@ -76,11 +72,9 @@ SKEMA_CUKUP = {
     "required": ["alasan", "cukup"],
 }
 
-# Penghitung untuk laporan: panggilan model, diulang, gagal dibaca, dan ditolak sebelum menjawab.
 STATISTIK = {"panggilan": 0, "diulang": 0, "gagal_baca": 0, "ditolak_awal": 0}
 
 
-# ID aturan sah yang tertulis di teks chunk, urut kemunculan tanpa duplikat.
 def aturan_di_chunk(teks):
     ditemukan = []
     for nomor in POLA_ID_ATURAN.findall(teks):
@@ -90,7 +84,6 @@ def aturan_di_chunk(teks):
     return ditemukan
 
 
-# Apakah kepala chunk sumber cocok dengan rujukan (kode, pasal, rincian ayat atau angka) pada sebuah aturan.
 def _cocok_sumber(chunk, kode, pasal, rincian):
     if chunk.get("sumber") != kode:
         return False
@@ -111,7 +104,6 @@ def _cocok_sumber(chunk, kode, pasal, rincian):
     return any(awal <= a <= akhir for a in ayat)
 
 
-# Peta ID chunk sumber ke daftar (ID aturan, ID chunk aturan) berdasarkan chunk aturan yang ikut terambil.
 def dasar_aturan(chunks):
     peta = {}
     for aturan in chunks:
@@ -125,7 +117,6 @@ def dasar_aturan(chunks):
     return peta
 
 
-# Gabungkan chunk menjadi konteks, tiap potongan diberi label [ID] dan penanda aturan bila memuatnya.
 def bangun_konteks(chunks):
     dasar = dasar_aturan(chunks)
     blok = []
@@ -138,7 +129,6 @@ def bangun_konteks(chunks):
     return "\n\n".join(blok)
 
 
-# Skema JSON yang mengunci sitasi ke ID chunk yang diberikan dan aturan ke ID yang tertulis di konteks atau null.
 def bangun_skema(chunks):
     id_chunk = {"type": "string", "enum": [c["id"] for c in chunks]}
     aturan_ada = []
@@ -172,7 +162,6 @@ def bangun_pesan_pengguna(pertanyaan, chunks):
     return f"KONTEKS:\n{bangun_konteks(chunks)}\n\nPERTANYAAN: {pertanyaan}"
 
 
-# Ambil objek JSON pertama dari teks keluaran model, None bila gagal.
 def ekstrak_json(teks):
     if not isinstance(teks, str):
         return None
@@ -205,7 +194,6 @@ def _ke_daftar_id(nilai):
     return [str(x).strip() for x in nilai if x is not None and str(x).strip()]
 
 
-# Seragamkan tipe kolom saja, kebenaran isi diperiksa validator (T12).
 def normalkan_hasil(mentah):
     langkah = []
     for item in mentah.get("langkah_penalaran") or []:
@@ -234,7 +222,6 @@ def _panggil(pertanyaan, chunks, tambahan=""):
     return None
 
 
-# Nilai dulu apakah konteks cukup. Gagal dibaca dianggap cukup agar sistem tidak menolak tanpa dasar.
 def periksa_kecukupan(pertanyaan, chunks):
     teks = llm.chat(PROMPT_CUKUP, bangun_pesan_pengguna(pertanyaan, chunks), format_json=SKEMA_CUKUP)
     hasil = ekstrak_json(teks)
@@ -243,14 +230,12 @@ def periksa_kecukupan(pertanyaan, chunks):
     return _ke_bool(hasil["cukup"]), str(hasil.get("alasan", "")).strip()
 
 
-# Chunk contoh berisi tanggal rekaan, jadi hanya dipakai bila pertanyaan menyebut angka agar tanggalnya tidak disalin.
 def saring_contoh(pertanyaan, chunks):
     if re.search(r"\d", pertanyaan):
         return list(chunks)
     return [c for c in chunks if "Contoh penerapan" not in c["teks"][:120]]
 
 
-# Titik masuk: tanpa chunk atau konteks tidak cukup abstain, JSON rusak diulang satu kali, tetap gagal maka abstain.
 def buat_jawaban_llm(pertanyaan, chunk_terambil):
     if not chunk_terambil:
         return {
