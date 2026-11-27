@@ -1,0 +1,139 @@
+{
+  "Q01": {
+    "kueri": ["classify(ilustrasi_01, ciptaan_dilindungi)"]
+  },
+  "Q02": {
+    "kueri": [
+      "classify(foto_01, potret)",
+      "classify(foto_01, ciptaan_dilindungi)"
+    ]
+  },
+  "Q03": {
+    "kueri": [
+      "classify(ide_01, hasil_karya_tidak_dilindungi)",
+      "classify(ide_01, ciptaan_dilindungi)"
+    ]
+  },
+  "Q04": {
+    "fakta": [["karya_asli_01", "rdf_type", "karya_fotografi"]],
+    "kueri": [
+      "classify(turunan_01, ciptaan_dilindungi)",
+      "classify(turunan_02, ciptaan_dilindungi)"
+    ]
+  },
+  "Q05": {
+    "fakta": [
+      ["publikasi_sari_q05", "rdf_type", "publikasi_media_kampus"],
+      ["publikasi_sari_q05", "mencantumkan_nama", "sari_q05"],
+      ["sari_q05", "rdf_type", "ilustrator"],
+      ["publikasi_budi_q05", "rdf_type", "publikasi_media_kampus"]
+    ],
+    "kueri": [
+      "classify(publikasi_sari_q05, publikasi_berkredit)",
+      "classify(publikasi_budi_q05, publikasi_berkredit)"
+    ]
+  },
+  "Q06": {
+    "fakta": [
+      ["lisensi_03", "berlaku_untuk_ciptaan", "foto_2020"],
+      ["lisensi_03", "diberikan_kepada", "pengguna_01"]
+    ],
+    "kueri": [
+      "classify(lisensi_03, lisensi_internal)",
+      "relasi(lisensi_03, masa_lisensi_bulan, Bulan)"
+    ]
+  },
+  "Q07": {
+    "fakta": [["foto_1970", "tahun_acuan", 2026]],
+    "kueri": [
+      "classify(foto_1970, dalam_masa_pelindungan)",
+      "classify(foto_1970, masa_pelindungan_berakhir)"
+    ]
+  },
+  "Q08": {
+    "kueri": ["classify(penggunaan_ubah, pelanggaran_hak_cipta)"]
+  },
+  "Q09": {
+    "kueri": [
+      "classify(penggunaan_langsung, penggunaan_berizin)",
+      "classify(penggunaan_lisensi, penggunaan_berizin)"
+    ]
+  },
+  "Q10": {
+    "kueri": [
+      "classify(penggunaan_iklan_kelompok, persetujuan_lengkap)",
+      "classify(penggunaan_iklan_kelompok, persetujuan_tidak_lengkap)"
+    ]
+  },
+  "Q11": {
+    "kueri": [
+      "classify(penggunaan_pendidikan_ok, bukan_pelanggaran_hak_cipta)",
+      "classify(penggunaan_pendidikan_tanpa_sumber, bukan_pelanggaran_hak_cipta)"
+    ]
+  },
+  "Q12": {
+    "kueri": [
+      "classify(penggunaan_komersial_01, penggunaan_komersial)",
+      "classify(penggunaan_nonkomersial_01, penggunaan_komersial)"
+    ]
+  },
+  "Q13": {
+    "fakta": [
+      ["foto_pesanan", "rdf_type", "karya_fotografi"],
+      ["foto_pesanan", "konteks_pembuatan", "pesanan"],
+      ["foto_pesanan", "dibuat_oleh", "pembuat_01"]
+    ],
+    "kueri": ["classify(pembuat_01, pencipta_karya)"]
+  },
+  "Q14": {
+    "fakta": [
+      ["foto_pesanan", "rdf_type", "karya_fotografi"],
+      ["foto_pesanan", "konteks_pembuatan", "pesanan"],
+      ["foto_pesanan", "dibuat_oleh", "fotografer_01"]
+    ],
+    "kueri": [
+      "classify(fotografer_01, pencipta_karya)",
+      "classify(fotografer_01, berhak_mencantumkan_nama)"
+    ]
+  },
+  "Q15": {
+    "fakta": [
+      ["aksi_penggandaan", "rdf_type", "penggandaan"],
+      ["aksi_pengumuman", "rdf_type", "pengumuman"],
+      ["aksi_komunikasi", "rdf_type", "komunikasi"],
+      ["aksi_pengadaptasian", "rdf_type", "pengadaptasian"]
+    ],
+    "kueri": [
+      "classify(aksi_penggandaan, perbuatan_hak_ekonomi)",
+      "classify(aksi_pengumuman, perbuatan_hak_ekonomi)",
+      "classify(aksi_komunikasi, perbuatan_hak_ekonomi)",
+      "classify(aksi_pengadaptasian, perbuatan_hak_ekonomi)"
+    ]
+  },
+  "Q16": {
+    "kueri": [
+      "classify(ide_01, hasil_karya_tidak_dilindungi)",
+      "classify(ide_01, ciptaan_dilindungi)"
+    ]
+  },
+  "Q17": {
+    "fakta": [
+      ["lisensi_03", "berlaku_untuk_ciptaan", "foto_2020"],
+      ["lisensi_03", "diberikan_kepada", "pengguna_01"]
+    ],
+    "kueri": [
+      "classify(lisensi_03, lisensi_internal)",
+      "relasi(lisensi_03, masa_lisensi_bulan, Bulan)"
+    ]
+  },
+  "Q18": {
+    "fakta": [["foto_1970", "tahun_acuan", 2026]],
+    "kueri": [
+      "classify(foto_1970, dalam_masa_pelindungan)",
+      "classify(foto_1970, masa_pelindungan_berakhir)"
+    ]
+  },
+  "Q19": {
+    "kueri": ["classify(penggunaan_hilang, pelanggaran_hak_cipta)"]
+  }
+}
