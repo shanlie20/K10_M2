@@ -11,7 +11,7 @@ JENIS_PELANGGARAN = (
     "jawaban_tanpa_sitasi",
 )
 
-STATISTIK = {"diperiksa": 0, "diubah": 0, "aturan_diisi": 0, "chunk_aturan_ditambah": 0, **{j: 0 for j in JENIS_PELANGGARAN}}
+STATISTIK = {"diperiksa": 0, "diubah": 0, "aturan_diisi": 0, **{j: 0 for j in JENIS_PELANGGARAN}}
 
 
 def _tambah_unik(daftar, nilai):
@@ -29,25 +29,21 @@ def _catat(hasil, pelanggaran):
 
 
 def _perbaiki_aturan(aturan, sitasi_langkah, teks_chunk, dasar, pelanggaran):
-    tertulis, turunan = [], {}
+    kandidat_sah = []
     for id_chunk in sitasi_langkah:
         for kandidat in generasi.aturan_di_chunk(teks_chunk[id_chunk]):
-            _tambah_unik(tertulis, kandidat)
-        for kandidat, chunk_aturan in dasar.get(id_chunk, []):
-            turunan.setdefault(kandidat, chunk_aturan)
-    kandidat_sah = tertulis + [a for a in turunan if a not in tertulis]
-    if aturan not in kandidat_sah:
-        if aturan is not None:
-            pelanggaran.append("aturan_tak_tertulis")
-        if len(kandidat_sah) != 1:
-            return None
-        if aturan is None:
-            STATISTIK["aturan_diisi"] += 1
-        aturan = kandidat_sah[0]
-    if aturan not in tertulis:
-        sitasi_langkah.append(turunan[aturan])
-        STATISTIK["chunk_aturan_ditambah"] += 1
-    return aturan
+            _tambah_unik(kandidat_sah, kandidat)
+        for kandidat, _ in dasar.get(id_chunk, []):
+            _tambah_unik(kandidat_sah, kandidat)
+    if aturan in kandidat_sah:
+        return aturan
+    if aturan is not None:
+        pelanggaran.append("aturan_tak_tertulis")
+    if len(kandidat_sah) != 1:
+        return None
+    if aturan is None:
+        STATISTIK["aturan_diisi"] += 1
+    return kandidat_sah[0]
 
 
 def validasi_dan_perbaiki(hasil, chunk_terambil):
@@ -83,8 +79,6 @@ def validasi_dan_perbaiki(hasil, chunk_terambil):
                 sitasi.append(id_chunk)
                 pelanggaran.append("sitasi_langkah_tak_di_kolom")
         aturan = _perbaiki_aturan(langkah["aturan"], sitasi_langkah, teks_chunk, dasar, pelanggaran)
-        for id_chunk in sitasi_langkah:
-            _tambah_unik(sitasi, id_chunk)
         langkah_bersih.append({"klaim": langkah["klaim"], "sitasi": sitasi_langkah, "aturan": aturan})
 
     if not sitasi:
