@@ -7,6 +7,10 @@ import llm
 # Daftar aturan final R1 sampai R18 (beku sejak Milestone 1), satu-satunya ID aturan yang sah.
 ID_ATURAN_SAH = tuple(f"R{i}" for i in range(1, 19))
 POLA_ID_ATURAN = re.compile(r"\bR(\d+)\b")
+# Rujukan "Sumber: S1 Pasal ..." pada chunk aturan, dan kepala chunk S1 serta S2.
+POLA_SUMBER = re.compile(r"Sumber: (S\d+) Pasal (K?\d+)(.*?)(?:\. Catatan|\.?$)")
+POLA_KEPALA_S1 = re.compile(r"^UU 28/2014, (?:.*?, )?Pasal (\d+)(?: ayat \((\d+)\)(?: sampai \((\d+)\))?| angka (\d+))?\.")
+POLA_KEPALA_S2 = re.compile(r"\(S2\), Pasal (K\d+)\.")
 
 PROMPT_SISTEM = (
     "Kamu adalah asisten tanya jawab untuk domain hak cipta foto dan ilustrasi. "
@@ -29,8 +33,9 @@ PROMPT_SISTEM = (
     "termasuk dalam sitasi jawaban) serta aturan.\n"
     "7. ID aturan yang sah hanya R1 sampai R18. Potongan konteks yang memuat aturan ditandai "
     "(memuat aturan Rn) di samping labelnya. Isi aturan pada sebuah klaim hanya dengan ID yang "
-    "ditandai pada potongan yang kamu sitasi untuk klaim itu. Jika klaim tidak bersandar pada aturan "
-    "bertanda, isi aturan dengan null.\n"
+    "ditandai pada potongan yang kamu sitasi untuk klaim itu. Potongan bertanda (dasar aturan Rn) adalah "
+    "sumber aturan Rn, sehingga klaim yang bersandar padanya diisi Rn. Jika klaim tidak bersandar pada "
+    "aturan bertanda, isi aturan dengan null.\n"
     "8. Masa berlaku N bulan sejak tanggal tertentu berakhir pada tanggal yang sama N bulan kemudian, "
     "tanpa dikurangi satu hari (12 bulan sejak 5 Mei 2026 berakhir pada 5 Mei 2027). Tulis tiap langkah "
     "hitungan sebagai klaim tersendiri.\n"
@@ -57,7 +62,9 @@ PROMPT_CUKUP = (
     "perlu menyebut jawaban akhirnya secara eksplisit.\n"
     "Isi cukup dengan false hanya jika pertanyaan menanyakan hal khusus yang tidak ada sama sekali di konteks, "
     "misalnya nama orang atau jabatan, angka, tarif, denda, jumlah, atau aturan negara dan lembaga lain.\n"
-    "Jika ragu, isi true.\n"
+    "Isi false juga jika pertanyaan bergantung pada istilah atau jenis khusus, misalnya nama jenis lisensi, "
+    "produk, atau layanan, yang tidak disebut di potongan konteks mana pun.\n"
+    "Selain itu, jika ragu, isi true.\n"
     "Isi alasan dengan satu kalimat yang menyebut informasi apa yang dicari dan ada atau tidaknya di konteks.\n"
     "Balas hanya dengan satu objek JSON: "
     '{"alasan": "<satu kalimat>", "cukup": <true atau false>}'
@@ -83,12 +90,50 @@ def aturan_di_chunk(teks):
     return ditemukan
 
 
+# Apakah kepala chunk sumber cocok dengan rujukan (kode, pasal, rincian ayat atau angka) pada sebuah aturan.
+def _cocok_sumber(chunk, kode, pasal, rincian):
+    if chunk.get("sumber") != kode:
+        return False
+    if kode == "S2":
+        kepala = POLA_KEPALA_S2.search(chunk["teks"][:120])
+        return bool(kepala) and kepala.group(1) == pasal
+    kepala = POLA_KEPALA_S1.match(chunk["teks"])
+    if not kepala or kepala.group(1) != pasal:
+        return False
+    angka = re.search(r"angka (\d+)", rincian)
+    if angka:
+        return kepala.group(4) == angka.group(1)
+    ayat = [int(a) for a in re.findall(r"\((\d+)\)", rincian)]
+    if not ayat or not kepala.group(2):
+        return True
+    awal = int(kepala.group(2))
+    akhir = int(kepala.group(3) or awal)
+    return any(awal <= a <= akhir for a in ayat)
+
+
+# Peta ID chunk sumber ke daftar (ID aturan, ID chunk aturan) berdasarkan chunk aturan yang ikut terambil.
+def dasar_aturan(chunks):
+    peta = {}
+    for aturan in chunks:
+        sumber = POLA_SUMBER.search(aturan["teks"])
+        kepala = re.match(r"(R\d+)\.", aturan["teks"])
+        if not sumber or not kepala or kepala.group(1) not in ID_ATURAN_SAH:
+            continue
+        for c in chunks:
+            if _cocok_sumber(c, *sumber.groups()):
+                peta.setdefault(c["id"], []).append((kepala.group(1), aturan["id"]))
+    return peta
+
+
 # Gabungkan chunk menjadi konteks, tiap potongan diberi label [ID] dan penanda aturan bila memuatnya.
 def bangun_konteks(chunks):
+    dasar = dasar_aturan(chunks)
     blok = []
     for c in chunks:
         aturan = aturan_di_chunk(c["teks"])
         penanda = f" (memuat aturan {', '.join(aturan)})" if aturan else ""
+        if c["id"] in dasar:
+            penanda += f" (dasar aturan {', '.join(a for a, _ in dasar[c['id']])})"
         blok.append(f"[{c['id']}]{penanda}\n{c['teks']}")
     return "\n\n".join(blok)
 
@@ -198,6 +243,13 @@ def periksa_kecukupan(pertanyaan, chunks):
     return _ke_bool(hasil["cukup"]), str(hasil.get("alasan", "")).strip()
 
 
+# Chunk contoh berisi tanggal rekaan, jadi hanya dipakai bila pertanyaan menyebut angka agar tanggalnya tidak disalin.
+def saring_contoh(pertanyaan, chunks):
+    if re.search(r"\d", pertanyaan):
+        return list(chunks)
+    return [c for c in chunks if "Contoh penerapan" not in c["teks"][:120]]
+
+
 # Titik masuk: tanpa chunk atau konteks tidak cukup abstain, JSON rusak diulang satu kali, tetap gagal maka abstain.
 def buat_jawaban_llm(pertanyaan, chunk_terambil):
     if not chunk_terambil:
@@ -218,6 +270,7 @@ def buat_jawaban_llm(pertanyaan, chunk_terambil):
             "sitasi": [],
             "langkah_penalaran": [],
         }
+    chunk_terambil = saring_contoh(pertanyaan, chunk_terambil) or chunk_terambil
     mentah = _panggil(pertanyaan, chunk_terambil)
     if mentah is None:
         STATISTIK["diulang"] += 1

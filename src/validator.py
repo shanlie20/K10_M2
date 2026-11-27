@@ -13,7 +13,7 @@ JENIS_PELANGGARAN = (
 )
 
 # Penghitung untuk laporan: jawaban diperiksa, jawaban diubah, jumlah per jenis pelanggaran, dan aturan yang diisi.
-STATISTIK = {"diperiksa": 0, "diubah": 0, "aturan_diisi": 0, **{j: 0 for j in JENIS_PELANGGARAN}}
+STATISTIK = {"diperiksa": 0, "diubah": 0, "aturan_diisi": 0, "chunk_aturan_ditambah": 0, **{j: 0 for j in JENIS_PELANGGARAN}}
 
 
 def _tambah_unik(daftar, nilai):
@@ -31,26 +31,34 @@ def _catat(hasil, pelanggaran):
     return hasil
 
 
-# Aturan yang dipakai klaim harus sah dan tertulis di chunk yang disitasi klaim itu, kalau tidak diganti atau dikosongkan.
-def _perbaiki_aturan(aturan, sitasi_langkah, teks_chunk, pelanggaran):
-    tertulis = []
+# Aturan klaim harus tertulis di chunk tersitasi atau bersumber dari chunk itu, kalau tidak diganti atau dikosongkan.
+def _perbaiki_aturan(aturan, sitasi_langkah, teks_chunk, dasar, pelanggaran):
+    tertulis, turunan = [], {}
     for id_chunk in sitasi_langkah:
         for kandidat in generasi.aturan_di_chunk(teks_chunk[id_chunk]):
             _tambah_unik(tertulis, kandidat)
-    if aturan is not None and aturan in tertulis:
-        return aturan
-    if aturan is not None:
-        pelanggaran.append("aturan_tak_tertulis")
-    if len(tertulis) == 1:
+        for kandidat, chunk_aturan in dasar.get(id_chunk, []):
+            turunan.setdefault(kandidat, chunk_aturan)
+    kandidat_sah = tertulis + [a for a in turunan if a not in tertulis]
+    if aturan not in kandidat_sah:
+        if aturan is not None:
+            pelanggaran.append("aturan_tak_tertulis")
+        if len(kandidat_sah) != 1:
+            return None
         if aturan is None:
             STATISTIK["aturan_diisi"] += 1
-        return tertulis[0]
-    return None
+        aturan = kandidat_sah[0]
+    # Chunk aturan ikut disitasi agar ID aturan selalu tertulis di salah satu chunk yang disitasi klaim.
+    if aturan not in tertulis:
+        sitasi_langkah.append(turunan[aturan])
+        STATISTIK["chunk_aturan_ditambah"] += 1
+    return aturan
 
 
 # Titik masuk: periksa hasil generasi terhadap chunk terambil dan kembalikan hasil yang valid.
 def validasi_dan_perbaiki(hasil, chunk_terambil):
     teks_chunk = {c["id"]: c["teks"] for c in chunk_terambil}
+    dasar = generasi.dasar_aturan(chunk_terambil)
     pelanggaran = []
 
     # Saat abstain, sitasi dan langkah penalaran harus kosong.
@@ -83,7 +91,9 @@ def validasi_dan_perbaiki(hasil, chunk_terambil):
             if id_chunk not in sitasi:
                 sitasi.append(id_chunk)
                 pelanggaran.append("sitasi_langkah_tak_di_kolom")
-        aturan = _perbaiki_aturan(langkah["aturan"], sitasi_langkah, teks_chunk, pelanggaran)
+        aturan = _perbaiki_aturan(langkah["aturan"], sitasi_langkah, teks_chunk, dasar, pelanggaran)
+        for id_chunk in sitasi_langkah:
+            _tambah_unik(sitasi, id_chunk)
         langkah_bersih.append({"klaim": langkah["klaim"], "sitasi": sitasi_langkah, "aturan": aturan})
 
     # Jawaban tanpa satu pun sitasi valid tidak boleh disajikan sebagai jawaban.
