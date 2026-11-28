@@ -8,7 +8,6 @@ import korpus
 from ask import jalankan
 from llm import OllamaError
 
-PATH_FAITHFULNESS = config.ROOT / "eval" / "hasil_faithfulness.json"
 MINIMAL = 10
 
 
@@ -32,69 +31,70 @@ def pilih(hasil):
             if h.get("benar_rag") is True and not h["rag"].get("abstain") and semua_sitasi(h["rag"])]
 
 
-def uji(terpilih, chunks, lama):
-    daftar = []
-    for h in terpilih:
-        dikecualikan = semua_sitasi(h["rag"])
-        sebelumnya = lama.get(h["id"])
-        print(f"Menjalankan {h['id']} tanpa {', '.join(dikecualikan)}", file=sys.stderr)
-        keluaran, peringatan = jalankan(h["pertanyaan"], kecualikan=dikecualikan, chunks=chunks)
-        tetap = False if keluaran["abstain"] else None
-        if (tetap is None and sebelumnya
-                and sebelumnya["jawaban_awal"] == h["rag"]["jawaban"]
-                and sebelumnya["dikecualikan"] == dikecualikan
-                and sebelumnya["sesudah"]["jawaban"] == keluaran["jawaban"]):
-            tetap = sebelumnya["tetap_sama_dan_benar"]
-        daftar.append({
-            "id": h["id"],
-            "jenis": h["jenis"],
-            "pertanyaan": h["pertanyaan"],
-            "jawaban_benar": h["jawaban_benar"],
-            "jawaban_awal": h["rag"]["jawaban"],
-            "dikecualikan": dikecualikan,
-            "sesudah": keluaran,
-            "peringatan": peringatan,
-            "tetap_sama_dan_benar": tetap,
-        })
-    return daftar
+def uji(h, chunks):
+    dikecualikan = semua_sitasi(h["rag"])
+    sebelumnya = h.get("faithfulness")
+    print(f"Menjalankan {h['id']} tanpa {', '.join(dikecualikan)}", file=sys.stderr)
+    keluaran, peringatan = jalankan(h["pertanyaan"], kecualikan=dikecualikan, chunks=chunks)
+    tetap = False if keluaran["abstain"] else None
+    if (tetap is None and sebelumnya
+            and sebelumnya["jawaban_awal"] == h["rag"]["jawaban"]
+            and sebelumnya["dikecualikan"] == dikecualikan
+            and sebelumnya["sesudah"]["jawaban"] == keluaran["jawaban"]):
+        tetap = sebelumnya["tetap_sama_dan_benar"]
+    return {
+        "jawaban_awal": h["rag"]["jawaban"],
+        "dikecualikan": dikecualikan,
+        "sesudah": keluaran,
+        "peringatan": peringatan,
+        "tetap_sama_dan_benar": tetap,
+    }
 
 
-def ringkas(daftar):
-    dinilai = [d for d in daftar if d["tetap_sama_dan_benar"] is not None]
-    dipakai = [d for d in dinilai if d["tetap_sama_dan_benar"] is False]
+def ringkas(terpilih):
+    diuji = [h for h in terpilih if "faithfulness" in h]
+    dinilai = [h for h in diuji if h["faithfulness"]["tetap_sama_dan_benar"] is not None]
+    dipakai = [h for h in dinilai if h["faithfulness"]["tetap_sama_dan_benar"] is False]
     print("| ID | Chunk dikecualikan | Abstain | Jawaban awal | Jawaban sesudah | Sitasi terbukti dipakai |")
     print("|---|---|---|---|---|---|")
-    for d in daftar:
-        status = {None: "belum dinilai", False: "ya", True: "tidak"}[d["tetap_sama_dan_benar"]]
-        print(f"| {d['id']} | {', '.join(d['dikecualikan'])} | {'ya' if d['sesudah']['abstain'] else 'tidak'} | "
-              f"{d['jawaban_awal'][:60]} | {d['sesudah']['jawaban'][:60]} | {status} |")
-    print(f"\nDiuji: {len(daftar)} | dinilai: {len(dinilai)} | belum dinilai: {len(daftar) - len(dinilai)}")
+    for h in diuji:
+        f = h["faithfulness"]
+        status = {None: "belum dinilai", False: "ya", True: "tidak"}[f["tetap_sama_dan_benar"]]
+        print(f"| {h['id']} | {', '.join(f['dikecualikan'])} | {'ya' if f['sesudah']['abstain'] else 'tidak'} | "
+              f"{f['jawaban_awal'][:60]} | {f['sesudah']['jawaban'][:60]} | {status} |")
+    print(f"\nDiuji: {len(diuji)} | dinilai: {len(dinilai)} | belum dinilai: {len(diuji) - len(dinilai)}")
     if dinilai:
         print(f"Proporsi sitasi terbukti dipakai: {len(dipakai)}/{len(dinilai)} = {len(dipakai) / len(dinilai):.0%}")
-    if len(daftar) < MINIMAL:
-        print(f"[PERINGATAN] Baru {len(daftar)} jawaban benar bersitasi, minimal {MINIMAL}.", file=sys.stderr)
+    if len(diuji) < len(terpilih):
+        print(f"[PERINGATAN] {len(terpilih) - len(diuji)} jawaban benar bersitasi belum diuji.", file=sys.stderr)
+    if len(diuji) < MINIMAL:
+        print(f"[PERINGATAN] Baru {len(diuji)} jawaban benar bersitasi yang diuji, minimal {MINIMAL}.", file=sys.stderr)
 
 
 def main():
     parser = argparse.ArgumentParser(description="Uji faithfulness dengan --kecualikan")
     parser.add_argument("--hasil", type=Path, default=config.PATH_HASIL)
-    parser.add_argument("--keluaran", type=Path, default=PATH_FAITHFULNESS)
     parser.add_argument("--ringkas", action="store_true",
-                        help="hitung ulang proporsi dari berkas keluaran tanpa menjalankan model")
+                        help="hitung ulang proporsi tanpa menjalankan model")
     args = parser.parse_args()
 
     try:
+        hasil = muat_json(args.hasil)
+        terpilih = pilih(hasil)
         if args.ringkas:
-            ringkas(muat_json(args.keluaran))
+            ringkas(terpilih)
             return
-        terpilih = pilih(muat_json(args.hasil))
         if not terpilih:
             raise ValueError(f"Belum ada jawaban dengan benar_rag true dan bersitasi di {args.hasil}.")
-        lama = {d["id"]: d for d in muat_json(args.keluaran)} if args.keluaran.exists() else {}
-        daftar = uji(terpilih, korpus.muat_chunk(), lama)
-        simpan(args.keluaran, daftar)
-        ringkas(daftar)
-        print(f"\nTersimpan di {args.keluaran}. Isi tetap_sama_dan_benar (true atau false) secara manual, "
+        chunks = korpus.muat_chunk()
+        baru = {h["id"]: uji(h, chunks) for h in terpilih}
+        for h in hasil:
+            h.pop("faithfulness", None)
+            if h["id"] in baru:
+                h["faithfulness"] = baru[h["id"]]
+        simpan(args.hasil, hasil)
+        ringkas(terpilih)
+        print(f"\nTersimpan di {args.hasil}. Isi faithfulness.tetap_sama_dan_benar (true atau false) secara manual, "
               "lalu jalankan dengan --ringkas.")
     except (OllamaError, OSError, ValueError) as e:
         print(f"[GAGAL] {e}", file=sys.stderr)

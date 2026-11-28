@@ -154,17 +154,17 @@
   {
     "id": "Q20",
     "jenis": "twist",
-    "pertanyaan": "Warta IFN memublikasikan sebuah ilustrasi karya mahasiswa di situs webnya tanpa mencantumkan nama pembuatnya. Apakah publikasi itu memenuhi kebijakan penggunaan foto dan ilustrasi Warta IFN?",
-    "jawaban_benar": "Tidak. Pasal K1 mewajibkan setiap foto atau ilustrasi yang dipublikasikan di Warta IFN mencantumkan nama pembuatnya, sehingga publikasi tanpa nama pembuat tidak memenuhi kebijakan.",
+    "pertanyaan": "Seorang staf redaksi Warta IFN memotret kegiatan kampus sebagai bagian dari tugasnya. Warta IFN memublikasikan foto itu di situs webnya hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tersebut. Apakah publikasi itu memenuhi kebijakan Warta IFN?",
+    "jawaban_benar": "Tidak. Pasal K1 mewajibkan setiap foto yang dipublikasikan di Warta IFN mencantumkan nama pembuatnya, yaitu orang yang membuat foto, sehingga keterangan \"Dok. Warta IFN\" tanpa nama staf tidak memenuhi kebijakan.",
     "aturan_terkait": ["R17"],
     "sumber_terkait": ["S2", "S3"]
   },
   {
     "id": "Q21",
     "jenis": "twist",
-    "pertanyaan": "Warta IFN mengunggah foto kegiatan seminar di akun media sosial resminya tanpa nama fotografer. Apakah kewajiban mencantumkan nama pembuat menurut kebijakan Warta IFN juga berlaku di akun media sosial, atau hanya di situs web?",
-    "jawaban_benar": "Berlaku juga di akun media sosial. Kebijakan berlaku untuk foto dan ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN, sehingga unggahan tanpa nama fotografer tidak memenuhi Pasal K1.",
-    "aturan_terkait": ["R17"],
+    "pertanyaan": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 5 Mei 2026 tanpa menyebutkan jangka waktu dalam izinnya. Menurut kebijakan Warta IFN, apakah lisensi itu masih berlaku pada 1 Juni 2027?",
+    "jawaban_benar": "Tidak. Pasal K2 menetapkan lisensi internal berlaku 12 bulan sejak tanggal pemberian, jadi berakhir pada 5 Mei 2027 dan sudah lewat pada 1 Juni 2027.",
+    "aturan_terkait": ["R18"],
     "sumber_terkait": ["S2", "S3"]
   },
   {
