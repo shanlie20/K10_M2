@@ -25,7 +25,7 @@
           "sitasi": [
             "S1_c069"
           ],
-          "aturan": null
+          "aturan": "R2"
         },
         {
           "klaim": "Gambar atau ilustrasi yang dipublikasikan di Warta IFN wajib mencantumkan nama pembuatnya sesuai kebijakan Warta IFN.",
@@ -47,7 +47,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, jika orisinal.",
+    "tanpa_retrieval": "Ya, gambar atau ilustrasi yang merupakan karya seni asli dilindungi hak cipta.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -78,11 +78,11 @@
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Potret didefinisikan sebagai karya fotografi dengan objek manusia sesuai UU 28/2014 Pasal 1 angka 10.",
+          "klaim": "Potret didefinisikan sebagai karya fotografi dengan objek manusia sesuai UU 28/2014.",
           "sitasi": [
             "S1_c010"
           ],
-          "aturan": null
+          "aturan": "R3"
         },
         {
           "klaim": "Foto dengan objek manusia termasuk Potret karena Potret adalah karya fotografi dengan objek manusia.",
@@ -92,21 +92,14 @@
           "aturan": "R3"
         },
         {
-          "klaim": "Karya fotografi termasuk dalam Ciptaan yang dilindungi sesuai UU 28/2014 Pasal 40 ayat (1) huruf k.",
+          "klaim": "Karya fotografi dan Potret termasuk Ciptaan yang dilindungi sesuai UU 28/2014.",
           "sitasi": [
             "S1_c069"
           ],
-          "aturan": null
+          "aturan": "R1"
         },
         {
-          "klaim": "Potret termasuk dalam Ciptaan yang dilindungi sesuai UU 28/2014 Pasal 40 ayat (1) huruf l.",
-          "sitasi": [
-            "S1_c069"
-          ],
-          "aturan": null
-        },
-        {
-          "klaim": "Foto dengan objek manusia yang telah diwujudkan dalam bentuk nyata termasuk Ciptaan yang dilindungi karena foto tersebut termasuk karya fotografi yang dilindungi.",
+          "klaim": "Foto dengan objek manusia yang telah diwujudkan dalam bentuk nyata termasuk Ciptaan yang dilindungi.",
           "sitasi": [
             "S1_c070"
           ],
@@ -125,7 +118,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, jika berfokus wajah. Dilindungi sebagai karya cipta jika asli.",
+    "tanpa_retrieval": "Tidak, foto yang objeknya manusia tidak selalu termasuk potret (potret harus berfokus pada wajah). Namun, foto yang merupakan karya seni (original) dilindungi hak cipta sesuai UU No. 28 Tahun 2006.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -149,7 +142,8 @@
       "abstain": false,
       "sitasi": [
         "S3_c04",
-        "S1_c071"
+        "S1_c071",
+        "S1_c091"
       ],
       "langkah_penalaran": [
         {
@@ -160,9 +154,16 @@
           "aturan": "R4"
         },
         {
-          "klaim": "UU 28/2014 Pasal 41 mengonfirmasi bahwa hasil karya yang tidak dilindungi Hak Cipta meliputi ide, prosedur, sistem, metode, konsep, prinsip, temuan atau data.",
+          "klaim": "UU 28/2014 Pasal 41 mengonfirmasi bahwa hasil karya yang tidak dilindungi Hak Cipta meliputi hasil karya yang belum diwujudkan dalam bentuk nyata dan ide, prosedur, sistem, metode, konsep, prinsip, temuan atau data.",
           "sitasi": [
             "S1_c071"
+          ],
+          "aturan": "R4"
+        },
+        {
+          "klaim": "Karya fotografi dan Potret adalah Ciptaan yang dilindungi sesuai dengan UU 28/2014 Pasal 40 ayat (1) huruf k dan l.",
+          "sitasi": [
+            "S1_c091"
           ],
           "aturan": null
         }
@@ -179,7 +180,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Tidak. Hak cipta melindungi ekspresi karya, bukan ide, konsep, atau data.",
+    "tanpa_retrieval": "Tidak. Ide, konsep, dan data tidak dilindungi sebagai karya cipta. Hanya ekspresi karya yang orisinal yang dilindungi.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -200,12 +201,11 @@
     ],
     "rag": {
       "pertanyaan": "Sebuah foto asli dimodifikasi menjadi karya kedua, lalu karya kedua itu diadaptasi lagi menjadi karya ketiga. Apakah karya kedua dan ketiga dilindungi sebagai Ciptaan?",
-      "jawaban": "Ya",
+      "jawaban": "Ya, karya kedua dan ketiga dilindungi sebagai Ciptaan.",
       "abstain": false,
       "sitasi": [
-        "S1_c069",
-        "S3_c01",
-        "S3_c05"
+        "S3_c05",
+        "S1_c069"
       ],
       "langkah_penalaran": [
         {
@@ -213,21 +213,28 @@
           "sitasi": [
             "S1_c069"
           ],
-          "aturan": null
+          "aturan": "R1"
         },
         {
-          "klaim": "Karya fotografi yang dimodifikasi menjadi karya kedua dilindungi sebagai Ciptaan tersendiri sesuai UU 28/2014.",
+          "klaim": "Karya turunan seperti terjemahan, tafsir, saduran, adaptasi, aransemen, modifikasi, dan karya hasil transformasi dilindungi sebagai Ciptaan tersendiri tanpa mengurangi Hak Cipta atas Ciptaan asli.",
           "sitasi": [
-            "S1_c069"
+            "S3_c05"
           ],
-          "aturan": null
+          "aturan": "R5"
         },
         {
-          "klaim": "Karya kedua yang diadaptasi menjadi karya ketiga dilindungi sebagai Ciptaan tersendiri sesuai UU 28/2014.",
+          "klaim": "Karya kedua yang merupakan adaptasi dari foto asli dilindungi sebagai Ciptaan karena adaptasi termasuk dalam karya turunan yang dilindungi.",
           "sitasi": [
-            "S1_c069"
+            "S3_c05"
           ],
-          "aturan": null
+          "aturan": "R5"
+        },
+        {
+          "klaim": "Karya ketiga yang merupakan adaptasi dari karya kedua juga dilindungi sebagai Ciptaan karena adaptasi termasuk dalam karya turunan yang dilindungi.",
+          "sitasi": [
+            "S3_c05"
+          ],
+          "aturan": "R5"
         }
       ],
       "chunk_terambil": [
@@ -242,7 +249,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, jika memiliki keaslian yang cukup.",
+    "tanpa_retrieval": "Ya, jika memiliki keaslian dan kreativitas yang cukup.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -269,25 +276,25 @@
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Kebijakan Warta IFN memerlukan setiap foto atau ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN wajib mencantumkan nama pembuatnya.",
+          "klaim": "Kebijakan Warta IFN memerlukan setiap foto atau ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN untuk mencantumkan nama pembuatnya.",
           "sitasi": [
             "S2_c02"
           ],
-          "aturan": null
+          "aturan": "R17"
         },
         {
-          "klaim": "Ilustrasi karya Sari yang dipublikasikan dengan keterangan 'Ilustrasi: Sari' memenuhi kewajiban mencantumkan nama pembuat karena keterangan tersebut secara eksplisit menyebutkan nama pembuatnya.",
+          "klaim": "Ilustrasi karya Sari yang dipublikasikan dengan keterangan \"Ilustrasi: Sari\" memenuhi kewajiban mencantumkan nama pembuat karena keterangan tersebut secara eksplisit menyebutkan nama pembuatnya.",
           "sitasi": [
             "S2_c02"
           ],
-          "aturan": null
+          "aturan": "R17"
         },
         {
-          "klaim": "Foto karya Budi yang dipublikasikan tanpa keterangan nama pun tidak memenuhi kewajiban mencantumkan nama pembuatnya karena tidak ada keterangan nama pembuat.",
+          "klaim": "Foto karya Budi yang dipublikasikan tanpa keterangan nama apa pun tidak memenuhi kewajiban mencantumkan nama pembuatnya karena tidak ada keterangan nama pembuat.",
           "sitasi": [
             "S2_c02"
           ],
-          "aturan": null
+          "aturan": "R17"
         }
       ],
       "chunk_terambil": [
@@ -302,7 +309,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Warta IFN tidak memenuhi kewajiban mencantumkan nama pembuat.",
+    "tanpa_retrieval": "Ilustrasi karya Sari",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -326,27 +333,20 @@
       "abstain": false,
       "sitasi": [
         "S2_c03",
-        "S2_c05"
+        "S2_c01"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Kebijakan Warta IFN menentukan masa berlaku Lisensi internal atas foto berdasarkan Pasal K2.",
+          "klaim": "Kebijakan Warta IFN menyatakan bahwa lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian.",
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         },
         {
-          "klaim": "Pasal K2 menyatakan bahwa Lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian.",
+          "klaim": "UU 28/2014 tidak mengubah masa berlaku lisensi internal atas foto yang diatur dalam kebijakan Warta IFN.",
           "sitasi": [
-            "S2_c03"
-          ],
-          "aturan": null
-        },
-        {
-          "klaim": "Contoh penerapan 2 dalam kebijakan Warta IFN mengonfirmasi bahwa Lisensi internal berlaku sampai 1 Maret 2027 jika diberikan pada 1 Maret 2026.",
-          "sitasi": [
-            "S2_c05"
+            "S2_c01"
           ],
           "aturan": null
         }
@@ -363,7 +363,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Tidak tersedia informasi spesifik.",
+    "tanpa_retrieval": "1 tahun",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -394,21 +394,28 @@
           "sitasi": [
             "S1_c091"
           ],
-          "aturan": null
+          "aturan": "R9"
         },
         {
-          "klaim": "Masa pelindungan karya fotografi yang pertama kali diumumkan pada tahun 1970 berakhir pada tahun 1970 + 50 tahun = 2020.",
+          "klaim": "Masa pelindungan karya fotografi berakhir 50 tahun setelah pertama kali diumumkan.",
           "sitasi": [
             "S1_c091"
           ],
-          "aturan": null
+          "aturan": "R9"
         },
         {
-          "klaim": "Tahun 2026 berada di luar masa pelindungan yang berakhir pada tahun 2020.",
+          "klaim": "Karya fotografi yang pertama kali diumumkan pada tahun 1970 berakhir pada tahun 1970 + 50 = 2020.",
           "sitasi": [
             "S1_c091"
           ],
-          "aturan": null
+          "aturan": "R9"
+        },
+        {
+          "klaim": "Pada tahun 2026, karya fotografi tersebut telah melebihi masa pelindungan yang berakhir pada tahun 2020.",
+          "sitasi": [
+            "S1_c091"
+          ],
+          "aturan": "R9"
         }
       ],
       "chunk_terambil": [
@@ -423,7 +430,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Tidak. Karya fotografi yang pertama kali diumumkan pada tahun 1970 umumnya berakhir masa pelindungan pada tahun 2020 (50 tahun setelah publikasi), sehingga pada tahun 2026 tidak lagi dilindungi.",
+    "tanpa_retrieval": "Tidak, masa pelindungannya berakhir pada tahun 2020.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -450,18 +457,11 @@
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Penggunaan yang menghilangkan, mengubah, atau merusak informasi elektronik Hak Cipta yang dimiliki Pencipta merupakan pelanggaran Hak Cipta.",
+          "klaim": "Penggunaan yang menghilangkan, mengubah, atau merusak informasi elektronik Hak Cipta yang dimiliki Pencipta merupakan pelanggaran.",
           "sitasi": [
             "S1_c035"
           ],
-          "aturan": null
-        },
-        {
-          "klaim": "Informasi elektronik Hak Cipta yang dilekatkan Pencipta pada sebuah foto termasuk dalam informasi elektronik Hak Cipta yang dimiliki Pencipta.",
-          "sitasi": [
-            "S1_c035"
-          ],
-          "aturan": null
+          "aturan": "R16"
         }
       ],
       "chunk_terambil": [
@@ -476,7 +476,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya",
+    "tanpa_retrieval": "Ya, perbuatan tersebut merupakan pelanggaran hak cipta. Mengubah informasi elektronik hak cipta yang dilekatkan oleh pencipta tanpa izin melanggar hak eksklusif pencipta atas karya tersebut sesuai dengan UU No. 28 Tahun 2014 tentang Kekayaan Intelektual Indonesia.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -500,18 +500,27 @@
       "jawaban": "Ya",
       "abstain": false,
       "sitasi": [
+        "S3_c11",
+        "S2_c06",
         "S1_c020"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Penggunaan Ciptaan yang memperoleh izin langsung dari Pencipta dianggap sebagai Penggunaan Berizin sesuai dengan definisi dalam UU 28/2014.",
+          "klaim": "Penggunaan Berizin didefinisikan sebagai penggunaan yang memperoleh izin dari Pencipta atau Pemegang Hak Cipta.",
           "sitasi": [
-            "S1_c020"
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pengguna yang memakai foto dengan izin langsung dari Pencipta memperoleh izin dari Pencipta.",
+          "sitasi": [
+            "S2_c06"
           ],
           "aturan": null
         },
         {
-          "klaim": "Penggunaan Ciptaan yang memperoleh Lisensi dari Pemegang Hak Cipta juga dianggap sebagai Penggunaan Berizin sesuai dengan definisi dalam UU 28/2014.",
+          "klaim": "Pengguna yang memakai foto berdasarkan Lisensi dari Pemegang Hak Cipta memperoleh izin dari Pemegang Hak Cipta.",
           "sitasi": [
             "S1_c020"
           ],
@@ -530,7 +539,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, keduanya Penggunaan Berizin.  \n- Pengguna pertama memiliki izin langsung dari Pencipta (yang biasanya menjadi Pemegang Hak Cipta).  \n- Pengguna kedua menggunakan foto berdasarkan Lisensi dari Pemegang Hak Cipta.  \nKedua izin tersebut sah sesuai ketentuan hak cipta.",
+    "tanpa_retrieval": "Ya",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -556,29 +565,29 @@
       "jawaban": "Tidak",
       "abstain": false,
       "sitasi": [
-        "S1_c040",
         "S3_c14",
+        "S1_c040",
         "S2_c06"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "UU 28/2014, BAB II HAK CIPTA, Bagian Ketiga Hak Ekonomi, Paragraf 2 Hak Ekonomi atas Potret, Pasal 12 ayat (2) menyatakan bahwa penggunaan potret yang memuat dua orang atau lebih untuk reklame atau periklanan secara komersial memerlukan persetujuan dari semua orang yang ada dalam potret atau ahli warisnya.",
+          "klaim": "Persetujuan yang diperlukan untuk foto yang memuat dua orang dipakai untuk iklan komersial adalah persetujuan dari semua orang yang ada dalam foto.",
           "sitasi": [
-            "S1_c040"
+            "S3_c14"
           ],
-          "aturan": null
+          "aturan": "R14"
         },
         {
-          "klaim": "Kebijakan foto dan ilustrasi Warta IFN (S2) tidak relevan untuk menentukan persetujuan atas foto yang memuat dua orang untuk iklan komersial karena pertanyaan berfokus pada hak cipta berdasarkan UU 28/2014, bukan kebijakan internal media.",
+          "klaim": "Kebijakan Warta IFN menyatakan bahwa lisensi internal memerlukan izin tertulis dari Pencipta atau Pemegang Hak Cipta untuk menggunakan foto.",
           "sitasi": [
             "S2_c06"
           ],
           "aturan": null
         },
         {
-          "klaim": "Persetujuan yang diperlukan untuk foto yang memuat dua orang dipakai untuk iklan komersial adalah persetujuan dari semua orang yang ada dalam foto, bukan hanya satu orang.",
+          "klaim": "UU 28/2014 Pasal 12 ayat (2) menyatakan bahwa penggunaan potret yang memuat dua orang atau lebih untuk reklame atau periklanan komersial wajib meminta persetujuan dari semua orang yang ada dalam potret.",
           "sitasi": [
-            "S3_c14"
+            "S1_c040"
           ],
           "aturan": "R14"
         }
@@ -595,7 +604,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Tidak. Persetujuan yang diperlukan belum terpenuhi karena kedua orang dalam foto harus memberi persetujuan secara terpisah. Hanya satu orang yang memberi persetujuan tidak cukup untuk memenuhi syarat hukum.",
+    "tanpa_retrieval": "Tidak. Persetujuan yang diperlukan tidak terpenuhi karena kedua orang yang terlihat dalam foto harus memberikan persetujuan secara terpisah.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -626,14 +635,14 @@
           "sitasi": [
             "S1_c074"
           ],
-          "aturan": null
+          "aturan": "R15"
         },
         {
           "klaim": "Penggunaan Ciptaan untuk pendidikan yang tidak mencantumkan sumber secara lengkap dianggap pelanggaran Hak Cipta.",
           "sitasi": [
             "S1_c074"
           ],
-          "aturan": null
+          "aturan": "R15"
         }
       ],
       "chunk_terambil": [
@@ -648,7 +657,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "yang mencantumkan sumber secara lengkap",
+    "tanpa_retrieval": "Yang mencantumkan sumber secara lengkap tidak dianggap pelanggaran.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -675,18 +684,18 @@
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Penggunaan foto oleh Warta IFN untuk iklan produk berbayar termasuk Penggunaan Secara Komersial karena iklan produk berbayar bertujuan memperoleh keuntungan ekonomi.",
+          "klaim": "Penggunaan foto oleh Warta IFN untuk iklan produk berbayar termasuk Penggunaan Secara Komersial karena iklan produk berbayar bertujuan memperoleh keuntungan ekonomi dari berbagai sumber atau berbayar.",
           "sitasi": [
             "S1_c024"
           ],
-          "aturan": null
+          "aturan": "R10"
         },
         {
-          "klaim": "Penggunaan foto oleh dosen untuk slide kuliah tanpa tujuan komersial tidak termasuk Penggunaan Secara Komersial karena tidak ada tujuan memperoleh keuntungan ekonomi.",
+          "klaim": "Penggunaan foto oleh dosen untuk slide kuliah tanpa tujuan komersial tidak termasuk Penggunaan Secara Komersial karena tidak ada tujuan memperoleh keuntungan ekonomi dari berbagai sumber atau berbayar.",
           "sitasi": [
             "S1_c024"
           ],
-          "aturan": null
+          "aturan": "R10"
         }
       ],
       "chunk_terambil": [
@@ -701,7 +710,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Penggunaan yang tergolong Penggunaan Secara Komersial adalah Warta IFN memakai foto untuk iklan produk berbayar.",
+    "tanpa_retrieval": "Warta IFN menggunakan foto untuk iklan produk berbayar termasuk penggunaan secara komersial, sedangkan dosen menggunakan foto untuk slide kuliah tanpa tujuan komersial tidak termasuk penggunaan komersial. \n\nJawaban: **Warta IFN**.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -721,22 +730,14 @@
     ],
     "rag": {
       "pertanyaan": "Siapa Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain?",
-      "jawaban": "Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain, adalah pihak yang membuat foto tersebut.",
+      "jawaban": "Pihak yang membuat foto tersebut",
       "abstain": false,
       "sitasi": [
-        "S1_c065",
         "S3_c06"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Dalam UU 28/2014, Pasal 36, kecuali diperjanjikan lain, Pencipta dan Pemegang Hak Cipta atas Ciptaan yang dibuat dalam hubungan kerja atau berdasarkan pesanan adalah pihak yang membuat Ciptaan.",
-          "sitasi": [
-            "S1_c065"
-          ],
-          "aturan": null
-        },
-        {
-          "klaim": "Dari aturan R6, kecuali diperjanjikan lain, Pencipta ciptaan yang dibuat dalam hubungan kerja atau berdasarkan pesanan adalah pihak yang membuat Ciptaan.",
+          "klaim": "Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain, adalah pihak yang membuat foto tersebut.",
           "sitasi": [
             "S3_c06"
           ],
@@ -755,7 +756,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Pencipta",
+    "tanpa_retrieval": "Pembuat foto",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -784,14 +785,14 @@
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Pihak yang berhak mencantumkan atau tidak mencantumkan namanya pada foto yang dibuat fotografer berdasarkan pesanan adalah Pencipta, sesuai dengan ketentuan dalam UU 28/2014 Pasal 36.",
+          "klaim": "Pencipta ciptaan yang dibuat dalam hubungan kerja atau berdasarkan pesanan adalah pihak yang membuat Ciptaan, kecuali diperjanjikan lain.",
           "sitasi": [
             "S1_c065"
           ],
-          "aturan": null
+          "aturan": "R6"
         },
         {
-          "klaim": "Pencipta berhak mencantumkan atau tidak mencantumkan namanya pada Ciptaan, sesuai dengan ketentuan dalam UU 28/2014 Pasal 5 ayat (1) huruf a.",
+          "klaim": "Pencipta berhak mencantumkan atau tidak mencantumkan namanya pada Ciptaan, kecuali diperjanjikan lain.",
           "sitasi": [
             "S1_c112"
           ],
@@ -841,7 +842,7 @@
           "sitasi": [
             "S1_c037"
           ],
-          "aturan": null
+          "aturan": "R8"
         }
       ],
       "chunk_terambil": [
@@ -856,7 +857,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Reproduksi, distribusi, penampilan umum, pertunjukan umum, terjemahan, pembuatan karya turunan, dan penyebaran melalui internet.",
+    "tanpa_retrieval": "Mereproduksi, mendistribusikan, penampilan publik, penayangan publik, penerjemahan, adaptasi, dan komunikasi publik melalui internet.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -876,16 +877,30 @@
     ],
     "rag": {
       "pertanyaan": "Kalau seseorang baru punya gagasan atau konsep, apakah itu sudah menjadi Ciptaan yang dilindungi Hak Cipta?",
-      "jawaban": "Tidak",
+      "jawaban": "Tidak, gagasan atau konsep yang belum diwujudkan dalam bentuk nyata tidak dilindungi Hak Cipta.",
       "abstain": false,
       "sitasi": [
-        "S3_c04"
+        "S1_c071"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Hasil karya yang belum berwujud nyata, seperti gagasan atau konsep, tidak dilindungi Hak Cipta.",
+          "klaim": "Gagasan atau konsep yang belum diwujudkan dalam bentuk nyata tidak dilindungi Hak Cipta.",
           "sitasi": [
-            "S3_c04"
+            "S1_c071"
+          ],
+          "aturan": "R4"
+        },
+        {
+          "klaim": "Pasal 41 ayat (b) UU 28/2014 menyatakan bahwa ide, konsep, metode, atau data tidak dilindungi Hak Cipta.",
+          "sitasi": [
+            "S1_c071"
+          ],
+          "aturan": "R4"
+        },
+        {
+          "klaim": "Gagasan atau konsep yang belum diwujudkan dalam bentuk nyata termasuk dalam kategori hasil karya yang tidak dilindungi Hak Cipta.",
+          "sitasi": [
+            "S1_c071"
           ],
           "aturan": "R4"
         }
@@ -902,7 +917,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Tidak. Hak cipta hanya melindungi ekspresi kreatif yang terwujud, bukan gagasan atau konsep yang belum diwujudkan.",
+    "tanpa_retrieval": "Tidak. Gagasan atau konsep tidak dilindungi Hak Cipta karena Hak Cipta hanya melindungi ekspresi karya, bukan gagasan itu sendiri.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -926,20 +941,27 @@
       "abstain": false,
       "sitasi": [
         "S2_c03",
-        "S2_c05"
+        "S2_c02"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Lisensi internal atas foto berlaku 12 bulan sejak tanggal diberikan kepada Warta IFN.",
+          "klaim": "Kebijakan Warta IFN menyatakan bahwa lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian.",
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         },
         {
-          "klaim": "Contoh penerapan 2 dalam kebijakan Warta IFN menunjukkan bahwa lisensi berlaku 12 bulan sejak tanggal pemberian, yaitu dari 1 Maret 2026 hingga 1 Maret 2027.",
+          "klaim": "Sumber aturan R18 adalah Pasal K2 dari Kebijakan foto dan ilustrasi Warta IFN (S2), yang juga menyatakan bahwa lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian.",
           "sitasi": [
-            "S2_c05"
+            "S2_c03"
+          ],
+          "aturan": "R18"
+        },
+        {
+          "klaim": "Kebijakan Warta IFN (S2) juga menyatakan bahwa lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian dalam Pasal K2.",
+          "sitasi": [
+            "S2_c02"
           ],
           "aturan": null
         }
@@ -976,32 +998,32 @@
     ],
     "rag": {
       "pertanyaan": "Sebuah foto pertama kali dipublikasikan pada 1970. Apakah pelindungan hak ciptanya sudah habis pada 2026?",
-      "jawaban": "Ya",
+      "jawaban": "Tidak",
       "abstain": false,
       "sitasi": [
         "S1_c091"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Pelindungan hak cipta atas karya fotografi berlaku selama 50 tahun sejak pertama kali diumumkan sesuai UU 28/2014.",
+          "klaim": "Pelindungan hak cipta untuk foto berlaku selama 50 tahun sejak pertama kali dipublikasikan.",
           "sitasi": [
             "S1_c091"
           ],
-          "aturan": null
+          "aturan": "R9"
         },
         {
           "klaim": "Foto pertama kali dipublikasikan pada 1970, sehingga masa berlaku hak cipta berakhir pada 1970 + 50 tahun = 2020.",
           "sitasi": [
             "S1_c091"
           ],
-          "aturan": null
+          "aturan": "R9"
         },
         {
-          "klaim": "Masa berlaku hak cipta berakhir pada 2020, sehingga pada tahun 2026 pelindungan hak cipta sudah habis.",
+          "klaim": "Masa berlaku hak cipta berakhir pada 2020, yang lebih awal dibandingkan 2026.",
           "sitasi": [
             "S1_c091"
           ],
-          "aturan": null
+          "aturan": "R9"
         }
       ],
       "chunk_terambil": [
@@ -1016,7 +1038,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, pelindungan hak cipta foto tersebut sudah habis pada 2026. Berdasarkan Undang-Undang No. 28 Tahun 1999 tentang Hak Cipta Indonesia, masa lindungannya adalah 50 tahun sejak tanggal publikasi. Foto yang dipublikasikan pada 1970 akan habis hak cipta pada tahun 2020, sehingga pada 2026 sudah melebihi masa lindungannya.",
+    "tanpa_retrieval": "Ya, pelindungan hak cipta foto tersebut sudah habis pada 2026. Berdasarkan Undang-Undang No. 28 Tahun 1999 tentang Hak Cipta Indonesia, masa lindungannya adalah 50 tahun sejak tanggal publikasi. Foto yang dipublikasikan pada 1970 akan habis hak cipta pada tahun 2020, sehingga pada 2026 sudah lewat.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1047,21 +1069,21 @@
           "sitasi": [
             "S1_c035"
           ],
-          "aturan": null
+          "aturan": "R16"
         },
         {
           "klaim": "Keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto adalah informasi elektronik Hak Cipta yang dimiliki Pencipta.",
           "sitasi": [
             "S1_c035"
           ],
-          "aturan": null
+          "aturan": "R16"
         },
         {
-          "klaim": "Seorang editor menghapus keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto adalah penggunaan yang menghilangkan informasi elektronik Hak Cipta yang dimiliki Pencipta.",
+          "klaim": "Seorang editor menghapus keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto adalah menghilangkan informasi elektronik Hak Cipta yang dimiliki Pencipta.",
           "sitasi": [
             "S1_c035"
           ],
-          "aturan": null
+          "aturan": "R16"
         }
       ],
       "chunk_terambil": [
@@ -1076,7 +1098,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Tidak. Menurut UU Kekayaan Intelektual No. 28/2009, hak cipta secara otomatis dilindungi tanpa perlu keterangan hak cipta. Penghapusan keterangan yang dipasang oleh pencipta tidak termasuk pelanggaran karena hak cipta tetap berlaku meskipun keterangan tersebut dihapus.",
+    "tanpa_retrieval": "Tidak. Keterangan hak cipta elektronik tidak wajib di Indonesia sesuai UU No. 28 Tahun 2006, sehingga penghapusan oleh editor tidak termasuk pelanggaran.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1085,8 +1107,8 @@
   {
     "id": "Q20",
     "jenis": "twist",
-    "pertanyaan": "Warta IFN memublikasikan sebuah ilustrasi karya mahasiswa di situs webnya tanpa mencantumkan nama pembuatnya. Apakah publikasi itu memenuhi kebijakan penggunaan foto dan ilustrasi Warta IFN?",
-    "jawaban_benar": "Tidak. Pasal K1 mewajibkan setiap foto atau ilustrasi yang dipublikasikan di Warta IFN mencantumkan nama pembuatnya, sehingga publikasi tanpa nama pembuat tidak memenuhi kebijakan.",
+    "pertanyaan": "Seorang staf redaksi Warta IFN memotret kegiatan kampus sebagai bagian dari tugasnya. Warta IFN memublikasikan foto itu di situs webnya hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tersebut. Apakah publikasi itu memenuhi kebijakan Warta IFN?",
+    "jawaban_benar": "Tidak. Pasal K1 mewajibkan setiap foto yang dipublikasikan di Warta IFN mencantumkan nama pembuatnya, yaitu orang yang membuat foto, sehingga keterangan \"Dok. Warta IFN\" tanpa nama staf tidak memenuhi kebijakan.",
     "aturan_terkait": [
       "R17"
     ],
@@ -1095,7 +1117,7 @@
       "S3"
     ],
     "rag": {
-      "pertanyaan": "Warta IFN memublikasikan sebuah ilustrasi karya mahasiswa di situs webnya tanpa mencantumkan nama pembuatnya. Apakah publikasi itu memenuhi kebijakan penggunaan foto dan ilustrasi Warta IFN?",
+      "pertanyaan": "Seorang staf redaksi Warta IFN memotret kegiatan kampus sebagai bagian dari tugasnya. Warta IFN memublikasikan foto itu di situs webnya hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tersebut. Apakah publikasi itu memenuhi kebijakan Warta IFN?",
       "jawaban": "Tidak",
       "abstain": false,
       "sitasi": [
@@ -1103,33 +1125,33 @@
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Kebijakan Warta IFN memerlukan setiap foto atau ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN wajib mencantumkan nama pembuatnya.",
+          "klaim": "Kebijakan Warta IFN memerlukan setiap foto atau ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN untuk mencantumkan nama pembuatnya.",
           "sitasi": [
             "S2_c02"
           ],
-          "aturan": null
+          "aturan": "R17"
         },
         {
-          "klaim": "Publikasi ilustrasi karya mahasiswa tanpa nama pembuatnya oleh Warta IFN tidak memenuhi persyaratan kebijakan Warta IFN karena tidak mencantumkan nama pembuatnya.",
+          "klaim": "Publikasi foto oleh Warta IFN hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tidak memenuhi kewajiban mencantumkan nama pembuatnya.",
           "sitasi": [
             "S2_c02"
           ],
-          "aturan": null
+          "aturan": "R17"
         }
       ],
       "chunk_terambil": [
         "S2_c04",
         "S2_c02",
-        "S2_c03",
         "S2_c01",
-        "S2_c06",
+        "S2_c03",
         "S2_c05",
+        "S2_c06",
         "S3_c17",
-        "S1_c071"
+        "S3_c18"
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Tidak, karena tidak mencantumkan nama pembuatnya.",
+    "tanpa_retrieval": "Ya, publikasi tersebut memenuhi kebijakan Warta IFN karena keterangan \"Dok. Warta IFN\" telah memenuhi standar kredit yang ditetapkan organisasi untuk foto yang diambil oleh staf internal tanpa perlu menyebutkan nama individu.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1138,60 +1160,58 @@
   {
     "id": "Q21",
     "jenis": "twist",
-    "pertanyaan": "Warta IFN mengunggah foto kegiatan seminar di akun media sosial resminya tanpa nama fotografer. Apakah kewajiban mencantumkan nama pembuat menurut kebijakan Warta IFN juga berlaku di akun media sosial, atau hanya di situs web?",
-    "jawaban_benar": "Berlaku juga di akun media sosial. Kebijakan berlaku untuk foto dan ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN, sehingga unggahan tanpa nama fotografer tidak memenuhi Pasal K1.",
+    "pertanyaan": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 5 Mei 2026 tanpa menyebutkan jangka waktu dalam izinnya. Menurut kebijakan Warta IFN, apakah lisensi itu masih berlaku pada 1 Juni 2027?",
+    "jawaban_benar": "Tidak. Pasal K2 menetapkan lisensi internal berlaku 12 bulan sejak tanggal pemberian, jadi berakhir pada 5 Mei 2027 dan sudah lewat pada 1 Juni 2027.",
     "aturan_terkait": [
-      "R17"
+      "R18"
     ],
     "sumber_terkait": [
       "S2",
       "S3"
     ],
     "rag": {
-      "pertanyaan": "Warta IFN mengunggah foto kegiatan seminar di akun media sosial resminya tanpa nama fotografer. Apakah kewajiban mencantumkan nama pembuat menurut kebijakan Warta IFN juga berlaku di akun media sosial, atau hanya di situs web?",
-      "jawaban": "Ya, kewajiban mencantumkan nama pembuat menurut kebijakan Warta IFN berlaku di akun media sosial resmi karena kebijakan ini berlaku untuk foto dan ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN.",
+      "pertanyaan": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 5 Mei 2026 tanpa menyebutkan jangka waktu dalam izinnya. Menurut kebijakan Warta IFN, apakah lisensi itu masih berlaku pada 1 Juni 2027?",
+      "jawaban": "Tidak",
       "abstain": false,
       "sitasi": [
-        "S2_c01",
-        "S2_c02",
-        "S2_c04"
+        "S2_c03"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Kebijakan Warta IFN berlaku untuk foto dan ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN.",
+          "klaim": "Lisensi internal atas foto yang diberikan kepada Warta IFN berlaku 12 bulan sejak tanggal pemberian, sesuai dengan Pasal K2 dalam Kebijakan foto dan ilustrasi Warta IFN (S2).",
           "sitasi": [
-            "S2_c01"
+            "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         },
         {
-          "klaim": "Pasal K1 dari kebijakan Warta IFN menyatakan bahwa setiap foto atau ilustrasi yang dipublikasikan wajib mencantumkan nama pembuatnya.",
+          "klaim": "Lisensi internal berlaku 12 bulan sejak tanggal pemberian, sehingga masa berlaku lisensi dari 5 Mei 2026 berakhir pada 5 Mei 2027.",
           "sitasi": [
-            "S2_c02"
+            "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         },
         {
-          "klaim": "Contoh penerapan 1 menunjukkan bahwa Warta IFN memublikasikan foto kegiatan wisuda tanpa nama fotografer tidak memenuhi Pasal K1.",
+          "klaim": "1 Juni 2027 terjadi 1 bulan setelah 5 Mei 2027, sehingga lisensi tidak berlaku pada 1 Juni 2027.",
           "sitasi": [
-            "S2_c04"
+            "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         }
       ],
       "chunk_terambil": [
-        "S2_c02",
-        "S2_c03",
-        "S2_c01",
-        "S2_c04",
         "S2_c05",
+        "S2_c03",
         "S2_c06",
-        "S3_c17",
+        "S2_c04",
+        "S2_c02",
+        "S2_c01",
+        "S1_c112",
         "S3_c18"
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, kewajiban mencantumkan nama fotografer menurut kebijakan Warta IFN berlaku di akun media sosial juga.",
+    "tanpa_retrieval": "Tidak, karena lisensi berlaku selama 1 tahun sesuai kebijakan Warta IFN.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1222,14 +1242,14 @@
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         },
         {
           "klaim": "Tanggal berakhir lisensi adalah 10 September 2027 karena masa berlaku 12 bulan sejak 10 September 2026.",
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         }
       ],
       "chunk_terambil": [
@@ -1244,7 +1264,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Sampai tanggal 9 September 2027.",
+    "tanpa_retrieval": "Sampai 9 September 2027",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1271,25 +1291,25 @@
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian menurut kebijakan Warta IFN.",
+          "klaim": "Lisensi internal atas foto berlaku 12 bulan sejak tanggal diberikan sesuai kebijakan Warta IFN.",
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         },
         {
           "klaim": "Lisensi internal berlaku 12 bulan sejak tanggal pemberian, sehingga berakhir pada 15 Januari 2027.",
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         },
         {
           "klaim": "Warta IFN ingin memakai foto pada 20 Februari 2027, yang berada di luar masa berlaku lisensi yang berakhir pada 15 Januari 2027.",
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         }
       ],
       "chunk_terambil": [
@@ -1304,7 +1324,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Tidak, karena lisensi internal hanya berlaku untuk penggunaan internal dan tidak untuk publikasi.",
+    "tanpa_retrieval": "Tidak.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1350,44 +1370,10 @@
     "sumber_terkait": [],
     "rag": {
       "pertanyaan": "Apakah foto berlisensi Creative Commons boleh dipublikasikan Warta IFN tanpa izin fotografernya?",
-      "jawaban": "Tidak",
-      "abstain": false,
-      "sitasi": [
-        "S2_c02",
-        "S2_c04",
-        "S2_c06",
-        "S2_c03"
-      ],
-      "langkah_penalaran": [
-        {
-          "klaim": "Kebijakan Warta IFN memerlukan foto atau ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN untuk mencantumkan nama pembuatnya.",
-          "sitasi": [
-            "S2_c02"
-          ],
-          "aturan": null
-        },
-        {
-          "klaim": "Lisensi internal atas foto yang diberikan kepada Warta IFN berlaku selama 12 bulan sejak tanggal pemberian.",
-          "sitasi": [
-            "S2_c03"
-          ],
-          "aturan": null
-        },
-        {
-          "klaim": "Foto berlisensi Creative Commons tidak memerlukan izin fotografer untuk dipublikasikan, tetapi Warta IFN memerlukan nama pembuatnya untuk dipublikasikan.",
-          "sitasi": [
-            "S2_c06"
-          ],
-          "aturan": null
-        },
-        {
-          "klaim": "Warta IFN tidak boleh mempublikasikan foto berlisensi Creative Commons tanpa izin fotografernya karena foto berlisensi Creative Commons tidak memenuhi kriteria kebijakan Warta IFN yang memerlukan nama pembuatnya.",
-          "sitasi": [
-            "S2_c04"
-          ],
-          "aturan": null
-        }
-      ],
+      "jawaban": "Pertanyaan menanyakan apakah foto berlisensi Creative Commons boleh dipublikasikan Warta IFN tanpa izin fotografernya, yang tidak disebutkan secara eksplisit dalam konteks, karena konteks hanya membahas lisensi internal dan kebijakan Warta IFN untuk foto yang dipublikasikan, tetapi tidak menyebutkan lisensi Creative Commons atau izin untuk penggunaan foto berlisensi Creative Commons.",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
       "chunk_terambil": [
         "S2_c02",
         "S2_c03",
@@ -1400,7 +1386,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, selama memenuhi ketentuan lisensi Creative Commons (misalnya memberikan atribusi). Tidak perlu izin fotografer.",
+    "tanpa_retrieval": "Ya, selama memberikan atribusi sesuai ketentuan lisensi Creative Commons.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1446,7 +1432,7 @@
     "sumber_terkait": [],
     "rag": {
       "pertanyaan": "Bagaimana prosedur Warta IFN memperpanjang lisensi internal atas sebuah foto setelah masa berlakunya habis?",
-      "jawaban": "Pertanyaan menanyakan prosedur perpanjangan lisensi internal atas foto setelah masa berlakunya habis, tetapi konteks tidak menyebutkan prosedur perpanjangan lisensi internal, hanya menyebutkan masa berlaku lisensi internal sejak tanggal pemberian (12 bulan) dan contoh penerapan yang tidak menjelaskan prosedur perpanjangan.",
+      "jawaban": "Pertanyaan menanyakan prosedur perpanjangan lisensi internal atas foto yang tidak disebutkan dalam konteks.",
       "abstain": true,
       "sitasi": [],
       "langkah_penalaran": [],
@@ -1462,7 +1448,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Hubungi Warta IFN untuk mengajukan perpanjangan lisensi dengan menyertakan dokumen dan membayar biaya perpanjangan.",
+    "tanpa_retrieval": "Hubungi departemen Warta IFN untuk mengajukan perpanjangan lisensi foto dengan dokumen dan biaya yang diperlukan.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1484,7 +1470,7 @@
     ],
     "rag": {
       "pertanyaan": "Siapa yang dapat memberikan lisensi internal atas foto kepada Warta IFN, dan sampai tanggal berapa berlakunya lisensi yang diberikan pada 15 Juni 2026?",
-      "jawaban": "Pembuat atau Pemegang Hak Cipta dapat memberikan lisensi internal atas foto kepada Warta IFN. Lisensi yang diberikan pada 15 Juni 2026 berlaku sampai 15 Juni 2027.",
+      "jawaban": "Pembuat atau Pemegang Hak Cipta, berlaku sampai 15 Juni 2027",
       "abstain": false,
       "sitasi": [
         "S2_c03",
@@ -1499,18 +1485,18 @@
           "aturan": null
         },
         {
-          "klaim": "Lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian, sesuai dengan Pasal K2 dalam Kebijakan Warta IFN (S2).",
+          "klaim": "Lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian, sesuai dengan Pasal K2 Warta IFN (S2).",
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         },
         {
-          "klaim": "Dengan demikian, lisensi yang diberikan pada 15 Juni 2026 berakhir pada 15 Juni 2027.",
+          "klaim": "Lisensi internal atas foto yang diberikan pada 15 Juni 2026 berlaku sampai 15 Juni 2027.",
           "sitasi": [
             "S2_c03"
           ],
-          "aturan": null
+          "aturan": "R18"
         }
       ],
       "chunk_terambil": [
@@ -1525,7 +1511,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Pemegang Hak Cipta dan berlaku sampai 15 Juni 2027.",
+    "tanpa_retrieval": "Pemilik Warta IFN dan berlaku hingga 14 Juni 2027.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1546,21 +1532,45 @@
     ],
     "rag": {
       "pertanyaan": "Warta IFN ingin memakai foto seorang mahasiswa sebagai gambar utama iklan komersial penerimaan mahasiswa baru. Foto itu termasuk karya apa, dan persetujuan apa yang diperlukan?",
-      "jawaban": "Foto seorang mahasiswa termasuk karya fotografi yang memerlukan persetujuan tertulis dari pemegang hak cipta untuk digunakan secara komersial dalam iklan penerimaan mahasiswa baru sesuai Pasal 12 UU 28/2014.",
+      "jawaban": "Foto seorang mahasiswa termasuk karya fotografi yang dilindungi hak cipta. Persetujuan yang diperlukan adalah persetujuan tertulis dari orang yang dipotret atau ahli warisnya untuk penggunaan komersial foto sesuai UU 28/2014.",
       "abstain": false,
       "sitasi": [
-        "S1_c040"
+        "S1_c043",
+        "S2_c01",
+        "S1_c040",
+        "S2_c02"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Foto seorang mahasiswa termasuk karya fotografi yang diperlukan persetujuan tertulis dari pemegang hak cipta untuk digunakan secara komersial dalam iklan penerimaan mahasiswa baru.",
+          "klaim": "Foto seorang mahasiswa termasuk karya fotografi yang dilindungi hak cipta.",
+          "sitasi": [
+            "S1_c043"
+          ],
+          "aturan": null
+        },
+        {
+          "klaim": "Kebijakan Warta IFN (S2) tidak mengurangi ketentuan UU 28/2014 tentang Hak Cipta (S1).",
+          "sitasi": [
+            "S2_c01"
+          ],
+          "aturan": null
+        },
+        {
+          "klaim": "Persyaratan UU 28/2014 mengharuskan persetujuan tertulis dari orang yang dipotret atau ahli warisnya untuk penggunaan komersial foto.",
           "sitasi": [
             "S1_c040"
           ],
           "aturan": null
         },
         {
-          "klaim": "Persetujuan tertulis diperlukan dari pemegang hak cipta untuk penggunaan komersial foto seorang mahasiswa dalam iklan penerimaan mahasiswa baru karena Pasal 12 UU 28/2014 melarang penggunaan komersial tanpa persetujuan tertulis dari pemegang hak cipta.",
+          "klaim": "Kebijakan Warta IFN (S2) berlaku untuk foto yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN.",
+          "sitasi": [
+            "S2_c02"
+          ],
+          "aturan": null
+        },
+        {
+          "klaim": "Foto seorang mahasiswa sebagai gambar utama iklan komersial penerimaan mahasiswa baru termasuk penggunaan komersial yang dilarang oleh UU 28/2014.",
           "sitasi": [
             "S1_c040"
           ],
@@ -1579,7 +1589,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Foto tersebut termasuk karya foto, dan persetujuan yang diperlukan adalah persetujuan dari mahasiswa tersebut.",
+    "tanpa_retrieval": "Foto tersebut termasuk karya fotografi, dan persetujuan yang diperlukan adalah persetujuan dari mahasiswa yang terdapat dalam foto untuk digunakan dalam iklan komersial.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1604,23 +1614,23 @@
       "jawaban": "Tidak, gambar itu tidak dilindungi Hak Cipta dan pemuatannya tidak memenuhi kebijakan Warta IFN.",
       "abstain": false,
       "sitasi": [
-        "S2_c04",
-        "S1_c071"
+        "S1_c071",
+        "S2_c02"
       ],
       "langkah_penalaran": [
         {
-          "klaim": "Ilustrasi digital yang dimuat di situs web Warta IFN tanpa nama pembuatnya tidak memenuhi Pasal K1 kebijakan Warta IFN.",
-          "sitasi": [
-            "S2_c04"
-          ],
-          "aturan": null
-        },
-        {
-          "klaim": "Ilustrasi digital yang dimuat di situs web Warta IFN tanpa nama pembuatnya tidak dilindungi Hak Cipta sesuai UU 28/2014.",
+          "klaim": "Ilustrasi digital yang dimuat di situs web Warta IFN tanpa nama pembuatnya tidak dilindungi Hak Cipta karena hasil karya yang tidak dilindungi Hak Cipta meliputi ide, prosedur, sistem, metode, konsep, prinsip, temuan atau data yang telah diungkapkan, dinyatakan, digambarkan, dijelaskan, atau digabungkan dalam sebuah Ciptaan.",
           "sitasi": [
             "S1_c071"
           ],
           "aturan": null
+        },
+        {
+          "klaim": "Pemuatannya tidak memenuhi kebijakan Warta IFN karena kebijakan Warta IFN menentukan bahwa setiap foto atau ilustrasi yang dipublikasikan di situs web dan akun media sosial resmi Warta IFN wajib mencantumkan nama pembuatnya.",
+          "sitasi": [
+            "S2_c02"
+          ],
+          "aturan": "R17"
         }
       ],
       "chunk_terambil": [
@@ -1635,7 +1645,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, gambar tersebut dilindungi hak cipta. Namun, pemuatannya tidak memenuhi kebijakan Warta IFN karena tidak disertai nama pembuat.",
+    "tanpa_retrieval": "Gambar dilindungi Hak Cipta. Pemuatannya tidak memenuhi kebijakan Warta IFN karena tidak disertai nama pembuat.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
@@ -1645,7 +1655,7 @@
     "id": "Q31",
     "jenis": "multi_sumber",
     "pertanyaan": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN?",
-    "jawaban_benar": "Hasil modifikasi adalah karya turunan yang dilindungi sebagai Ciptaan tersendiri, tanpa mengurangi Hak Cipta atas Ciptaan asli. Warta IFN wajib mencantumkan nama pembuatnya (Pasal K1).",
+    "jawaban_benar": "Hasil modifikasi adalah karya turunan yang dilindungi sebagai Ciptaan tersendiri, tanpa mengurangi Hak Cipta atas Ciptaan asli. Warta IFN wajib mencantumkan nama pembuatnya (Pasal K1), yaitu mahasiswa yang membuat ilustrasi hasil modifikasi. Kebijakan Warta IFN tidak mengatur pencantuman nama fotografer asli.",
     "aturan_terkait": [
       "R5",
       "R17"
@@ -1657,7 +1667,7 @@
     ],
     "rag": {
       "pertanyaan": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN?",
-      "jawaban": "Ya, hasil modifikasi itu dilindungi sebagai Ciptaan. Warta IFN wajib mencantumkan nama pembuatnya.",
+      "jawaban": "Ya, hasil modifikasi itu dilindungi sebagai Ciptaan. Warta IFN wajib mencantumkan nama pembuat ilustrasi yang dimodifikasi.",
       "abstain": false,
       "sitasi": [
         "S1_c069",
@@ -1672,7 +1682,7 @@
           "aturan": null
         },
         {
-          "klaim": "Warta IFN wajib mencantumkan nama pembuatnya sesuai Pasal K1 Kebijakan Warta IFN.",
+          "klaim": "Warta IFN wajib mencantumkan nama pembuat ilustrasi yang dimodifikasi.",
           "sitasi": [
             "S2_c02"
           ],
@@ -1691,7 +1701,7 @@
       ]
     },
     "peringatan_rag": [],
-    "tanpa_retrieval": "Ya, hasil modifikasi dilindungi sebagai ciptaan. Warta IFN wajib mencantumkan nama pencipta asli dan izin yang diperoleh.",
+    "tanpa_retrieval": "Ya, hasil modifikasi tersebut dilindungi sebagai ciptaan. Warta IFN wajib mencantumkan nama penulis asli dan sumber foto.",
     "benar_rag": null,
     "benar_tanpa_retrieval": null,
     "kategori_kesalahan": null,
