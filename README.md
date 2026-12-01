@@ -13,81 +13,85 @@ Sistem tanya jawab untuk domain hak cipta foto dan ilustrasi. Sistem mengambil c
 | Model embedding | `nomic-embed-text` lewat Ollama |
 | Tautan video | [ISI: tautan Google Drive, akses untuk `wigaandini`] |
 | Laporan | `doc/K10_M2_Laporan.pdf` |
- 
+
 ## Ringkasan Sistem
- 
+
 Pertanyaan pengguna melewati lima tahap.
- 
 1. `ambil_chunk` memberi skor ke setiap chunk dengan campuran cosine embedding dan BM25, lalu mengambil 8 chunk teratas.
 2. `generasi.py` menyusun konteks berlabel ID chunk dan meminta Qwen membalas dengan satu objek JSON. Bila JSON rusak, sistem mengulang satu kali.
 3. `generasi.py` juga bisa menilai apakah konteks cukup. Bila tidak cukup, sistem memilih abstain.
 4. `validator.py` memeriksa bahwa setiap sitasi termasuk chunk yang terambil dan bahwa setiap ID aturan sah (R1 sampai R18) serta tertulis di chunk yang disitasi klaimnya. Yang tidak valid diperbaiki atau dibuang.
 5. `format_keluaran.py` menyusun keluaran JSON dan menampilkan peringatan bila formatnya menyimpang.
-Explanation punya tiga lapis: kolom `sitasi` (sumber), kolom `langkah_penalaran` dengan ID aturan (rantai penalaran), dan uji faithfulness dengan `--kecualikan` (bukti sitasi dipakai). Hasil uji faithfulness ada di laporan.
- 
+
+Explanation punya tiga lapis: kolom `sitasi` (sumber), kolom `langkah_penalaran` dengan ID aturan (rantai penalaran), dan uji faithfulness dengan `--kecualikan` (bukti sitasi dipakai). Hasil uji faithfulness tersimpan di `eval/hasil_evaluasi.json` pada kolom `faithfulness` dan dibahas di laporan.
+
 ## Sumber dan Korpus
- 
+
 | Kode | Isi | Berkas |
 | --- | --- | --- |
 | S1 | UU Nomor 28 Tahun 2014 tentang Hak Cipta | `data/sumber/S1_uu_28_2014_hak_cipta.pdf` |
 | S2 | Kebijakan foto dan ilustrasi Warta IFN (dokumen fiktif kelompok) | `data/sumber/S2_kebijakan_media_kampus_fiktif.pdf` |
 | S3 | Daftar aturan final R1 sampai R18 dari Milestone 1 | `data/sumber/S3_daftar_aturan.txt` |
- 
+
 Korpus `data/chunks.jsonl` berisi 193 chunk: 169 dari S1, 6 dari S2, dan 18 dari S3. Setiap baris memuat `id`, `sumber`, dan `teks`. ID berformat `S1_c003`, `S2_c02`, dan `S3_c01`.
- 
+
 Aturan pemecahan:
- 
+
 - S1: satu chunk per Pasal. Pasal yang lebih panjang dari 1000 karakter dipecah per ayat. Pasal 1 dipecah per angka. Setiap chunk diawali kepala berisi bab, bagian, paragraf, dan nomor pasal.
 - S2: enam chunk (pembuka, Pasal K1, Pasal K2, Contoh penerapan 1, Contoh penerapan 2, Definisi).
 - S3: satu chunk per aturan. `S3_cNN` selalu berisi aturan `RN`.
+
 ID chunk beku sejak T06. `eval/gold_chunk.json` memetakan setiap Pasal, ayat, dan angka ke ID chunk, dan setiap aturan Rn ke chunk aturan dan chunk sumbernya. Berkas ini alat bantu kelompok untuk mengukur retrieval dan memisahkan kegagalan retrieval dari kegagalan generasi. Sistem tidak membacanya saat menjawab.
- 
+
 Korpus tidak memuat pertanyaan evaluasi beserta jawabannya. `src/cek_pertanyaan.py` memeriksa hal itu secara otomatis.
- 
+
 ## Retrieval
- 
+
 - Skor = 0.2 × cosine (embedding) + 0.8 × BM25, keduanya dinormalisasi min-max, ditambah 1.0 bila pertanyaan menyebut "Pasal N" atau ID aturan yang termuat di chunk.
 - k = 8 chunk (`JUMLAH_CHUNK` di `src/config.py`) dan bobot embedding 0.2 (`BOBOT_EMBEDDING`).
 - Embedding chunk memakai awalan `search_document: ` dan pertanyaan memakai `search_query: `.
 - Vektor chunk disimpan di `indeks/embedding.json`. Folder ini diabaikan Git. Indeks dibangun ulang otomatis untuk chunk yang teksnya berubah. Pembangunan pertama sekitar 36 detik.
 - Korpus hanya 193 chunk, jadi pencarian dilakukan langsung dengan perhitungan cosine di Python tanpa vector database.
 Hasil pada 27 pertanyaan yang punya chunk target (`python src/eval_retrieval.py`): recall 0.879, hit@8 1.000, dan recall aturan 0.944. Tabel lengkap untuk berbagai bobot dan k ada di `eval/hasil_retrieval.json` dan di laporan.
- 
+
 ## Persiapan
- 
+
 1. Pasang Python 3.10 atau lebih baru dan Ollama (https://ollama.com/download).
 2. Jalankan Ollama, lalu unduh model di terminal lain:
-```bash
-ollama pull qwen3:4b
-ollama pull nomic-embed-text
-```
- 
+
+   ```bash
+   ollama pull qwen3:4b
+   ollama pull nomic-embed-text
+   ```
+
 3. Buat lingkungan virtual dan pasang dependensi:
-```bash
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
- 
+
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate        # Windows: .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
 4. Uji koneksi:
-```bash
-python src/llm.py
-python src/ask.py "Apa itu ontologi?" --tanpa-retrieval
-```
- 
+
+   ```bash
+   python src/llm.py
+   python src/ask.py "Apa itu ontologi?" --tanpa-retrieval
+   ```
+
 ## Menjalankan
- 
+
 ```bash
 python src/korpus.py                                   # membangun data/chunks.jsonl dari data/sumber
 python src/ask.py "Berapa lama lisensi internal foto berlaku?"
 python src/ask.py "Berapa lama lisensi internal foto berlaku?" --tanpa-retrieval
 python src/ask.py "Apa bunyi R9?" --kecualikan S3_c09
 ```
- 
+
 Eksekusi pertama membangun indeks embedding, jadi lebih lambat dari eksekusi berikutnya. Opsi `--kecualikan` membuang chunk yang disebut sebelum retrieval, sehingga chunk itu pasti tidak terambil.
- 
+
 Format keluaran:
- 
+
 ```json
 {
   "pertanyaan": "...",
@@ -100,31 +104,35 @@ Format keluaran:
   "chunk_terambil": ["S3_c18", "S2_c03"]
 }
 ```
- 
 Fitur bonus (antarmuka percakapan dengan sitasi yang bisa dibuka dan rantai penalaran): `python src/ui.py`, lalu buka http://127.0.0.1:8000 di browser. Antarmuka ini memakai fungsi `jalankan` dari `ask.py`, jadi keluarannya sama dengan command line.
- 
+
 ## Evaluasi
- 
+
 `eval/pertanyaan.json` berisi 31 pertanyaan: 15 cq (satu per competency question Milestone 1, ditulis ulang dalam bahasa alami), 4 parafrase, 4 twist, 4 tak_terjawab, dan 4 multi_sumber.
- 
+
 ```bash
-python src/cek_pertanyaan.py       # memeriksa format, rujukan aturan, dan kebocoran ke korpus
-python src/cek_retrieval.py        # empat uji cepat retrieval
-python src/eval_retrieval.py       # recall@k terhadap eval/gold_chunk.json
-python src/evaluasi.py             # menjalankan semua pertanyaan, dengan dan tanpa retrieval
-python src/analisis.py             # tabel tiga sistem dan jumlah kesalahan per kategori
+python src/cek_pertanyaan.py
+python src/cek_retrieval.py
+python src/eval_retrieval.py
+python src/evaluasi.py
+python src/uji_faithfulness.py
+python src/eval_prolog.py
+python src/analisis.py
 ```
- 
+
+Urutan wajib: jalankan `evaluasi.py` sampai selesai, lalu `uji_faithfulness.py`. Jangan menjalankan ulang `evaluasi.py` sesudahnya, karena kolom `faithfulness` akan hilang. Isi `faithfulness.tetap_sama_dan_benar` (true atau false) secara manual setelah `uji_faithfulness.py` selesai.
+
 Alur penilaian:
- 
+
 1. `evaluasi.py` menyimpan keluaran sistem ke `eval/hasil_evaluasi.json`.
 2. Anggota kelompok mengisi `benar_rag`, `benar_tanpa_retrieval`, `kategori_kesalahan`, dan `catatan` secara manual. Model bahasa tidak menilai jawaban.
 3. `analisis.py` menghitung akurasi per jenis untuk tiga sistem (Prolog hanya untuk cq dan parafrase) dan jumlah kesalahan RAG per kategori. Kategori yang sah: `Retrieval gagal`, `Konteks diabaikan`, `Penalaran salah`, `Halusinasi`, dan `Gagal abstain`.
-4. Hasil baseline Prolog dibaca dari `eval/hasil_prolog.json`, berupa list `[{"id": "Q01", "benar": true}, ...]` untuk Q01 sampai Q19. [ISI: lokasi `kb.pl` dan `abox.pl` di `src/prolog/` setelah T21 selesai]
+4. Hasil baseline Prolog dibaca dari `eval/hasil_prolog.json`, berupa list `[{"id": "Q01", "benar": true}, ...]` untuk Q01 sampai Q19 (kolom lain diabaikan). Kolom `benar` diisi manual oleh kelompok. `src/eval_prolog.py` membuat berkas itu dari `src/prolog/` (`kb.pl`, `abox.pl`, `baseline.pl`, `kasus.json`) dan memerlukan SWI-Prolog 9 atau lebih baru (`swipl`) di PATH.
+
 `evaluasi.py` membutuhkan waktu lama karena setiap pertanyaan memanggil Qwen dua kali. [ISI: durasi hasil pengukuran]
- 
+
 ## Struktur Repositori
- 
+
 ```
 src/
   config.py            model, path, k, bobot embedding
@@ -142,6 +150,11 @@ src/
   cek_retrieval.py     uji cepat retrieval
   cek_pertanyaan.py    pemeriksa pertanyaan.json
   analisis.py          tabel eksperimen dan analisis kesalahan
+  uji_faithfulness.py  uji faithfulness dengan --kecualikan
+  eval_prolog.py       menjalankan baseline Prolog
+  uji_model.py         membandingkan qwen3:4b dan qwen3:8b pada lima soal
+  statistik_validator.py  statistik perbaikan oleh validator
+  prolog/              kb.pl, abox.pl, baseline.pl, kasus.json
 data/
   sumber/              S1, S2, S3
   chunks.jsonl         korpus hasil src/korpus.py
@@ -149,15 +162,15 @@ eval/
   pertanyaan.json      pertanyaan evaluasi
   gold_chunk.json      peta Pasal dan aturan ke ID chunk
   hasil_retrieval.json recall@k
-  hasil_evaluasi.json  keluaran sistem dan penilaian manual
+  hasil_evaluasi.json  keluaran sistem, penilaian manual, dan faithfulness
+  hasil_prolog.json    hasil baseline Prolog
+  statistik_validator.json  statistik validator
 contoh/                contoh format chunks.jsonl dari starter kit (tidak masuk korpus)
 doc/                   laporan
 ```
- 
+
 ## Catatan
- 
+
 - Daftar aturan R1 sampai R18 beku sejak Milestone 1. R6, R14, dan R15 sedikit berbeda dari redaksi S1 (Pasal 36, Pasal 12 ayat (2), dan Pasal 44 ayat (1) huruf a). `jawaban_benar` untuk jenis cq dan parafrase mengikuti redaksi aturan. Penjelasannya ada di laporan.
 - Model dan indeks vektor tidak masuk repositori.
-- Pertanyaan ke asisten hanya lewat tautan QnA resmi.
-- Pemakaian AI selama pengerjaan dicatat di Bab Log Penggunaan AI pada laporan.
 - Final release memakai tag `v1.0-final`.
