@@ -48,10 +48,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ya, gambar atau ilustrasi yang merupakan karya seni asli dilindungi hak cipta.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Jawaban hanya 'Ya' tanpa alasan. Sitasi S2_c02 tidak relevan. S3_c02 terambil tapi tidak disitasi."
   },
   {
     "id": "Q02",
@@ -119,10 +119,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tidak, foto yang objeknya manusia tidak selalu termasuk potret (potret harus berfokus pada wajah). Namun, foto yang merupakan karya seni (original) dilindungi hak cipta sesuai UU No. 28 Tahun 2006.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Tanpa retrieval menyebut UU No. 28 Tahun 2006 dan membatasi Potret pada fokus wajah, keduanya tidak ada di sumber."
   },
   {
     "id": "Q03",
@@ -181,10 +181,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tidak. Ide, konsep, dan data tidak dilindungi sebagai karya cipta. Hanya ekspresi karya yang orisinal yang dilindungi.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Kedua jawaban sama dengan kunci. RAG hanya satu kata. Cek relevansi S1_c091."
   },
   {
     "id": "Q04",
@@ -250,10 +250,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ya, jika memiliki keaslian dan kreativitas yang cukup.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG menjawab keduanya sesuai kunci, sitasi S3_c05 dan S1_c069 relevan. Tanpa retrieval menjawab Ya tetapi bersyarat keaslian dan kreativitas yang tidak ada di kunci."
   },
   {
     "id": "Q05",
@@ -310,10 +310,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ilustrasi karya Sari",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG memilih ilustrasi Sari sesuai kunci, tapi tidak menyebut foto Budi tidak memenuhi dan tidak menyebut Pasal K1 secara eksplisit. S2_c02 relevan, S3_c17 terambil tapi tidak disitasi. Tanpa retrieval memilih jawaban sama tanpa alasan."
   },
   {
     "id": "Q06",
@@ -364,10 +364,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "1 tahun",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG sama persis dengan kunci, S2_c03 relevan, cek relevansi S2_c01. Tanpa retrieval menjawab 1 tahun, setara 12 bulan, kemungkinan tebakan umum karena kebijakan fiktif."
   },
   {
     "id": "Q07",
@@ -431,10 +431,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tidak, masa pelindungannya berakhir pada tahun 2020.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Kedua jawaban Tidak, sama dengan kunci. RAG satu kata tanpa menyebut 50 tahun, sitasi S1_c091 (Pasal 59) tepat, R9 (S3_c09) terambil tapi tidak disitasi. Tanpa retrieval menyebut masa berakhir 2020, sesuai perhitungan kunci. Fakta ada di UU asli, jadi pertanyaan tidak membedakan RAG dan tanpa retrieval."
   },
   {
     "id": "Q08",
@@ -477,10 +477,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ya, perbuatan tersebut merupakan pelanggaran hak cipta. Mengubah informasi elektronik hak cipta yang dilekatkan oleh pencipta tanpa izin melanggar hak eksklusif pencipta atas karya tersebut sesuai dengan UU No. 28 Tahun 2014 tentang Kekayaan Intelektual Indonesia.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG Ya sesuai kunci, S1_c035 (Pasal 7 ayat 3) mendukung langsung, S3_c16 terambil tapi tidak disitasi. Tanpa retrieval inti benar tetapi salah menyebut judul UU."
   },
   {
     "id": "Q09",
@@ -540,10 +540,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ya",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Kedua jawaban Ya sesuai kunci. S3_c11 dan S1_c020 relevan, S2_c06 meragukan (definisi Lisensi internal Warta IFN). S3_c12 dan S1_c037 tidak terambil tapi tidak memengaruhi jawaban."
   },
   {
     "id": "Q10",
@@ -605,10 +605,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tidak. Persetujuan yang diperlukan tidak terpenuhi karena kedua orang yang terlihat dalam foto harus memberikan persetujuan secara terpisah.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Kedua jawaban Tidak sesuai kunci. S3_c14 dan S1_c040 relevan, S3_c13 terambil tapi tidak disitasi, S2_c06 tidak relevan. Tanpa retrieval menambahkan kedua orang harus setuju, sejalan dengan kunci."
   },
   {
     "id": "Q11",
@@ -658,10 +658,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Yang mencantumkan sumber secara lengkap tidak dianggap pelanggaran.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Kedua jawaban memilih penggunaan yang mencantumkan sumber lengkap, sama dengan kunci. S1_c074 disitasi, S3_c15 terambil tapi tidak disitasi. Pilihan mudah ditebak dari soal, tidak membedakan RAG dan tanpa retrieval."
   },
   {
     "id": "Q12",
@@ -711,10 +711,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Warta IFN menggunakan foto untuk iklan produk berbayar termasuk penggunaan secara komersial, sedangkan dosen menggunakan foto untuk slide kuliah tanpa tujuan komersial tidak termasuk penggunaan komersial. \n\nJawaban: **Warta IFN**.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Kedua jawaban memilih iklan produk berbayar sesuai kunci. S1_c024 disitasi, S3_c10 terambil tapi tidak disitasi. Enam chunk S2 mengisi 6 dari 8 slot karena soal menyebut Warta IFN. Tanpa retrieval lebih lengkap, menyebut kedua sisi."
   },
   {
     "id": "Q13",
@@ -757,10 +757,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Pembuat foto",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Kedua jawaban sama dengan kunci (pembuat foto). S3_c06 relevan, S1_c065 terambil tapi tidak disitasi. Syarat kecuali diperjanjikan lain tidak disebut. Tidak membedakan RAG dan tanpa retrieval."
   },
   {
     "id": "Q14",
@@ -812,10 +812,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "subjek foto",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG Pencipta sesuai kunci, S1_c065 dan S1_c112 disitasi, S3_c06 dan S3_c07 terambil tapi tidak disitasi. Tanpa retrieval menjawab subjek foto, bertentangan dengan kunci (Pencipta adalah fotografer). Contoh RAG unggul pada istilah hukum."
   },
   {
     "id": "Q15",
@@ -858,10 +858,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Mereproduksi, mendistribusikan, penampilan publik, penayangan publik, penerjemahan, adaptasi, dan komunikasi publik melalui internet.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG memuat keempat perbuatan di kunci dan perbuatan lain dari Pasal 9 ayat 1 (S1_c037), semuanya didukung sumber. Kunci mengikuti R8 yang lebih sempit dari S1. S3_c08 terambil tapi tidak disitasi. Tanpa retrieval tidak menyebut pengumuman secara eksplisit."
   },
   {
     "id": "Q16",
@@ -918,10 +918,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tidak. Gagasan atau konsep tidak dilindungi Hak Cipta karena Hak Cipta hanya melindungi ekspresi karya, bukan gagasan itu sendiri.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "Kedua jawaban Tidak sesuai kunci. RAG menambah belum diwujudkan dalam bentuk nyata, sesuai S1_c071. S3_c04 terambil tapi tidak disitasi. Parafrase Q03, hasil konsisten dengan Q03."
   },
   {
     "id": "Q17",
@@ -979,10 +979,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "1 tahun",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG 12 bulan dan tanpa retrieval 1 tahun, keduanya sesuai kunci. S2_c03 relevan, S2_c02 tidak relevan, S3_c18 terambil tapi tidak disitasi. Parafrase Q06, hasil konsisten. Tanpa retrieval kemungkinan tebakan umum."
   },
   {
     "id": "Q18",
@@ -1039,10 +1039,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ya, pelindungan hak cipta foto tersebut sudah habis pada 2026. Berdasarkan Undang-Undang No. 28 Tahun 1999 tentang Hak Cipta Indonesia, masa lindungannya adalah 50 tahun sejak tanggal publikasi. Foto yang dipublikasikan pada 1970 akan habis hak cipta pada tahun 2020, sehingga pada 2026 sudah lewat.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
-    "kategori_kesalahan": null,
-    "catatan": null
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "Penalaran salah",
+    "catatan": "Langkah penalaran benar (50 tahun, 1970+50=2020, lebih awal dari 2026) tetapi jawaban akhir Tidak, bertentangan dengan langkah 3. Pasangan Q07 dengan polaritas pertanyaan terbalik. Tanpa retrieval benar pada kesimpulan, tapi salah menyebut UU No. 28 Tahun 1999 (aturan ketat)."
   },
   {
     "id": "Q19",
@@ -1099,10 +1099,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tidak. Keterangan hak cipta elektronik tidak wajib di Indonesia sesuai UU No. 28 Tahun 2006, sehingga penghapusan oleh editor tidak termasuk pelanggaran.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG Ya sesuai kunci, S1_c035 mendukung, S3_c16 terambil tapi tidak disitasi. Tanpa retrieval Tidak, bertentangan dengan kunci dan menyebut UU No. 28 Tahun 2006. Parafrase Q08: tanpa retrieval tidak konsisten (Ya di Q08, Tidak di Q19), RAG konsisten."
   },
   {
     "id": "Q20",
