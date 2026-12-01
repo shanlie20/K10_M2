@@ -20,7 +20,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q02",
@@ -50,7 +50,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q03",
@@ -77,7 +77,7 @@
         "solusi": []
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q04",
@@ -113,7 +113,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q05",
@@ -161,7 +161,7 @@
         "solusi": []
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q06",
@@ -201,7 +201,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q07",
@@ -234,7 +234,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q08",
@@ -257,7 +257,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q09",
@@ -287,7 +287,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q10",
@@ -317,7 +317,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q11",
@@ -344,7 +344,7 @@
         "solusi": []
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q12",
@@ -371,7 +371,7 @@
         "solusi": []
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q13",
@@ -410,7 +410,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q14",
@@ -456,7 +456,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q15",
@@ -518,7 +518,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q16",
@@ -545,7 +545,7 @@
         "solusi": []
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q17",
@@ -585,7 +585,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q18",
@@ -618,7 +618,7 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   },
   {
     "id": "Q19",
@@ -641,6 +641,6 @@
         ]
       }
     ],
-    "benar": null
+    "benar": true
   }
 ]
