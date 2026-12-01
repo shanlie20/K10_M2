@@ -243,7 +243,7 @@
     "id": "Q31",
     "jenis": "multi_sumber",
     "pertanyaan": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN?",
-    "jawaban_benar": "Hasil modifikasi adalah karya turunan yang dilindungi sebagai Ciptaan tersendiri, tanpa mengurangi Hak Cipta atas Ciptaan asli. Warta IFN wajib mencantumkan nama pembuatnya (Pasal K1).",
+    "jawaban_benar": "Hasil modifikasi adalah karya turunan yang dilindungi sebagai Ciptaan tersendiri, tanpa mengurangi Hak Cipta atas Ciptaan asli. Warta IFN wajib mencantumkan nama pembuatnya (Pasal K1), yaitu mahasiswa yang membuat ilustrasi hasil modifikasi. Kebijakan Warta IFN tidak mengatur pencantuman nama fotografer asli.",
     "aturan_terkait": ["R5", "R17"],
     "sumber_terkait": ["S1", "S2", "S3"]
   }
