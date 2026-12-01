@@ -129,7 +129,7 @@ Alur penilaian:
 3. `analisis.py` menghitung akurasi per jenis untuk tiga sistem (Prolog hanya untuk cq dan parafrase) dan jumlah kesalahan RAG per kategori. Kategori yang sah: `Retrieval gagal`, `Konteks diabaikan`, `Penalaran salah`, `Halusinasi`, dan `Gagal abstain`.
 4. Hasil baseline Prolog dibaca dari `eval/hasil_prolog.json`, berupa list `[{"id": "Q01", "benar": true}, ...]` untuk Q01 sampai Q19 (kolom lain diabaikan). Kolom `benar` diisi manual oleh kelompok. `src/eval_prolog.py` membuat berkas itu dari `src/prolog/` (`kb.pl`, `abox.pl`, `baseline.pl`, `kasus.json`) dan memerlukan SWI-Prolog 9 atau lebih baru (`swipl`) di PATH.
 
-`evaluasi.py` membutuhkan waktu lama karena setiap pertanyaan memanggil Qwen dua kali. [ISI: durasi hasil pengukuran]
+`evaluasi.py` membutuhkan waktu lama karena setiap pertanyaan memanggil Qwen dua kali sekitar 1 jam 1 menit pada mesin kelompok.
 
 ## Struktur Repositori
 
