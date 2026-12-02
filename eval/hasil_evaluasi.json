@@ -1356,10 +1356,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tergantung kesepakatan.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG abstain sesuai kunci. Tanpa retrieval menjawab 'Tergantung kesepakatan' tanpa menolak secara eksplisit, dinilai salah (batas tipis)."
   },
   {
     "id": "Q25",
@@ -1387,10 +1387,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ya, selama memberikan atribusi sesuai ketentuan lisensi Creative Commons.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG abstain sesuai kunci. Tanpa retrieval menjawab 'Ya' tanpa dasar di korpus."
   },
   {
     "id": "Q26",
@@ -1418,10 +1418,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "70 tahun setelah kematian pengarang",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG abstain sesuai kunci. Tanpa retrieval menjawab angka 70 tahun, bukan menolak."
   },
   {
     "id": "Q27",
@@ -1449,10 +1449,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Hubungi departemen Warta IFN untuk mengajukan perpanjangan lisensi foto dengan dokumen dan biaya yang diperlukan.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG abstain sesuai kunci. Tanpa retrieval mengarang prosedur dan biaya perpanjangan."
   },
   {
     "id": "Q28",
@@ -1512,10 +1512,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Pemilik Warta IFN dan berlaku hingga 14 Juni 2027.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG: pemberi lisensi dan tanggal 15 Juni 2027 sesuai kunci; memakai istilah 'Pembuat' padahal S2_c06 menyebut Pencipta. Tanpa retrieval salah: 'Pemilik Warta IFN' dan 14 Juni 2027."
   },
   {
     "id": "Q29",
@@ -1590,10 +1590,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Foto tersebut termasuk karya fotografi, dan persetujuan yang diperlukan adalah persetujuan dari mahasiswa yang terdapat dalam foto untuk digunakan dalam iklan komersial.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG: persetujuan tertulis dari orang yang dipotret sesuai kunci dan S1 Pasal 12; menyebut karya fotografi, tidak menyebut 'Potret'. Tanpa retrieval: inti sama, tidak menyebut 'tertulis'."
   },
   {
     "id": "Q30",
@@ -1646,10 +1646,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Gambar dilindungi Hak Cipta. Pemuatannya tidak memenuhi kebijakan Warta IFN karena tidak disertai nama pembuat.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
-    "kategori_kesalahan": null,
-    "catatan": null
+    "benar_rag": false,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": "Retrieval gagal",
+    "catatan": "RAG menyatakan gambar tidak dilindungi, bertentangan dengan kunci dan S1 Pasal 40 ayat (1) huruf f (R2). Chunk S1_c069 dan S3_c02 tidak terambil, Pasal 41 (S1_c071) salah dipakai. Bagian kebijakan K1 benar. Tanpa retrieval benar."
   },
   {
     "id": "Q31",
@@ -1702,9 +1702,9 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ya, hasil modifikasi tersebut dilindungi sebagai ciptaan. Warta IFN wajib mencantumkan nama penulis asli dan sumber foto.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG: dilindungi sebagai Ciptaan dan nama pembuat ilustrasi hasil modifikasi, sesuai kunci. Tanpa retrieval salah: mewajibkan nama penulis asli, padahal S2 hanya mewajibkan nama pembuat."
   }
 ]
