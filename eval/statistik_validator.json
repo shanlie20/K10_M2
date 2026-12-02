@@ -1,0 +1,465 @@
+{
+  "model": "qwen3:4b",
+  "jumlah_chunk": 8,
+  "bobot_embedding": 0.2,
+  "generasi": {
+    "panggilan": 31,
+    "diulang": 0,
+    "gagal_baca": 0,
+    "ditolak_awal": 4
+  },
+  "validator": {
+    "diperiksa": 31,
+    "diubah": 10,
+    "aturan_diisi": 0,
+    "abstain_dibersihkan": 0,
+    "sitasi_bukan_terambil": 0,
+    "langkah_tanpa_sitasi": 0,
+    "sitasi_langkah_tak_di_kolom": 5,
+    "aturan_tak_tertulis": 11,
+    "jawaban_tanpa_sitasi": 0
+  },
+  "per_jenis": {
+    "cq": {
+      "jumlah": 15,
+      "abstain": 0,
+      "panggilan": 15,
+      "diperiksa": 15,
+      "diubah": 7,
+      "aturan_tak_tertulis": 8,
+      "sitasi_langkah_tak_di_kolom": 3
+    },
+    "parafrase": {
+      "jumlah": 4,
+      "abstain": 0,
+      "panggilan": 4,
+      "diperiksa": 4,
+      "diubah": 1,
+      "aturan_tak_tertulis": 1
+    },
+    "twist": {
+      "jumlah": 4,
+      "abstain": 0,
+      "panggilan": 4,
+      "diperiksa": 4
+    },
+    "tak_terjawab": {
+      "jumlah": 4,
+      "abstain": 4,
+      "panggilan": 4,
+      "ditolak_awal": 4,
+      "diperiksa": 4
+    },
+    "multi_sumber": {
+      "jumlah": 4,
+      "abstain": 0,
+      "panggilan": 4,
+      "diperiksa": 4,
+      "diubah": 2,
+      "sitasi_langkah_tak_di_kolom": 2,
+      "aturan_tak_tertulis": 2
+    }
+  },
+  "per_pertanyaan": [
+    {
+      "id": "Q01",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "aturan_tak_tertulis": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q02",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "aturan_tak_tertulis": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q03",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q04",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "sitasi_langkah_tak_di_kolom": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q05",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q06",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "sitasi_langkah_tak_di_kolom": 1,
+        "aturan_tak_tertulis": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q07",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q08",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q09",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "aturan_tak_tertulis": 2
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q10",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "sitasi_langkah_tak_di_kolom": 1,
+        "aturan_tak_tertulis": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q11",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q12",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q13",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q14",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "aturan_tak_tertulis": 2
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q15",
+      "jenis": "cq",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q16",
+      "jenis": "parafrase",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q17",
+      "jenis": "parafrase",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "aturan_tak_tertulis": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q18",
+      "jenis": "parafrase",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q19",
+      "jenis": "parafrase",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q20",
+      "jenis": "twist",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q21",
+      "jenis": "twist",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q22",
+      "jenis": "twist",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q23",
+      "jenis": "twist",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q24",
+      "jenis": "tak_terjawab",
+      "abstain": true,
+      "generasi": {
+        "panggilan": 1,
+        "ditolak_awal": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q25",
+      "jenis": "tak_terjawab",
+      "abstain": true,
+      "generasi": {
+        "panggilan": 1,
+        "ditolak_awal": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q26",
+      "jenis": "tak_terjawab",
+      "abstain": true,
+      "generasi": {
+        "panggilan": 1,
+        "ditolak_awal": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q27",
+      "jenis": "tak_terjawab",
+      "abstain": true,
+      "generasi": {
+        "panggilan": 1,
+        "ditolak_awal": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q28",
+      "jenis": "multi_sumber",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "sitasi_langkah_tak_di_kolom": 1,
+        "aturan_tak_tertulis": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q29",
+      "jenis": "multi_sumber",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q30",
+      "jenis": "multi_sumber",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1,
+        "diubah": 1,
+        "sitasi_langkah_tak_di_kolom": 1,
+        "aturan_tak_tertulis": 1
+      },
+      "peringatan": []
+    },
+    {
+      "id": "Q31",
+      "jenis": "multi_sumber",
+      "abstain": false,
+      "generasi": {
+        "panggilan": 1
+      },
+      "validator": {
+        "diperiksa": 1
+      },
+      "peringatan": []
+    }
+  ]
+}

@@ -51,7 +51,51 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Jawaban hanya 'Ya' tanpa alasan. Sitasi S2_c02 tidak relevan. S3_c02 terambil tapi tidak disitasi."
+    "catatan": "Jawaban hanya 'Ya' tanpa alasan. Sitasi S2_c02 tidak relevan. S3_c02 terambil tapi tidak disitasi.",
+    "faithfulness": {
+      "jawaban_awal": "Ya",
+      "dikecualikan": [
+        "S1_c069",
+        "S2_c02"
+      ],
+      "sesudah": {
+        "pertanyaan": "Apakah gambar atau ilustrasi dilindungi sebagai Ciptaan?",
+        "jawaban": "Ya",
+        "abstain": false,
+        "sitasi": [
+          "S1_c070",
+          "S3_c01"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Gambar atau ilustrasi dilindungi sebagai Ciptaan sesuai dengan UU 28/2014 karena gambar adalah karya seni rupa yang dilindungi.",
+            "sitasi": [
+              "S1_c070"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Gambar atau ilustrasi juga dilindungi sebagai Ciptaan sesuai dengan UU 28/2014 karena karya fotografi dan potret adalah Ciptaan yang dilindungi.",
+            "sitasi": [
+              "S3_c01"
+            ],
+            "aturan": "R1"
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c02",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S2_c06",
+          "S1_c013",
+          "S3_c01",
+          "S2_c01"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q02",
@@ -122,7 +166,59 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "Tanpa retrieval menyebut UU No. 28 Tahun 2006 dan membatasi Potret pada fokus wajah, keduanya tidak ada di sumber."
+    "catatan": "Tanpa retrieval menyebut UU No. 28 Tahun 2006 dan membatasi Potret pada fokus wajah, keduanya tidak ada di sumber.",
+    "faithfulness": {
+      "jawaban_awal": "Ya, foto yang objeknya manusia termasuk Potret dan dilindungi sebagai Ciptaan.",
+      "dikecualikan": [
+        "S1_c010",
+        "S1_c069",
+        "S1_c070",
+        "S3_c03"
+      ],
+      "sesudah": {
+        "pertanyaan": "Apakah foto yang objeknya manusia termasuk Potret, dan apakah foto itu dilindungi sebagai Ciptaan?",
+        "jawaban": "Ya",
+        "abstain": false,
+        "sitasi": [
+          "S1_c071"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Potret adalah Ciptaan yang dilindungi sesuai UU 28/2014.",
+            "sitasi": [
+              "S1_c071"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Foto yang objeknya manusia termasuk Potret.",
+            "sitasi": [
+              "S1_c071"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Foto yang objeknya manusia dilindungi sebagai Ciptaan.",
+            "sitasi": [
+              "S1_c071"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c01",
+          "S2_c06",
+          "S1_c016",
+          "S1_c071",
+          "S1_c014",
+          "S2_c02",
+          "S2_c04",
+          "S2_c03"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q03",
@@ -184,7 +280,34 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Kedua jawaban sama dengan kunci. RAG hanya satu kata. Cek relevansi S1_c091."
+    "catatan": "Kedua jawaban sama dengan kunci. RAG hanya satu kata. Cek relevansi S1_c091.",
+    "faithfulness": {
+      "jawaban_awal": "Tidak",
+      "dikecualikan": [
+        "S1_c071",
+        "S1_c091",
+        "S3_c04"
+      ],
+      "sesudah": {
+        "pertanyaan": "Apakah ide, konsep, atau data dilindungi sebagai Ciptaan?",
+        "jawaban": "Konteks menyebutkan bahwa Ciptaan yang dilindungi meliputi berbagai kategori seperti karya tulis, musik, seni rupa, dan lainnya, tetapi tidak secara eksplisit menyebutkan ide, konsep, atau data sebagai Ciptaan yang dilindungi.",
+        "abstain": true,
+        "sitasi": [],
+        "langkah_penalaran": [],
+        "chunk_terambil": [
+          "S1_c069",
+          "S1_c084",
+          "S1_c070",
+          "S1_c072",
+          "S3_c01",
+          "S3_c05",
+          "S3_c02",
+          "S1_c068"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": false
+    }
   },
   {
     "id": "Q04",
@@ -253,7 +376,66 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "RAG menjawab keduanya sesuai kunci, sitasi S3_c05 dan S1_c069 relevan. Tanpa retrieval menjawab Ya tetapi bersyarat keaslian dan kreativitas yang tidak ada di kunci."
+    "catatan": "RAG menjawab keduanya sesuai kunci, sitasi S3_c05 dan S1_c069 relevan. Tanpa retrieval menjawab Ya tetapi bersyarat keaslian dan kreativitas yang tidak ada di kunci.",
+    "faithfulness": {
+      "jawaban_awal": "Ya, karya kedua dan ketiga dilindungi sebagai Ciptaan.",
+      "dikecualikan": [
+        "S1_c069",
+        "S3_c05"
+      ],
+      "sesudah": {
+        "pertanyaan": "Sebuah foto asli dimodifikasi menjadi karya kedua, lalu karya kedua itu diadaptasi lagi menjadi karya ketiga. Apakah karya kedua dan ketiga dilindungi sebagai Ciptaan?",
+        "jawaban": "Ya",
+        "abstain": false,
+        "sitasi": [
+          "S1_c071",
+          "S1_c091",
+          "S1_c072"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Karya fotografi dan potret dilindungi hak cipta sesuai UU 28/2014.",
+            "sitasi": [
+              "S1_c071"
+            ],
+            "aturan": "R4"
+          },
+          {
+            "klaim": "Karya kedua yang merupakan modifikasi dari foto asli dilindungi hak cipta karena merupakan karya yang dihasilkan dari karya fotografi yang dilindungi.",
+            "sitasi": [
+              "S1_c091"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Karya ketiga yang merupakan adaptasi dari karya kedua dilindungi hak cipta karena adaptasi karya yang dilindungi termasuk dalam kategori karya yang dilindungi hak cipta.",
+            "sitasi": [
+              "S1_c091"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Hasil karya yang belum berwujud nyata atau ide tidak dilindungi hak cipta sesuai UU 28/2014.",
+            "sitasi": [
+              "S1_c072"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S1_c071",
+          "S1_c070",
+          "S1_c072",
+          "S3_c01",
+          "S1_c091",
+          "S3_c02",
+          "S3_c04",
+          "S1_c043"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q05",
@@ -313,7 +495,66 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "RAG memilih ilustrasi Sari sesuai kunci, tapi tidak menyebut foto Budi tidak memenuhi dan tidak menyebut Pasal K1 secara eksplisit. S2_c02 relevan, S3_c17 terambil tapi tidak disitasi. Tanpa retrieval memilih jawaban sama tanpa alasan."
+    "catatan": "RAG memilih ilustrasi Sari sesuai kunci, tapi tidak menyebut foto Budi tidak memenuhi dan tidak menyebut Pasal K1 secara eksplisit. S2_c02 relevan, S3_c17 terambil tapi tidak disitasi. Tanpa retrieval memilih jawaban sama tanpa alasan.",
+    "faithfulness": {
+      "jawaban_awal": "Ilustrasi karya Sari memenuhi kewajiban mencantumkan nama pembuat.",
+      "dikecualikan": [
+        "S2_c02"
+      ],
+      "sesudah": {
+        "pertanyaan": "Warta IFN memuat sebuah ilustrasi karya Sari dengan keterangan \"Ilustrasi: Sari\" dan sebuah foto karya Budi tanpa keterangan nama apa pun. Publikasi mana yang memenuhi kewajiban mencantumkan nama pembuat?",
+        "jawaban": "Ilustrasi karya Sari memenuhi kewajiban mencantumkan nama pembuat, sedangkan foto karya Budi tidak memenuhi kewajiban tersebut.",
+        "abstain": false,
+        "sitasi": [
+          "S2_c06",
+          "S2_c03",
+          "S3_c17"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Kebijakan Warta IFN (S2) menentukan bahwa lisensi internal atas foto yang diberikan kepada Warta IFN berlaku selama 12 bulan sejak tanggal pemberian.",
+            "sitasi": [
+              "S2_c03"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Kebijakan Warta IFN (S2) menentukan bahwa setiap foto atau ilustrasi yang dipublikasikan di Media Kampus wajib mencantumkan nama pembuatnya.",
+            "sitasi": [
+              "S2_c06",
+              "S3_c17"
+            ],
+            "aturan": "R17"
+          },
+          {
+            "klaim": "Ilustrasi karya Sari yang dipublikasikan dengan keterangan 'Ilustrasi: Sari' memenuhi kewajiban mencantumkan nama pembuat karena keterangan tersebut secara eksplisit menyebutkan nama pembuatnya.",
+            "sitasi": [
+              "S2_c06"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Foto karya Budi yang dipublikasikan tanpa keterangan nama pembuat tidak memenuhi kewajiban mencantumkan nama pembuat karena tidak ada keterangan nama pembuat.",
+            "sitasi": [
+              "S2_c06"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c04",
+          "S2_c06",
+          "S2_c03",
+          "S2_c01",
+          "S2_c05",
+          "S3_c17",
+          "S1_c071",
+          "S1_c101"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q06",
@@ -367,7 +608,43 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "RAG sama persis dengan kunci, S2_c03 relevan, cek relevansi S2_c01. Tanpa retrieval menjawab 1 tahun, setara 12 bulan, kemungkinan tebakan umum karena kebijakan fiktif."
+    "catatan": "RAG sama persis dengan kunci, S2_c03 relevan, cek relevansi S2_c01. Tanpa retrieval menjawab 1 tahun, setara 12 bulan, kemungkinan tebakan umum karena kebijakan fiktif.",
+    "faithfulness": {
+      "jawaban_awal": "12 bulan sejak tanggal pemberian",
+      "dikecualikan": [
+        "S2_c01",
+        "S2_c03"
+      ],
+      "sesudah": {
+        "pertanyaan": "Berapa masa berlaku Lisensi internal atas foto di Warta IFN?",
+        "jawaban": "12 bulan",
+        "abstain": false,
+        "sitasi": [
+          "S3_c18"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Lisensi internal atas foto berlaku selama 12 bulan sejak diberikan sesuai kebijakan Warta IFN.",
+            "sitasi": [
+              "S3_c18"
+            ],
+            "aturan": "R18"
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c05",
+          "S2_c06",
+          "S2_c02",
+          "S2_c04",
+          "S3_c18",
+          "S1_c093",
+          "S1_c090",
+          "S1_c088"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q07",
@@ -434,7 +711,56 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Kedua jawaban Tidak, sama dengan kunci. RAG satu kata tanpa menyebut 50 tahun, sitasi S1_c091 (Pasal 59) tepat, R9 (S3_c09) terambil tapi tidak disitasi. Tanpa retrieval menyebut masa berakhir 2020, sesuai perhitungan kunci. Fakta ada di UU asli, jadi pertanyaan tidak membedakan RAG dan tanpa retrieval."
+    "catatan": "Kedua jawaban Tidak, sama dengan kunci. RAG satu kata tanpa menyebut 50 tahun, sitasi S1_c091 (Pasal 59) tepat, R9 (S3_c09) terambil tapi tidak disitasi. Tanpa retrieval menyebut masa berakhir 2020, sesuai perhitungan kunci. Fakta ada di UU asli, jadi pertanyaan tidak membedakan RAG dan tanpa retrieval.",
+    "faithfulness": {
+      "jawaban_awal": "Tidak",
+      "dikecualikan": [
+        "S1_c091"
+      ],
+      "sesudah": {
+        "pertanyaan": "Apakah karya fotografi yang pertama kali diumumkan pada tahun 1970 masih berada dalam masa pelindungan pada tahun 2026?",
+        "jawaban": "Tidak",
+        "abstain": false,
+        "sitasi": [
+          "S3_c09"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Karya fotografi yang pertama kali diumumkan pada tahun 1970 memiliki masa pelindungan selama 50 tahun sejak pertama kali diumumkan.",
+            "sitasi": [
+              "S3_c09"
+            ],
+            "aturan": "R9"
+          },
+          {
+            "klaim": "Masa pelindungan karya fotografi yang pertama kali diumumkan pada tahun 1970 berakhir pada tahun 1970 + 50 tahun = 2020.",
+            "sitasi": [
+              "S3_c09"
+            ],
+            "aturan": "R9"
+          },
+          {
+            "klaim": "Tahun 2026 berada di luar masa pelindungan yang berakhir pada tahun 2020.",
+            "sitasi": [
+              "S3_c09"
+            ],
+            "aturan": "R9"
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c09",
+          "S1_c095",
+          "S1_c090",
+          "S1_c092",
+          "S1_c089",
+          "S1_c010",
+          "S3_c01",
+          "S3_c03"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q08",
@@ -480,7 +806,56 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "RAG Ya sesuai kunci, S1_c035 (Pasal 7 ayat 3) mendukung langsung, S3_c16 terambil tapi tidak disitasi. Tanpa retrieval inti benar tetapi salah menyebut judul UU."
+    "catatan": "RAG Ya sesuai kunci, S1_c035 (Pasal 7 ayat 3) mendukung langsung, S3_c16 terambil tapi tidak disitasi. Tanpa retrieval inti benar tetapi salah menyebut judul UU.",
+    "faithfulness": {
+      "jawaban_awal": "Ya",
+      "dikecualikan": [
+        "S1_c035"
+      ],
+      "sesudah": {
+        "pertanyaan": "Seseorang mengubah informasi elektronik Hak Cipta yang dilekatkan Pencipta pada sebuah foto. Apakah perbuatan itu pelanggaran?",
+        "jawaban": "Ya",
+        "abstain": false,
+        "sitasi": [
+          "S1_c034"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Penggunaan yang menghilangkan, mengubah, atau merusak informasi elektronik Hak Cipta yang dimiliki Pencipta dianggap pelanggaran berdasarkan UU 28/2014.",
+            "sitasi": [
+              "S1_c034"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Informasi elektronik Hak Cipta yang dilekatkan Pencipta pada foto adalah informasi elektronik Hak Cipta yang dimiliki Pencipta.",
+            "sitasi": [
+              "S1_c034"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Perubahan informasi elektronik Hak Cipta pada foto termasuk dalam kategori penggunaan yang menghilangkan, mengubah, atau merusak informasi elektronik Hak Cipta.",
+            "sitasi": [
+              "S1_c034"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c16",
+          "S1_c079",
+          "S1_c034",
+          "S1_c152",
+          "S2_c06",
+          "S1_c086",
+          "S1_c085",
+          "S1_c087"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q09",
@@ -543,7 +918,60 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Kedua jawaban Ya sesuai kunci. S3_c11 dan S1_c020 relevan, S2_c06 meragukan (definisi Lisensi internal Warta IFN). S3_c12 dan S1_c037 tidak terambil tapi tidak memengaruhi jawaban."
+    "catatan": "Kedua jawaban Ya sesuai kunci. S3_c11 dan S1_c020 relevan, S2_c06 meragukan (definisi Lisensi internal Warta IFN). S3_c12 dan S1_c037 tidak terambil tapi tidak memengaruhi jawaban.",
+    "faithfulness": {
+      "jawaban_awal": "Ya",
+      "dikecualikan": [
+        "S1_c020",
+        "S2_c06",
+        "S3_c11"
+      ],
+      "sesudah": {
+        "pertanyaan": "Satu pengguna memakai foto dengan izin langsung dari Pencipta, dan pengguna lain memakai foto yang sama berdasarkan Lisensi dari Pemegang Hak Cipta. Apakah keduanya Penggunaan Berizin?",
+        "jawaban": "Ya",
+        "abstain": false,
+        "sitasi": [
+          "S1_c037",
+          "S1_c112"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Pengguna yang memakai foto dengan izin langsung dari Pencipta memiliki hak penggunaan yang sah karena izin langsung dari Pencipta.",
+            "sitasi": [
+              "S1_c037"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Pengguna yang memakai foto berdasarkan Lisensi dari Pemegang Hak Cipta memiliki hak penggunaan yang sah karena Lisensi yang diberikan oleh Pemegang Hak Cipta.",
+            "sitasi": [
+              "S1_c112"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Kedua penggunaan tersebut memenuhi syarat untuk dianggap Penggunaan Berizin sesuai dengan UU 28/2014.",
+            "sitasi": [
+              "S1_c037",
+              "S1_c112"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S1_c112",
+          "S1_c119",
+          "S1_c076",
+          "S1_c065",
+          "S1_c077",
+          "S1_c122",
+          "S1_c037",
+          "S1_c114"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q10",
@@ -608,7 +1036,51 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Kedua jawaban Tidak sesuai kunci. S3_c14 dan S1_c040 relevan, S3_c13 terambil tapi tidak disitasi, S2_c06 tidak relevan. Tanpa retrieval menambahkan kedua orang harus setuju, sejalan dengan kunci."
+    "catatan": "Kedua jawaban Tidak sesuai kunci. S3_c14 dan S1_c040 relevan, S3_c13 terambil tapi tidak disitasi, S2_c06 tidak relevan. Tanpa retrieval menambahkan kedua orang harus setuju, sejalan dengan kunci.",
+    "faithfulness": {
+      "jawaban_awal": "Tidak",
+      "dikecualikan": [
+        "S1_c040",
+        "S2_c06",
+        "S3_c14"
+      ],
+      "sesudah": {
+        "pertanyaan": "Sebuah foto yang memuat dua orang dipakai untuk iklan komersial. Hanya satu dari dua orang itu yang memberi persetujuan. Apakah persetujuan yang diperlukan sudah terpenuhi?",
+        "jawaban": "Tidak",
+        "abstain": false,
+        "sitasi": [
+          "S1_c071"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Penggunaan potret untuk reklame atau periklanan secara komersial memerlukan persetujuan tertulis dari orang yang dipotret.",
+            "sitasi": [
+              "S1_c071"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Persetujuan yang diperlukan untuk penggunaan foto yang memuat dua orang dalam iklan komersial adalah persetujuan dari kedua orang yang dipotret.",
+            "sitasi": [
+              "S1_c071"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c13",
+          "S1_c157",
+          "S1_c071",
+          "S1_c078",
+          "S1_c153",
+          "S1_c160",
+          "S1_c158",
+          "S2_c02"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q11",
@@ -661,7 +1133,49 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Kedua jawaban memilih penggunaan yang mencantumkan sumber lengkap, sama dengan kunci. S1_c074 disitasi, S3_c15 terambil tapi tidak disitasi. Pilihan mudah ditebak dari soal, tidak membedakan RAG dan tanpa retrieval."
+    "catatan": "Kedua jawaban memilih penggunaan yang mencantumkan sumber lengkap, sama dengan kunci. S1_c074 disitasi, S3_c15 terambil tapi tidak disitasi. Pilihan mudah ditebak dari soal, tidak membedakan RAG dan tanpa retrieval.",
+    "faithfulness": {
+      "jawaban_awal": "Penggunaan Ciptaan untuk pendidikan yang mencantumkan sumber secara lengkap tidak dianggap pelanggaran.",
+      "dikecualikan": [
+        "S1_c074"
+      ],
+      "sesudah": {
+        "pertanyaan": "Dua penggunaan Ciptaan untuk pendidikan: yang satu mencantumkan sumber secara lengkap, yang lain tidak mencantumkan sumber. Penggunaan mana yang tidak dianggap pelanggaran?",
+        "jawaban": "Penggunaan Ciptaan untuk pendidikan yang mencantumkan sumber secara lengkap tidak dianggap pelanggaran.",
+        "abstain": false,
+        "sitasi": [
+          "S1_c079"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Penggunaan Ciptaan untuk pendidikan yang mencantumkan sumber secara lengkap tidak dianggap pelanggaran.",
+            "sitasi": [
+              "S1_c079"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Penggunaan Ciptaan untuk pendidikan yang tidak mencantumkan sumber secara lengkap dianggap pelanggaran.",
+            "sitasi": [
+              "S1_c079"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c15",
+          "S1_c079",
+          "S3_c07",
+          "S1_c075",
+          "S1_c073",
+          "S1_c064",
+          "S3_c10",
+          "S1_c057"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q12",
@@ -714,7 +1228,49 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Kedua jawaban memilih iklan produk berbayar sesuai kunci. S1_c024 disitasi, S3_c10 terambil tapi tidak disitasi. Enam chunk S2 mengisi 6 dari 8 slot karena soal menyebut Warta IFN. Tanpa retrieval lebih lengkap, menyebut kedua sisi."
+    "catatan": "Kedua jawaban memilih iklan produk berbayar sesuai kunci. S1_c024 disitasi, S3_c10 terambil tapi tidak disitasi. Enam chunk S2 mengisi 6 dari 8 slot karena soal menyebut Warta IFN. Tanpa retrieval lebih lengkap, menyebut kedua sisi.",
+    "faithfulness": {
+      "jawaban_awal": "Penggunaan foto oleh Warta IFN untuk iklan produk berbayar tergolong Penggunaan Secara Komersial.",
+      "dikecualikan": [
+        "S1_c024"
+      ],
+      "sesudah": {
+        "pertanyaan": "Warta IFN memakai sebuah foto untuk iklan produk berbayar, sedangkan seorang dosen memakai foto yang sama untuk slide kuliah tanpa tujuan komersial. Penggunaan mana yang tergolong Penggunaan Secara Komersial?",
+        "jawaban": "Penggunaan foto oleh Warta IFN untuk iklan produk berbayar tergolong Penggunaan Secara Komersial.",
+        "abstain": false,
+        "sitasi": [
+          "S2_c02"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Penggunaan foto oleh Warta IFN untuk iklan produk berbayar termasuk Penggunaan Secara Komersial karena iklan produk berbayar merupakan tujuan komersial.",
+            "sitasi": [
+              "S2_c02"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Penggunaan foto oleh dosen untuk slide kuliah tanpa tujuan komersial tidak termasuk Penggunaan Secara Komersial karena tidak ada tujuan komersial.",
+            "sitasi": [
+              "S2_c02"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c04",
+          "S2_c05",
+          "S2_c02",
+          "S2_c03",
+          "S2_c06",
+          "S2_c01",
+          "S3_c10",
+          "S1_c002"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q13",
@@ -760,7 +1316,42 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Kedua jawaban sama dengan kunci (pembuat foto). S3_c06 relevan, S1_c065 terambil tapi tidak disitasi. Syarat kecuali diperjanjikan lain tidak disebut. Tidak membedakan RAG dan tanpa retrieval."
+    "catatan": "Kedua jawaban sama dengan kunci (pembuat foto). S3_c06 relevan, S1_c065 terambil tapi tidak disitasi. Syarat kecuali diperjanjikan lain tidak disebut. Tidak membedakan RAG dan tanpa retrieval.",
+    "faithfulness": {
+      "jawaban_awal": "Pihak yang membuat foto tersebut",
+      "dikecualikan": [
+        "S3_c06"
+      ],
+      "sesudah": {
+        "pertanyaan": "Siapa Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain?",
+        "jawaban": "Pihak yang membuat foto tersebut",
+        "abstain": false,
+        "sitasi": [
+          "S1_c065"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain, adalah pihak yang membuat foto tersebut.",
+            "sitasi": [
+              "S1_c065"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S1_c065",
+          "S1_c064",
+          "S1_c112",
+          "S1_c061",
+          "S1_c043",
+          "S1_c057",
+          "S1_c083",
+          "S1_c114"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q14",
@@ -815,7 +1406,51 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "RAG Pencipta sesuai kunci, S1_c065 dan S1_c112 disitasi, S3_c06 dan S3_c07 terambil tapi tidak disitasi. Tanpa retrieval menjawab subjek foto, bertentangan dengan kunci (Pencipta adalah fotografer). Contoh RAG unggul pada istilah hukum."
+    "catatan": "RAG Pencipta sesuai kunci, S1_c065 dan S1_c112 disitasi, S3_c06 dan S3_c07 terambil tapi tidak disitasi. Tanpa retrieval menjawab subjek foto, bertentangan dengan kunci (Pencipta adalah fotografer). Contoh RAG unggul pada istilah hukum.",
+    "faithfulness": {
+      "jawaban_awal": "Pencipta",
+      "dikecualikan": [
+        "S1_c065",
+        "S1_c112"
+      ],
+      "sesudah": {
+        "pertanyaan": "Pihak mana yang berhak mencantumkan atau tidak mencantumkan namanya pada sebuah foto yang dibuat fotografer berdasarkan pesanan, kecuali diperjanjikan lain?",
+        "jawaban": "Pencipta ciptaan tersebut",
+        "abstain": false,
+        "sitasi": [
+          "S3_c06",
+          "S2_c02"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Pihak yang berhak mencantumkan atau tidak mencantumkan namanya pada foto yang dibuat fotografer berdasarkan pesanan adalah Pencipta ciptaan tersebut, kecuali diperjanjikan lain.",
+            "sitasi": [
+              "S3_c06"
+            ],
+            "aturan": "R6"
+          },
+          {
+            "klaim": "Kebijakan Warta IFN memerlukan foto yang dipublikasikan di situs web dan media sosial resmi Warta IFN untuk mencantumkan nama pembuatnya, tetapi ini tidak berlaku untuk foto yang dibuat berdasarkan pesanan kecuali diperjanjikan lain.",
+            "sitasi": [
+              "S2_c02"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c06",
+          "S3_c07",
+          "S2_c04",
+          "S1_c043",
+          "S2_c02",
+          "S1_c057",
+          "S1_c064",
+          "S1_c114"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q15",
@@ -861,7 +1496,42 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "RAG memuat keempat perbuatan di kunci dan perbuatan lain dari Pasal 9 ayat 1 (S1_c037), semuanya didukung sumber. Kunci mengikuti R8 yang lebih sempit dari S1. S3_c08 terambil tapi tidak disitasi. Tanpa retrieval tidak menyebut pengumuman secara eksplisit."
+    "catatan": "RAG memuat keempat perbuatan di kunci dan perbuatan lain dari Pasal 9 ayat 1 (S1_c037), semuanya didukung sumber. Kunci mengikuti R8 yang lebih sempit dari S1. S3_c08 terambil tapi tidak disitasi. Tanpa retrieval tidak menyebut pengumuman secara eksplisit.",
+    "faithfulness": {
+      "jawaban_awal": "Perbuatan hak ekonomi atas Ciptaan meliputi penerbitan, penggandaan, penerjemahan, pengadaptasian, pengaransemenan, pentransformasian, pendistribusian, pertunjukan, pengumuman, komunikasi, dan penyewaan Ciptaan.",
+      "dikecualikan": [
+        "S1_c037"
+      ],
+      "sesudah": {
+        "pertanyaan": "Perbuatan apa saja yang tergolong perbuatan hak ekonomi atas sebuah Ciptaan?",
+        "jawaban": "Perbuatan hak ekonomi atas sebuah Ciptaan meliputi penggandaan, pengumuman, komunikasi, dan pengadaptasian Ciptaan.",
+        "abstain": false,
+        "sitasi": [
+          "S3_c08"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Perbuatan hak ekonomi atas sebuah Ciptaan meliputi penggandaan, pengumuman, komunikasi, dan pengadaptasian Ciptaan.",
+            "sitasi": [
+              "S3_c08"
+            ],
+            "aturan": "R8"
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c08",
+          "S1_c045",
+          "S1_c036",
+          "S1_c058",
+          "S1_c071",
+          "S1_c093",
+          "S1_c039",
+          "S1_c021"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": false
+    }
   },
   {
     "id": "Q16",
@@ -921,7 +1591,42 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "Kedua jawaban Tidak sesuai kunci. RAG menambah belum diwujudkan dalam bentuk nyata, sesuai S1_c071. S3_c04 terambil tapi tidak disitasi. Parafrase Q03, hasil konsisten dengan Q03."
+    "catatan": "Kedua jawaban Tidak sesuai kunci. RAG menambah belum diwujudkan dalam bentuk nyata, sesuai S1_c071. S3_c04 terambil tapi tidak disitasi. Parafrase Q03, hasil konsisten dengan Q03.",
+    "faithfulness": {
+      "jawaban_awal": "Tidak, gagasan atau konsep yang belum diwujudkan dalam bentuk nyata tidak dilindungi Hak Cipta.",
+      "dikecualikan": [
+        "S1_c071"
+      ],
+      "sesudah": {
+        "pertanyaan": "Kalau seseorang baru punya gagasan atau konsep, apakah itu sudah menjadi Ciptaan yang dilindungi Hak Cipta?",
+        "jawaban": "Tidak",
+        "abstain": false,
+        "sitasi": [
+          "S3_c04"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Gagasan atau konsep yang belum berwujud nyata tidak dilindungi Hak Cipta.",
+            "sitasi": [
+              "S3_c04"
+            ],
+            "aturan": "R4"
+          }
+        ],
+        "chunk_terambil": [
+          "S1_c070",
+          "S3_c04",
+          "S1_c072",
+          "S1_c079",
+          "S1_c063",
+          "S1_c066",
+          "S1_c068",
+          "S1_c110"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q17",
@@ -982,7 +1687,43 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "RAG 12 bulan dan tanpa retrieval 1 tahun, keduanya sesuai kunci. S2_c03 relevan, S2_c02 tidak relevan, S3_c18 terambil tapi tidak disitasi. Parafrase Q06, hasil konsisten. Tanpa retrieval kemungkinan tebakan umum."
+    "catatan": "RAG 12 bulan dan tanpa retrieval 1 tahun, keduanya sesuai kunci. S2_c03 relevan, S2_c02 tidak relevan, S3_c18 terambil tapi tidak disitasi. Parafrase Q06, hasil konsisten. Tanpa retrieval kemungkinan tebakan umum.",
+    "faithfulness": {
+      "jawaban_awal": "12 bulan",
+      "dikecualikan": [
+        "S2_c02",
+        "S2_c03"
+      ],
+      "sesudah": {
+        "pertanyaan": "Sejak lisensi internal atas sebuah foto diberikan kepada Warta IFN, berapa lama lisensi itu berlaku?",
+        "jawaban": "12 bulan",
+        "abstain": false,
+        "sitasi": [
+          "S3_c18"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Lisensi internal atas foto berlaku selama 12 bulan sejak diberikan sesuai kebijakan Warta IFN.",
+            "sitasi": [
+              "S3_c18"
+            ],
+            "aturan": "R18"
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c05",
+          "S2_c06",
+          "S3_c18",
+          "S2_c01",
+          "S2_c04",
+          "S1_c020",
+          "S1_c117",
+          "S1_c112"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q18",
@@ -1102,7 +1843,50 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "RAG Ya sesuai kunci, S1_c035 mendukung, S3_c16 terambil tapi tidak disitasi. Tanpa retrieval Tidak, bertentangan dengan kunci dan menyebut UU No. 28 Tahun 2006. Parafrase Q08: tanpa retrieval tidak konsisten (Ya di Q08, Tidak di Q19), RAG konsisten."
+    "catatan": "RAG Ya sesuai kunci, S1_c035 mendukung, S3_c16 terambil tapi tidak disitasi. Tanpa retrieval Tidak, bertentangan dengan kunci dan menyebut UU No. 28 Tahun 2006. Parafrase Q08: tanpa retrieval tidak konsisten (Ya di Q08, Tidak di Q19), RAG konsisten.",
+    "faithfulness": {
+      "jawaban_awal": "Ya",
+      "dikecualikan": [
+        "S1_c035"
+      ],
+      "sesudah": {
+        "pertanyaan": "Seorang editor menghapus keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto. Apakah itu termasuk pelanggaran?",
+        "jawaban": "Ya",
+        "abstain": false,
+        "sitasi": [
+          "S1_c079",
+          "S2_c06"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Penggunaan yang menghilangkan, mengubah, atau merusak informasi elektronik Hak Cipta yang dimiliki Pencipta merupakan pelanggaran.",
+            "sitasi": [
+              "S1_c079"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Dalam konteks ini, penggunaan yang menghilangkan keterangan hak cipta elektronik pada foto termasuk dalam kategori penggunaan yang menghilangkan informasi elektronik Hak Cipta.",
+            "sitasi": [
+              "S2_c06"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S3_c16",
+          "S2_c06",
+          "S2_c05",
+          "S1_c079",
+          "S1_c144",
+          "S1_c041",
+          "S1_c086",
+          "S1_c150"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q20",
@@ -1515,7 +2299,51 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "RAG: pemberi lisensi dan tanggal 15 Juni 2027 sesuai kunci; memakai istilah 'Pembuat' padahal S2_c06 menyebut Pencipta. Tanpa retrieval salah: 'Pemilik Warta IFN' dan 14 Juni 2027."
+    "catatan": "RAG: pemberi lisensi dan tanggal 15 Juni 2027 sesuai kunci; memakai istilah 'Pembuat' padahal S2_c06 menyebut Pencipta. Tanpa retrieval salah: 'Pemilik Warta IFN' dan 14 Juni 2027.",
+    "faithfulness": {
+      "jawaban_awal": "Pembuat atau Pemegang Hak Cipta, berlaku sampai 15 Juni 2027",
+      "dikecualikan": [
+        "S2_c03",
+        "S2_c06"
+      ],
+      "sesudah": {
+        "pertanyaan": "Siapa yang dapat memberikan lisensi internal atas foto kepada Warta IFN, dan sampai tanggal berapa berlakunya lisensi yang diberikan pada 15 Juni 2026?",
+        "jawaban": "Pemegang Hak Cipta atau pemilik Hak Terkait dapat memberikan lisensi internal atas foto kepada Warta IFN, dan lisensi yang diberikan pada 15 Juni 2026 berlaku sampai 15 Juni 2027.",
+        "abstain": false,
+        "sitasi": [
+          "S1_c114",
+          "S3_c18"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Lisensi internal atas foto dapat diberikan oleh Pemegang Hak Cipta atau pemilik Hak Terkait kepada Warta IFN.",
+            "sitasi": [
+              "S1_c114"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Lisensi internal atas foto berlaku 12 bulan sejak diberikan, sehingga berakhir pada 15 Juni 2027.",
+            "sitasi": [
+              "S3_c18"
+            ],
+            "aturan": "R18"
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c05",
+          "S2_c02",
+          "S3_c18",
+          "S2_c04",
+          "S2_c01",
+          "S1_c112",
+          "S1_c117",
+          "S1_c114"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": false
+    }
   },
   {
     "id": "Q29",
@@ -1593,7 +2421,61 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "RAG: persetujuan tertulis dari orang yang dipotret sesuai kunci dan S1 Pasal 12; menyebut karya fotografi, tidak menyebut 'Potret'. Tanpa retrieval: inti sama, tidak menyebut 'tertulis'."
+    "catatan": "RAG: persetujuan tertulis dari orang yang dipotret sesuai kunci dan S1 Pasal 12; menyebut karya fotografi, tidak menyebut 'Potret'. Tanpa retrieval: inti sama, tidak menyebut 'tertulis'.",
+    "faithfulness": {
+      "jawaban_awal": "Foto seorang mahasiswa termasuk karya fotografi yang dilindungi hak cipta. Persetujuan yang diperlukan adalah persetujuan tertulis dari orang yang dipotret atau ahli warisnya untuk penggunaan komersial foto sesuai UU 28/2014.",
+      "dikecualikan": [
+        "S1_c040",
+        "S1_c043",
+        "S2_c01",
+        "S2_c02"
+      ],
+      "sesudah": {
+        "pertanyaan": "Warta IFN ingin memakai foto seorang mahasiswa sebagai gambar utama iklan komersial penerimaan mahasiswa baru. Foto itu termasuk karya apa, dan persetujuan apa yang diperlukan?",
+        "jawaban": "Foto seorang mahasiswa termasuk karya seni rupa yang dilindungi hak cipta. Warta IFN memerlukan persetujuan tertulis dari mahasiswa sebagai orang yang dipotret untuk menggunakan foto dalam iklan komersial. Lisensi internal atas foto berlaku 12 bulan sejak tanggal pemberian.",
+        "abstain": false,
+        "sitasi": [
+          "S3_c02",
+          "S3_c13",
+          "S2_c03"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Foto seorang mahasiswa termasuk karya seni rupa yang dilindungi hak cipta.",
+            "sitasi": [
+              "S3_c02"
+            ],
+            "aturan": "R2"
+          },
+          {
+            "klaim": "Warta IFN memerlukan persetujuan tertulis dari orang yang dipotret (mahasiswa) untuk menggunakan foto dalam iklan komersial.",
+            "sitasi": [
+              "S3_c13"
+            ],
+            "aturan": "R13"
+          },
+          {
+            "klaim": "Lisensi internal atas foto yang diberikan kepada Warta IFN berlaku 12 bulan sejak tanggal pemberian, sehingga Warta IFN harus memastikan foto tersebut tidak melebihi masa berlaku lisensi internal.",
+            "sitasi": [
+              "S2_c03"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c05",
+          "S2_c03",
+          "S2_c06",
+          "S2_c04",
+          "S1_c042",
+          "S3_c13",
+          "S1_c157",
+          "S3_c02"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": false
+    }
   },
   {
     "id": "Q30",
@@ -1705,6 +2587,50 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "RAG: dilindungi sebagai Ciptaan dan nama pembuat ilustrasi hasil modifikasi, sesuai kunci. Tanpa retrieval salah: mewajibkan nama penulis asli, padahal S2 hanya mewajibkan nama pembuat."
+    "catatan": "RAG: dilindungi sebagai Ciptaan dan nama pembuat ilustrasi hasil modifikasi, sesuai kunci. Tanpa retrieval salah: mewajibkan nama penulis asli, padahal S2 hanya mewajibkan nama pembuat.",
+    "faithfulness": {
+      "jawaban_awal": "Ya, hasil modifikasi itu dilindungi sebagai Ciptaan. Warta IFN wajib mencantumkan nama pembuat ilustrasi yang dimodifikasi.",
+      "dikecualikan": [
+        "S1_c069",
+        "S2_c02"
+      ],
+      "sesudah": {
+        "pertanyaan": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN?",
+        "jawaban": "Ya, hasil modifikasi itu dilindungi sebagai Ciptaan. Warta IFN wajib mencantumkan lisensi internal yang berlaku selama 12 bulan sejak tanggal pemberian.",
+        "abstain": false,
+        "sitasi": [
+          "S3_c05",
+          "S2_c03"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Modifikasi foto karya orang lain menjadi ilustrasi termasuk karya turunan yang dilindungi hak cipta.",
+            "sitasi": [
+              "S3_c05"
+            ],
+            "aturan": "R5"
+          },
+          {
+            "klaim": "Warta IFN harus mencantumkan lisensi internal yang berlaku selama 12 bulan sejak tanggal pemberian.",
+            "sitasi": [
+              "S2_c03"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c06",
+          "S2_c05",
+          "S2_c03",
+          "S2_c04",
+          "S2_c01",
+          "S1_c071",
+          "S3_c05",
+          "S1_c072"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": false
+    }
   }
 ]
