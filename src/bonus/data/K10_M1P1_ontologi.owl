@@ -1,0 +1,981 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:hakcipta="http://example.org/hakcipta#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+>
+  <rdf:Description rdf:nodeID="Nac63c67d839a4dcfa7ed930b8c8efc16">
+    <rdf:first rdf:nodeID="N7f778f1a79b54e7a82098b6c67831de2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#tahunPengumuman">
+    <rdfs:comment>R9. Tahun pengumuman pertama sebagai data input. Tidak menghitung tanggal akhir pelindungan.</rdfs:comment>
+    <rdfs:range rdf:nodeID="N9b19d630ee2846cab52849f729752a9b"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PenggunaanPotretPeriklanan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R13. Kelas terdefinisi: PenggunaanKomersial yang menggunakan Potret dan bertujuan Periklanan (S1 Pasal 12 ayat (1)). OWL hanya mengklasifikasikan penggunaan yang memicu syarat persetujuan tertulis. Pemeriksaan persetujuan dikerjakan di Part 2. Ahli waris tidak dimodelkan.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <owl:equivalentClass rdf:nodeID="Nc64b7bfbf8b447ea909959ce2dfe5ef0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#orangDalamPenggunaan">
+    <rdfs:comment>R13, R14. Orang yang tampil dalam Ciptaan yang dipakai pada suatu penggunaan. Rantai properti menggunakan o berobjek. Dipakai untuk menelusuri siapa saja yang persetujuannya dibutuhkan.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:propertyChainAxiom rdf:nodeID="N6aeb39ad95594c9082d7e39d9662be82"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne2a4b36d334040f38f7b071ee839685f">
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Nac63c67d839a4dcfa7ed930b8c8efc16"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_lisensi">
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_2020"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Pengumuman"/>
+    <hakcipta:dilakukanOleh rdf:resource="http://example.org/hakcipta#pengguna_01"/>
+    <hakcipta:menggunakanLisensi rdf:resource="http://example.org/hakcipta#lisensi_02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#foto_01">
+    <hakcipta:berobjek rdf:resource="http://example.org/hakcipta#orang_01"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#diizinkanOleh">
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Pihak"/>
+    <rdfs:comment>R11. Pemberi izin atas penggunaan tertentu. Range Pihak tidak otomatis menjadikan semua pemberi izin sebagai Pencipta atau Pemegang Hak Cipta.</rdfs:comment>
+    <owl:propertyChainAxiom rdf:nodeID="N58c4f3c54070490d99446bab6694bf62"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1cd15c11aee345008662858e6ea12c25">
+    <rdf:first rdf:resource="http://example.org/hakcipta#orang_03"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_langsung">
+    <rdf:type rdf:resource="http://example.org/hakcipta#Komunikasi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_2020"/>
+    <hakcipta:dilakukanOleh rdf:resource="http://example.org/hakcipta#pengguna_01"/>
+    <hakcipta:diizinkanOleh rdf:resource="http://example.org/hakcipta#pencipta_01"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4691d64fa3fa4bd29bed9e45007ef4ae">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#Periklanan"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#bertujuan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbd8c539f8807420082d7ad7d1a406e0b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#Potret"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#menggunakan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na59ca2a7edec4eb8877544aec6dc84eb">
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#sumberDicantumkan"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6aeb39ad95594c9082d7e39d9662be82">
+    <rdf:rest rdf:nodeID="N8a510d3be6ed4d1fbdc0c700008c579c"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#menggunakan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naad4b428d89a4d13b1fd85650837db9e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nff991b4624a94140b3e2fd151cb59c07"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#foto_tunggal">
+    <rdf:type rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:berobjek rdf:resource="http://example.org/hakcipta#orang_02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PelanggaranHakCipta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R16. Kelas pelanggaran dengan satu kondisi cukup dari Pasal 7 ayat (3). Jenis pelanggaran lain tetap mungkin ditambahkan.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne47fb03ea13646fda147e23942eec62b">
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#memilikiHakMoral"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#HakMencantumkanNama"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#menghilangkanInformasi">
+    <rdfs:comment>R16. Penghilangan informasi sebagai subproperti mengubahInformasi.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/hakcipta#mengubahInformasi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#InformasiElektronikHakCipta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#orang_01">
+    <rdf:type rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#turunan_02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:turunanDari rdf:resource="http://example.org/hakcipta#turunan_01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PenggunaanNonKomersial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:comment>R10. Penggunaan tanpa tujuan komersial. Disjoint dengan PenggunaanKomersial (fitur disjointness). Sengaja kelas primitif, sehingga penggunaan dengan bertujuanKomersial true yang diasersikan di sini membuat ontologi inkonsisten.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#HasilKaryaBelumBerwujud">
+    <rdfs:comment>R4: hasil karya yang belum diwujudkan dalam bentuk nyata (S1 Pasal 41 huruf a). Tidak dilindungi.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#HasilKaryaTidakDilindungi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#bertujuan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#TujuanPenggunaan"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:comment>R13, R15: tujuan suatu peristiwa penggunaan, misalnya Periklanan atau Pendidikan.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#berobjek">
+    <rdfs:comment>R3: relasi karya fotografi ke objek yang difoto. Potret = KaryaFotografi yang berobjek OrangPerseorangan.</rdfs:comment>
+    <owl:inverseOf rdf:resource="http://example.org/hakcipta#dipotretDalam"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#TujuanPenggunaan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R13, R15. Tujuan suatu peristiwa penggunaan Ciptaan. Keputusan modeling.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#OrangYangDipotret">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <owl:equivalentClass rdf:nodeID="N8f974fd65521449d9278a3b795b70517"/>
+    <rdfs:comment>R13, R14. Kelas terdefinisi: OrangPerseorangan yang dipotret dalam suatu Potret (S1 Pasal 12 ayat (1), (2)).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#orang_02">
+    <rdf:type rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#dihasilkanOleh">
+    <owl:inverseOf rdf:resource="http://example.org/hakcipta#menghasilkan"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Pencipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment>R6: Ciptaan dihasilkan oleh Pencipta (S1 Pasal 1 angka 2). Kebalikan dari menghasilkan.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3797752034c643c5a656819e9a62f816">
+    <rdf:first rdf:resource="http://example.org/hakcipta#Pengumuman"/>
+    <rdf:rest rdf:nodeID="Ne271bc6523c5447bb873e42d5d2b81ca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#disetujuiOleh">
+    <rdfs:comment>R13, R14. Orang yang memberikan suatu persetujuan tertulis.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PersetujuanTertulis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_hilang">
+    <hakcipta:dilakukanOleh rdf:resource="http://example.org/hakcipta#pengguna_01"/>
+    <hakcipta:menghilangkanInformasi rdf:resource="http://example.org/hakcipta#info_pencipta"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_2020"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Pengumuman"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae8751b3436d420ca6cfee5959f84f02">
+    <rdf:rest rdf:nodeID="N99d3f72025a44c729a1c40a94344b40c"/>
+    <rdf:first rdf:nodeID="Na6854f9fabc9413fa9ce1f540d3a1040"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#merusakInformasi">
+    <rdfs:comment>R16. Perusakan informasi sebagai subproperti mengubahInformasi.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/hakcipta#mengubahInformasi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#InformasiElektronikHakCipta"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naf6ed4f7513846f3b40fd9524cdd951a">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</owl:hasValue>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#masaLisensiBulan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#bertujuanKomersial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:comment>R10. Penggunaan dilakukan dengan tujuan memperoleh keuntungan ekonomi (S1 Pasal 1 angka 24). Fungsional, bertipe xsd:boolean. Dasar kelas terdefinisi PenggunaanKomersial.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N50d1735df4084b038b843f27917dc189">
+    <rdf:first rdf:resource="http://example.org/hakcipta#InformasiElektronikHakCipta"/>
+    <rdf:rest rdf:nodeID="Nf29f570bce0c41e6a9118f45c9257b14"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#HakMoral">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Hak"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R7. Hak moral sebagai jenis Hak. S1 Pasal 4 dan Pasal 5 ayat (1).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#diberikanKepada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#Lisensi"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#PenerimaLisensi"/>
+    <owl:inverseOf rdf:resource="http://example.org/hakcipta#menerimaLisensi"/>
+    <rdfs:comment>R12. Penerima Lisensi. Kebalikan dari menerimaLisensi.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PenggunaanPendidikanBersumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R15. Kelas terdefinisi: PenggunaanCiptaan bertujuan Pendidikan dengan sumberDicantumkan true (S1 Pasal 44 ayat (1) huruf a). Syarat tidak merugikan kepentingan wajar tidak dimodelkan.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanDikecualikan"/>
+    <owl:equivalentClass rdf:nodeID="N9fbe78f95ee04d67beff02577d614579"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09af2e95a40c48d498a0dc7db6372854">
+    <rdf:first rdf:resource="http://example.org/hakcipta#PublikasiMediaKampus"/>
+    <rdf:rest rdf:nodeID="N2d7b9bc9f68149b4b84883b92706a35f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb29a74c57bbe4888a4c2631916646dcc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#Potret"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#dipotretDalam"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9fbe78f95ee04d67beff02577d614579">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ne366a193f36d4625ba96342b28b966cd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#mencantumkanNama">
+    <rdfs:comment>R17: publikasi di media kampus mencantumkan nama pembuat (S2 Pasal K1, aturan twist). Dasar kelas PublikasiBerkredit.</rdfs:comment>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Pencipta"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PublikasiMediaKampus"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#publikasi_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PublikasiMediaKampus"/>
+    <hakcipta:mencantumkanNama rdf:resource="http://example.org/hakcipta#fotografer_01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PublikasiDigital">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="Nb5da37447a114491bedadabb90ba20a1"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:comment>R13. Penggunaan Ciptaan lewat sarana elektronik, dipetakan ke Pengumuman atau Komunikasi (S1 Pasal 1 angka 11 dan 16). Keputusan modeling: UU tidak memakai istilah publikasi digital.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Gambar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#KaryaSeniRupa"/>
+    <rdfs:comment>R2: gambar atau ilustrasi sebagai karya seni rupa (S1 Pasal 40 ayat 1). Dilindungi.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#masaLisensiBulan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:comment>R18: masa berlaku lisensi internal dalam bulan (S2 Pasal K2). Fungsional, bertipe xsd:integer. Nilai 12 bulan.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#Lisensi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#turunanDari">
+    <rdfs:comment>R5: Ciptaan ini diturunkan dari Ciptaan lain (S1 Pasal 40 ayat 1 huruf n dan ayat 2). Bersifat transitif.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_ubah">
+    <hakcipta:dilakukanOleh rdf:resource="http://example.org/hakcipta#pengguna_01"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Komunikasi"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_2020"/>
+    <hakcipta:mengubahInformasi rdf:resource="http://example.org/hakcipta#info_pencipta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#punyaTurunan">
+    <owl:inverseOf rdf:resource="http://example.org/hakcipta#turunanDari"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment>R5: kebalikan dari turunanDari. Ciptaan asli memiliki karya turunan.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#KaryaTurunan">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#CiptaanDilindungi"/>
+    <rdfs:comment>R5: Karya turunan dilindungi sebagai Ciptaan tersendiri (S1 Pasal 40 ayat 1 huruf n dan ayat 2).</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N3e2d6c6c89734c4da79661cf206cdd42"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#foto_1970">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <hakcipta:tahunPengumuman rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1970</hakcipta:tahunPengumuman>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf557403260d04bed8fd3d1eb60f15dbf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:someValuesFrom rdf:nodeID="N0137a75e13ca433780c21f6e544968a6"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#mengubahInformasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc949e1239b1a441c86bb61bef55ff20c">
+    <rdf:first rdf:nodeID="Nd29a47c4d1e448ea9c75f48e46e1c4d5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#diberikanOleh">
+    <rdfs:comment>R12. Pemberi Lisensi pada perjanjian yang sudah ada. Tidak memodelkan pengecualian kontraktual Pasal 80 sebagai aturan default.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#PemegangHakCipta"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#Lisensi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N19515ed4febd4ce1949830fb5b3d5883">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</owl:hasValue>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#masaPelindunganTahun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#info_pencipta">
+    <hakcipta:dimilikiOleh rdf:resource="http://example.org/hakcipta#pencipta_01"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#InformasiElektronikHakCipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_pendidikan_ok">
+    <hakcipta:bertujuan rdf:resource="http://example.org/hakcipta#tujuan_didik"/>
+    <hakcipta:sumberDicantumkan rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hakcipta:sumberDicantumkan>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_pemandangan"/>
+    <hakcipta:bertujuanKomersial rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</hakcipta:bertujuanKomersial>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#lisensi_02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Lisensi"/>
+    <hakcipta:berlakuUntukCiptaan rdf:resource="http://example.org/hakcipta#foto_2020"/>
+    <hakcipta:diberikanKepada rdf:resource="http://example.org/hakcipta#pengguna_01"/>
+    <hakcipta:diberikanOleh rdf:resource="http://example.org/hakcipta#pemegang_01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Pengadaptasian">
+    <rdfs:comment>R8. Jenis perbuatan hak ekonomi menurut S1 Pasal 9 ayat (1) huruf d.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PerbuatanHakEkonomi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PublikasiBerkredit">
+    <owl:equivalentClass rdf:nodeID="N69eaac7a569f41e5ba866c413e31331c"/>
+    <rdfs:comment>R17: publikasi media kampus yang mencantumkan nama pembuat (S2 Pasal K1, aturan twist). Kelas terdefinisi.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Penggandaan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R8. Jenis perbuatan hak ekonomi menurut S1 Pasal 9 ayat (1) huruf b.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PerbuatanHakEkonomi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nece08e5fff9b4cbb9b8bb5d3bef2602f">
+    <rdf:rest rdf:nodeID="N420b02aafce74349830da8efda720a9d"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1924a66dd09b484aa1a184cb5576dcfc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ncb9b8b3ada194bc1840f623d2dd2bcfe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_belum_izin">
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_2020"/>
+    <hakcipta:dilakukanOleh rdf:resource="http://example.org/hakcipta#pengguna_01"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Penggandaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PerbuatanHakEkonomi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:comment>R8. Pengelompokan peristiwa penggunaan menurut empat perbuatan yang dipilih dari S1 Pasal 9 ayat (1).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PenerimaLisensi">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PihakPengguna"/>
+    <rdfs:comment>R12. Pihak penerima Lisensi sebagai peran yang boleh dirangkap dengan peran pihak lainnya.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#berlakuUntukCiptaan">
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#Lisensi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment>R12. Ciptaan yang dicakup perjanjian Lisensi sebagai fakta pendukung pemeriksaan cakupan.</rdfs:comment>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#KaryaFotografi">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#CiptaanDilindungi"/>
+    <rdfs:subClassOf rdf:nodeID="N19515ed4febd4ce1949830fb5b3d5883"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R1, R3, R9: karya fotografi dilindungi (S1 Pasal 40 ayat 1). Potret adalah KaryaFotografi yang berobjek manusia (R3). Masa pelindungan hak ekonomi 50 tahun disimpan sebagai fakta (R9).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#masaPelindunganTahun">
+    <rdfs:comment>R9. Durasi hak ekonomi untuk karya fotografi dan Potret. Bukan masa lisensi internal R18.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <rdfs:range rdf:nodeID="Ne2a4b36d334040f38f7b071ee839685f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc64b7bfbf8b447ea909959ce2dfe5ef0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N4832b9152b3c4fa5ad303ba4cca9f424"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#CiptaanDilindungi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+    <rdfs:comment>R1, R2, R5: Ciptaan yang dilindungi UU 28/2014 (S1 Pasal 40 ayat 1 dan 2). Disjoint dengan HasilKaryaTidakDilindungi (R4).</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://example.org/hakcipta#HasilKaryaTidakDilindungi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9b88b981f6c4e4f9802008f9aa538ec">
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#bertujuanKomersial"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3e2d6c6c89734c4da79661cf206cdd42">
+    <owl:intersectionOf rdf:nodeID="Nd0e09cc9fd9049aea4a6cf28883d78b4"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c240fc504c545c2a43671c6f0a771d1">
+    <rdf:first rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdf:rest rdf:nodeID="Nc0fa471b593a451ab6c07cc0401c3743"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#HasilKaryaTidakDilindungi">
+    <rdfs:comment>R4: hasil karya yang tidak dilindungi (S1 Pasal 41 huruf a dan b): hasil karya yang belum diwujudkan dalam bentuk nyata, serta ide, konsep, metode, sistem, data. Disjoint dengan CiptaanDilindungi.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#dipotretDalam">
+    <rdfs:comment>R3: kebalikan dari berobjek. Orang dipotret dalam suatu karya fotografi.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na6854f9fabc9413fa9ce1f540d3a1040">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#bertujuan"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#Pendidikan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_iklan_tunggal">
+    <hakcipta:bertujuan rdf:resource="http://example.org/hakcipta#tujuan_iklan"/>
+    <hakcipta:bertujuanKomersial rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hakcipta:bertujuanKomersial>
+    <hakcipta:didukungPersetujuan rdf:resource="http://example.org/hakcipta#persetujuan_01"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_tunggal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd0e09cc9fd9049aea4a6cf28883d78b4">
+    <rdf:rest rdf:nodeID="N2c35741163714ada8dd2bee497fe82ff"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#InformasiElektronikHakCipta">
+    <rdfs:comment>R16. Informasi elektronik Hak Cipta menurut S1 Pasal 7 ayat (2). Kepemilikan oleh Pencipta harus didukung fakta tersendiri.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PotretKelompok">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Potret"/>
+    <owl:equivalentClass rdf:nodeID="Naad4b428d89a4d13b1fd85650837db9e"/>
+    <rdfs:comment>R14. Kelas terdefinisi: Potret dengan minimal 2 OrangPerseorangan sebagai objek (kardinalitas, S1 Pasal 12 ayat (2)). Butuh AllDifferent pada individu orang di ABox. Syarat persetujuan semua orang adalah aturan non-OWL (asumsi dunia tertutup).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_pendidikan_tanpa_sumber">
+    <hakcipta:bertujuan rdf:resource="http://example.org/hakcipta#tujuan_didik"/>
+    <hakcipta:sumberDicantumkan rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</hakcipta:sumberDicantumkan>
+    <hakcipta:bertujuanKomersial rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</hakcipta:bertujuanKomersial>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_pemandangan"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#sumberDicantumkan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:comment>R15. Sumber Ciptaan dicantumkan secara lengkap pada penggunaan (S1 Pasal 44 ayat (1)). Fungsional, bertipe xsd:boolean. Dasar kelas terdefinisi PenggunaanPendidikanBersumber.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3c3cba7d28484c5b877fea9b45bac241">
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#mencantumkanNama"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#Pencipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N98736db3ce1a4c719760f21dac8b5fc9">
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#Pencipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#dimilikiOleh"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#pencipta_01">
+    <hakcipta:memilikiHakMoral rdf:resource="http://example.org/hakcipta#hak_nama_01"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Pencipta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PenggunaanKomersial">
+    <rdfs:comment>R10. Kelas terdefinisi: PenggunaanCiptaan dengan bertujuanKomersial bernilai true (S1 Pasal 1 angka 24, Penggunaan Secara Komersial). Disjoint dengan PenggunaanNonKomersial.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://example.org/hakcipta#PenggunaanNonKomersial"/>
+    <owl:equivalentClass rdf:nodeID="Na57c6f43b2b34b38a9a0e378ead49648"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N99d3f72025a44c729a1c40a94344b40c">
+    <rdf:first rdf:nodeID="Na59ca2a7edec4eb8877544aec6dc84eb"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#HakMencantumkanNama">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#HakMoral"/>
+    <rdfs:comment>R7. Hak Pencipta untuk memilih mencantumkan atau tidak mencantumkan namanya. Nama kelas tidak menyatakan kewajiban mencantumkan nama.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_pemegang">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Komunikasi"/>
+    <hakcipta:mengubahInformasi rdf:resource="http://example.org/hakcipta#info_pemegang"/>
+    <hakcipta:dilakukanOleh rdf:resource="http://example.org/hakcipta#pengguna_01"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_2020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#info_pemegang">
+    <rdf:type rdf:resource="http://example.org/hakcipta#InformasiElektronikHakCipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:dimilikiOleh rdf:resource="http://example.org/hakcipta#pemegang_01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Potret">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nd31aaacddd54470d9dca9c80d05656fc"/>
+    <owl:equivalentClass rdf:nodeID="N1924a66dd09b484aa1a184cb5576dcfc"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <rdfs:comment>R1, R3, R9: Potret adalah karya fotografi yang berobjek manusia (S1 Pasal 1 angka 10). Kelas terdefinisi, diklasifikasikan oleh reasoner.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_komersial_01">
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_pemandangan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <hakcipta:bertujuanKomersial rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hakcipta:bertujuanKomersial>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N17c0150e57994eaea2fa3aabb998daa1">
+    <owl:intersectionOf rdf:nodeID="N47da1d78f1034e0b9720c2addfd32075"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N13363bb0d8fb4c84984e1da93c7bece1">
+    <owl:onClass rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#berobjek"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_iklan_kelompok">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PublikasiDigital"/>
+    <hakcipta:bertujuan rdf:resource="http://example.org/hakcipta#tujuan_iklan"/>
+    <hakcipta:didukungPersetujuan rdf:resource="http://example.org/hakcipta#persetujuan_01"/>
+    <hakcipta:bertujuanKomersial rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hakcipta:bertujuanKomersial>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_kelompok"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#foto_pemandangan">
+    <rdf:type rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#tujuan_iklan">
+    <rdf:type rdf:resource="http://example.org/hakcipta#Periklanan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Pencipta">
+    <rdfs:subClassOf rdf:nodeID="Ne47fb03ea13646fda147e23942eec62b"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Pihak"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R6, R7, R11, R16: Pencipta adalah pihak yang menghasilkan Ciptaan (S1 Pasal 1 angka 2). Pencipta memiliki hak moral untuk mencantumkan nama (R7) dan dapat menjadi pemberi izin penggunaan (R11). Pada hubungan kerja, pemegang hak ditentukan oleh Pasal 36 (aturan non-OWL).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PenggunaanDikecualikan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:comment>R15: penggunaan yang tidak dianggap pelanggaran menurut pengecualian S1 Pasal 44 ayat (1). Sifat pengecualian (non-monotonik) tidak bisa dinyatakan di OWL dan dikerjakan di Part 2. Sengaja tidak dibuat disjoint dengan PelanggaranHakCipta.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Fotografer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R6: Pencipta yang menghasilkan karya fotografi atau potret.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Pencipta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#menghasilkan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment>R6: Pencipta menghasilkan Ciptaan. Kebalikan dari dihasilkanOleh.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#orang_03">
+    <rdf:type rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b19d630ee2846cab52849f729752a9b">
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:withRestrictions rdf:nodeID="N6399d6515bb4476880fef64e482bb55b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#lisensi_03">
+    <rdf:type rdf:resource="http://example.org/hakcipta#Lisensi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_rusak">
+    <rdf:type rdf:resource="http://example.org/hakcipta#Pengadaptasian"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:dilakukanOleh rdf:resource="http://example.org/hakcipta#pengguna_01"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_2020"/>
+    <hakcipta:merusakInformasi rdf:resource="http://example.org/hakcipta#info_pencipta"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb9b8b3ada194bc1840f623d2dd2bcfe">
+    <rdf:first rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <rdf:rest rdf:nodeID="Nc949e1239b1a441c86bb61bef55ff20c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b489662bcd64aaa88e9b5252620a8f9">
+    <rdf:first rdf:resource="http://example.org/hakcipta#Pencipta"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc1e67e3eefb54acd8284fbfd98f0d1fa">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="N13363bb0d8fb4c84984e1da93c7bece1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#mengubahInformasi">
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#InformasiElektronikHakCipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment>R16. Relasi payung perubahan informasi yang mencakup pengubahan, penghilangan, dan perusakan.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N58c4f3c54070490d99446bab6694bf62">
+    <rdf:rest rdf:nodeID="Nd9a5247d088048128bee0b6b148c1518"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#menggunakanLisensi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#dilakukanOleh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment>R11, R12. Pelaku peristiwa penggunaan sebagai fakta pendukung pemeriksaan penerima Lisensi.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#PihakPengguna"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#pengguna_01">
+    <rdf:type rdf:resource="http://example.org/hakcipta#PihakPengguna"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label>Warta IFN</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PemegangHakCipta">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Pihak"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R11, R12. Peran pemegang hak sesuai S1 Pasal 1 angka 4. Boleh dirangkap oleh Pencipta.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6399d6515bb4476880fef64e482bb55b">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="Nf09f720764bf4f51a86392d6f303cc6a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nceb0fb91ba25444184a3085330e2accd">
+    <owl:intersectionOf rdf:nodeID="N6c240fc504c545c2a43671c6f0a771d1"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PelanggaranHakCipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#dimilikiOleh">
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#InformasiElektronikHakCipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment>R16. Pemilik informasi elektronik. Range Pihak mencegah pemilik yang belum diketahui otomatis menjadi Pencipta.</rdfs:comment>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Pihak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7f778f1a79b54e7a82098b6c67831de2">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Ilustrator">
+    <rdfs:comment>R6: Pencipta yang menghasilkan gambar atau ilustrasi.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Pencipta"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5da37447a114491bedadabb90ba20a1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N3797752034c643c5a656819e9a62f816"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8f974fd65521449d9278a3b795b70517">
+    <owl:intersectionOf rdf:nodeID="Na8ee0f52e2354fb3894910dba7d9a4c6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#menerimaLisensi">
+    <rdfs:comment>R12. Invers diberikanKepada untuk menelusuri Lisensi dari penerimanya.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Lisensi"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenerimaLisensi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PenggunaanCiptaan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R8, R10, R11, R13, R14, R15, R16: peristiwa penggunaan sebuah Ciptaan oleh suatu pihak. Satu individu mewakili satu peristiwa penggunaan, bukan istilah dalam UU (keputusan modeling).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Pengumuman">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PerbuatanHakEkonomi"/>
+    <rdfs:comment>R8. Jenis perbuatan hak ekonomi menurut S1 Pasal 9 ayat (1) huruf g.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PihakPengguna">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Pihak"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R11, R12. Peran pihak yang menggunakan Ciptaan, dapat pula menjadi penerima Lisensi.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95fa60615e3a4ac3b6af3ef5004a12db">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N836e024f7e4b4ba9aa202febf1fcc3f5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#memilikiHakMoral">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#HakMoral"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#Pencipta"/>
+    <rdfs:comment>R7. Relasi hak moral Pencipta. Tidak memaksa adanya peristiwa pencantuman nama.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_nonkomersial_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PenggunaanNonKomersial"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_pemandangan"/>
+    <hakcipta:bertujuanKomersial rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</hakcipta:bertujuanKomersial>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0137a75e13ca433780c21f6e544968a6">
+    <owl:intersectionOf rdf:nodeID="N50d1735df4084b038b843f27917dc189"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0166577c3552452a88298300fc1daa66">
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#berobjek"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd29a47c4d1e448ea9c75f48e46e1c4d5">
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#berobjek"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PenggunaanBerizin">
+    <owl:equivalentClass rdf:nodeID="N17c0150e57994eaea2fa3aabb998daa1"/>
+    <rdfs:comment>R11. Kelas terdefinisi dari bukti izin positif oleh Pencipta atau Pemegang Hak Cipta. Bukan pemeriksaan lengkap seluruh kewajiban hukum.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na15bd95255c8409c8f11b45e58d10566">
+    <owl:someValuesFrom rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#turunanDari"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#ide_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#IdeKonsepMetodeData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#penggunaan_iklan_lengkap">
+    <hakcipta:didukungPersetujuan rdf:resource="http://example.org/hakcipta#persetujuan_02"/>
+    <hakcipta:didukungPersetujuan rdf:resource="http://example.org/hakcipta#persetujuan_01"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PublikasiDigital"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:menggunakan rdf:resource="http://example.org/hakcipta#foto_kelompok"/>
+    <hakcipta:bertujuan rdf:resource="http://example.org/hakcipta#tujuan_iklan"/>
+    <hakcipta:bertujuanKomersial rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</hakcipta:bertujuanKomersial>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#didukungPersetujuan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#PersetujuanTertulis"/>
+    <rdfs:comment>R13, R14. Persetujuan tertulis yang tercatat untuk suatu penggunaan. Hanya fakta pendukung, pemeriksaan bahwa semua orang menyetujui dikerjakan di Part 2 karena butuh asumsi dunia tertutup.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#foto_2020">
+    <hakcipta:tahunPengumuman rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</hakcipta:tahunPengumuman>
+    <rdf:type rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#IdeKonsepMetodeData">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#HasilKaryaTidakDilindungi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R4: ide, prosedur, sistem, metode, konsep, prinsip, temuan, atau data (S1 Pasal 41 huruf b). Tidak dilindungi.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0fa471b593a451ab6c07cc0401c3743">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="Nf557403260d04bed8fd3d1eb60f15dbf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nff991b4624a94140b3e2fd151cb59c07">
+    <rdf:first rdf:resource="http://example.org/hakcipta#Potret"/>
+    <rdf:rest rdf:nodeID="Nc1e67e3eefb54acd8284fbfd98f0d1fa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#persetujuan_01">
+    <hakcipta:disetujuiOleh rdf:resource="http://example.org/hakcipta#orang_02"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PersetujuanTertulis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne271bc6523c5447bb873e42d5d2b81ca">
+    <rdf:first rdf:resource="http://example.org/hakcipta#Komunikasi"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N604ba0db6a404582bbccc942a316e257">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="N4691d64fa3fa4bd29bed9e45007ef4ae"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7a881b80b03d49c4829bb49d3475452f">
+    <rdf:rest rdf:nodeID="N5e6beb2c39f74eab9e7e939b0c38b74e"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Pendidikan">
+    <rdfs:comment>R15. Tujuan pendidikan (S1 Pasal 44 ayat (1) huruf a). Penelitian dan karya ilmiah tidak dimodelkan.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#TujuanPenggunaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#menggunakan">
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+    <rdfs:comment>R10, R11, R13, R14, R15, R16: Ciptaan yang dipakai dalam suatu peristiwa penggunaan.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#ilustrasi_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Gambar"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd31aaacddd54470d9dca9c80d05656fc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nece08e5fff9b4cbb9b8bb5d3bef2602f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N394903e450b248a284a85d31bcdc9578">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="N5360ab4bb62347d0aa80ed9f179d5828"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#turunan_01">
+    <hakcipta:turunanDari rdf:resource="http://example.org/hakcipta#karya_asli_01"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#OrangPerseorangan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Pihak"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#lisensi_01">
+    <rdf:type rdf:resource="http://example.org/hakcipta#Lisensi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hakcipta:masaLisensiBulan rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</hakcipta:masaLisensiBulan>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne366a193f36d4625ba96342b28b966cd">
+    <rdf:first rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdf:rest rdf:nodeID="Nae8751b3436d420ca6cfee5959f84f02"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N420b02aafce74349830da8efda720a9d">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="N0166577c3552452a88298300fc1daa66"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5e6beb2c39f74eab9e7e939b0c38b74e">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="Nb9b88b981f6c4e4f9802008f9aa538ec"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#menggunakanLisensi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+    <rdfs:range rdf:resource="http://example.org/hakcipta#Lisensi"/>
+    <rdfs:comment>R11, R12. Lisensi yang sudah diverifikasi berlaku untuk pihak, Ciptaan, tindakan, dan waktu penggunaan ini. Penautan dokumen mentah saja tidak cukup.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#KaryaSeniRupa">
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#CiptaanDilindungi"/>
+    <rdfs:comment>R2: karya seni rupa dilindungi (S1 Pasal 40 ayat 1). Gambar dan ilustrasi termasuk karya seni rupa.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#karya_asli_01">
+    <rdf:type rdf:resource="http://example.org/hakcipta#Ciptaan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na8ee0f52e2354fb3894910dba7d9a4c6">
+    <rdf:first rdf:resource="http://example.org/hakcipta#OrangPerseorangan"/>
+    <rdf:rest rdf:nodeID="Nb43d8bedb49c405f9e030f96deaab400"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb43d8bedb49c405f9e030f96deaab400">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="Nb29a74c57bbe4888a4c2631916646dcc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf09f720764bf4f51a86392d6f303cc6a">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Komunikasi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R8. Jenis perbuatan hak ekonomi menurut S1 Pasal 9 ayat (1) huruf h.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#PerbuatanHakEkonomi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N69eaac7a569f41e5ba866c413e31331c">
+    <owl:intersectionOf rdf:nodeID="N09af2e95a40c48d498a0dc7db6372854"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a510d3be6ed4d1fbdc0c700008c579c">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#berobjek"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Periklanan">
+    <rdfs:comment>R13. Tujuan reklame atau periklanan secara komersial (S1 Pasal 12 ayat (1)).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#TujuanPenggunaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d7b9bc9f68149b4b84883b92706a35f">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="N3c3cba7d28484c5b877fea9b45bac241"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na57c6f43b2b34b38a9a0e378ead49648">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N7a881b80b03d49c4829bb49d3475452f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Lisensi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="Naf6ed4f7513846f3b40fd9524cdd951a"/>
+    <rdfs:comment>R12, R18: perjanjian tertulis yang telah diberikan, bukan kewajiban setiap pemegang hak untuk menerbitkan lisensi (R12). Lisensi internal kampus berlaku 12 bulan sejak tanggal pemberian, tanpa pengecualian (S2 Pasal K2, aturan twist, R18).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#fotografer_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Fotografer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#BadanHukum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/hakcipta#Pihak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1886f8dfcdb84bb5aa22d08b5dd6919f">
+    <rdf:first rdf:nodeID="Nbd8c539f8807420082d7ad7d1a406e0b"/>
+    <rdf:rest rdf:nodeID="N604ba0db6a404582bbccc942a316e257"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N28e1e5cb80114d409f60137ace2c6f96">
+    <rdf:rest rdf:nodeID="N6b489662bcd64aaa88e9b5252620a8f9"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#PemegangHakCipta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#hak_nama_01">
+    <rdf:type rdf:resource="http://example.org/hakcipta#HakMencantumkanNama"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4832b9152b3c4fa5ad303ba4cca9f424">
+    <rdf:rest rdf:nodeID="N1886f8dfcdb84bb5aa22d08b5dd6919f"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#PenggunaanKomersial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#pemegang_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PemegangHakCipta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Ciptaan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R1, R2, R4, R5, R8, R9, R11, R12: kelas induk semua Ciptaan (S1 Pasal 1 angka 3 dan Pasal 40).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#tujuan_didik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#Pendidikan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N332df891a2b9421aa7fc7f50f2e62b78">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N28e1e5cb80114d409f60137ace2c6f96"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Pihak">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R7, R11, R12, R16: kelas induk Pencipta, PemegangHakCipta, PihakPengguna, OrangPerseorangan, dan BadanHukum.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N47da1d78f1034e0b9720c2addfd32075">
+    <rdf:rest rdf:nodeID="N394903e450b248a284a85d31bcdc9578"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#PenggunaanCiptaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9a5247d088048128bee0b6b148c1518">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#diberikanOleh"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#foto_02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5360ab4bb62347d0aa80ed9f179d5828">
+    <owl:onProperty rdf:resource="http://example.org/hakcipta#diizinkanOleh"/>
+    <owl:someValuesFrom rdf:nodeID="N332df891a2b9421aa7fc7f50f2e62b78"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2c35741163714ada8dd2bee497fe82ff">
+    <rdf:first rdf:nodeID="Na15bd95255c8409c8f11b45e58d10566"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PublikasiMediaKampus">
+    <rdfs:comment>R17: publikasi foto atau ilustrasi di media kampus (S2 Pasal K1, aturan twist).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#foto_kelompok">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#KaryaFotografi"/>
+    <hakcipta:berobjek rdf:resource="http://example.org/hakcipta#orang_02"/>
+    <hakcipta:berobjek rdf:resource="http://example.org/hakcipta#orang_03"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N836e024f7e4b4ba9aa202febf1fcc3f5">
+    <rdf:rest rdf:nodeID="N1cd15c11aee345008662858e6ea12c25"/>
+    <rdf:first rdf:resource="http://example.org/hakcipta#orang_02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#Hak">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>R7: kelas pengelompok untuk jenis hak, induk dari HakMoral.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf29f570bce0c41e6a9118f45c9257b14">
+    <rdf:first rdf:nodeID="N98736db3ce1a4c719760f21dac8b5fc9"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#persetujuan_02">
+    <hakcipta:disetujuiOleh rdf:resource="http://example.org/hakcipta#orang_03"/>
+    <rdf:type rdf:resource="http://example.org/hakcipta#PersetujuanTertulis"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hakcipta#PersetujuanTertulis">
+    <rdfs:comment>R13, R14. Persetujuan tertulis dari orang yang dipotret (S1 Pasal 12 ayat (1), (2)). Keberadaannya dicatat sebagai fakta ABox lewat didukungPersetujuan dan disetujuiOleh, kewajibannya diperiksa di Part 2.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
