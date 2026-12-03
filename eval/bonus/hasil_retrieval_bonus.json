@@ -1,0 +1,3237 @@
+{
+  "k": 8,
+  "bobot_embedding": 0.2,
+  "jatah_graf": 2,
+  "catatan": "Hanya retrieval. Set pertanyaan sama dengan set evaluasi dan ALIAS ditulis tangan, bukan ukuran generalisasi.",
+  "ringkasan": {
+    "dasar": {
+      "semua": {
+        "n": 27,
+        "recall": 0.8788359788359789,
+        "hit": 1.0,
+        "recall_aturan": 0.9444444444444444
+      },
+      "per_jenis": {
+        "cq": {
+          "n": 15,
+          "recall": 0.9185714285714286,
+          "hit": 1.0,
+          "recall_aturan": 0.9666666666666667
+        },
+        "parafrase": {
+          "n": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "recall_aturan": 1.0
+        },
+        "twist": {
+          "n": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "recall_aturan": 1.0
+        },
+        "multi_sumber": {
+          "n": 4,
+          "recall": 0.48750000000000004,
+          "hit": 1.0,
+          "recall_aturan": 0.75
+        }
+      }
+    },
+    "b02": {
+      "semua": {
+        "n": 27,
+        "recall": 0.9007936507936508,
+        "hit": 1.0,
+        "recall_aturan": 0.9598765432098766
+      },
+      "per_jenis": {
+        "cq": {
+          "n": 15,
+          "recall": 0.9280952380952381,
+          "hit": 1.0,
+          "recall_aturan": 0.961111111111111
+        },
+        "parafrase": {
+          "n": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "recall_aturan": 1.0
+        },
+        "twist": {
+          "n": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "recall_aturan": 1.0
+        },
+        "multi_sumber": {
+          "n": 4,
+          "recall": 0.6,
+          "hit": 1.0,
+          "recall_aturan": 0.875
+        }
+      }
+    },
+    "b03": {
+      "semua": {
+        "n": 27,
+        "recall": 0.9394179894179894,
+        "hit": 1.0,
+        "recall_aturan": 0.9598765432098766
+      },
+      "per_jenis": {
+        "cq": {
+          "n": 15,
+          "recall": 0.9676190476190476,
+          "hit": 1.0,
+          "recall_aturan": 0.961111111111111
+        },
+        "parafrase": {
+          "n": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "recall_aturan": 1.0
+        },
+        "twist": {
+          "n": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "recall_aturan": 1.0
+        },
+        "multi_sumber": {
+          "n": 4,
+          "recall": 0.7125,
+          "hit": 1.0,
+          "recall_aturan": 0.875
+        }
+      }
+    },
+    "b02+b03": {
+      "semua": {
+        "n": 27,
+        "recall": 0.9634920634920635,
+        "hit": 1.0,
+        "recall_aturan": 0.9598765432098766
+      },
+      "per_jenis": {
+        "cq": {
+          "n": 15,
+          "recall": 0.9676190476190476,
+          "hit": 1.0,
+          "recall_aturan": 0.961111111111111
+        },
+        "parafrase": {
+          "n": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "recall_aturan": 1.0
+        },
+        "twist": {
+          "n": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "recall_aturan": 1.0
+        },
+        "multi_sumber": {
+          "n": 4,
+          "recall": 0.875,
+          "hit": 1.0,
+          "recall_aturan": 0.875
+        }
+      }
+    }
+  },
+  "perubahan_dibanding_dasar": {
+    "b02": {
+      "dipulihkan": {
+        "Q09": [
+          "S3_c12"
+        ],
+        "Q10": [
+          "S3_c10"
+        ],
+        "Q28": [
+          "S3_c12"
+        ],
+        "Q29": [
+          "S3_c13"
+        ],
+        "Q30": [
+          "S1_c069",
+          "S3_c02"
+        ],
+        "Q31": [
+          "S3_c05"
+        ]
+      },
+      "memburuk": {
+        "Q09": [
+          "S1_c020"
+        ],
+        "Q28": [
+          "S1_c112"
+        ],
+        "Q29": [
+          "S1_c040"
+        ],
+        "Q30": [
+          "S3_c17"
+        ]
+      }
+    },
+    "b03": {
+      "dipulihkan": {
+        "Q09": [
+          "S1_c037",
+          "S3_c12"
+        ],
+        "Q10": [
+          "S1_c024",
+          "S3_c10"
+        ],
+        "Q14": [
+          "S1_c032"
+        ],
+        "Q28": [
+          "S3_c12"
+        ],
+        "Q30": [
+          "S1_c069",
+          "S3_c02"
+        ],
+        "Q31": [
+          "S3_c05"
+        ]
+      },
+      "memburuk": {
+        "Q09": [
+          "S1_c020"
+        ]
+      }
+    },
+    "b02+b03": {
+      "dipulihkan": {
+        "Q09": [
+          "S1_c037",
+          "S3_c12"
+        ],
+        "Q10": [
+          "S1_c024",
+          "S3_c10"
+        ],
+        "Q14": [
+          "S1_c032"
+        ],
+        "Q28": [
+          "S3_c12"
+        ],
+        "Q29": [
+          "S3_c13"
+        ],
+        "Q30": [
+          "S1_c069",
+          "S3_c02"
+        ],
+        "Q31": [
+          "S1_c070",
+          "S3_c05",
+          "S3_c17"
+        ]
+      },
+      "memburuk": {
+        "Q09": [
+          "S1_c020"
+        ]
+      }
+    }
+  },
+  "per_pertanyaan": {
+    "dasar": [
+      {
+        "id": "Q01",
+        "jenis": "cq",
+        "target": [
+          "S1_c069",
+          "S3_c02"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c013",
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S2_c02",
+          "S2_c06",
+          "S3_c02"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Apakah gambar atau ilustrasi dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q02",
+        "jenis": "cq",
+        "target": [
+          "S1_c010",
+          "S1_c069",
+          "S3_c01",
+          "S3_c03"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c010",
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S2_c02",
+          "S2_c06",
+          "S3_c01",
+          "S3_c03"
+        ],
+        "konsep": [
+          "Potret"
+        ],
+        "kueri": "Apakah foto yang objeknya manusia termasuk Potret, dan apakah foto itu dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q03",
+        "jenis": "cq",
+        "target": [
+          "S1_c071",
+          "S3_c04"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S1_c084",
+          "S1_c091",
+          "S3_c01",
+          "S3_c04"
+        ],
+        "konsep": [],
+        "kueri": "Apakah ide, konsep, atau data dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q04",
+        "jenis": "cq",
+        "target": [
+          "S1_c069",
+          "S1_c070",
+          "S3_c01",
+          "S3_c05"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S1_c091",
+          "S3_c01",
+          "S3_c02",
+          "S3_c05"
+        ],
+        "konsep": [],
+        "kueri": "Sebuah foto asli dimodifikasi menjadi karya kedua, lalu karya kedua itu diadaptasi lagi menjadi karya ketiga. Apakah karya kedua dan ketiga dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q05",
+        "jenis": "cq",
+        "target": [
+          "S2_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c071",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c17"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Warta IFN memuat sebuah ilustrasi karya Sari dengan keterangan \"Ilustrasi: Sari\" dan sebuah foto karya Budi tanpa keterangan nama apa pun. Publikasi mana yang memenuhi kewajiban mencantumkan nama pembuat?"
+      },
+      {
+        "id": "Q06",
+        "jenis": "cq",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c093",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Berapa masa berlaku Lisensi internal atas foto di Warta IFN?"
+      },
+      {
+        "id": "Q07",
+        "jenis": "cq",
+        "target": [
+          "S1_c091",
+          "S3_c09"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c010",
+          "S1_c089",
+          "S1_c090",
+          "S1_c091",
+          "S1_c092",
+          "S1_c095",
+          "S3_c01",
+          "S3_c09"
+        ],
+        "konsep": [
+          "KaryaFotografi"
+        ],
+        "kueri": "Apakah karya fotografi yang pertama kali diumumkan pada tahun 1970 masih berada dalam masa pelindungan pada tahun 2026?"
+      },
+      {
+        "id": "Q08",
+        "jenis": "cq",
+        "target": [
+          "S1_c035",
+          "S3_c16"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c034",
+          "S1_c035",
+          "S1_c079",
+          "S1_c085",
+          "S1_c086",
+          "S1_c152",
+          "S2_c06",
+          "S3_c16"
+        ],
+        "konsep": [
+          "InformasiElektronikHakCipta",
+          "Pencipta"
+        ],
+        "kueri": "Seseorang mengubah informasi elektronik Hak Cipta yang dilekatkan Pencipta pada sebuah foto. Apakah perbuatan itu pelanggaran?"
+      },
+      {
+        "id": "Q09",
+        "jenis": "cq",
+        "target": [
+          "S1_c020",
+          "S1_c037",
+          "S1_c112",
+          "S3_c11",
+          "S3_c12"
+        ],
+        "recall": 0.6,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S1_c037",
+          "S3_c12"
+        ],
+        "terambil": [
+          "S1_c020",
+          "S1_c065",
+          "S1_c076",
+          "S1_c077",
+          "S1_c112",
+          "S1_c119",
+          "S2_c06",
+          "S3_c11"
+        ],
+        "konsep": [
+          "PenggunaanBerizin",
+          "Pencipta",
+          "Lisensi",
+          "PemegangHakCipta"
+        ],
+        "kueri": "Satu pengguna memakai foto dengan izin langsung dari Pencipta, dan pengguna lain memakai foto yang sama berdasarkan Lisensi dari Pemegang Hak Cipta. Apakah keduanya Penggunaan Berizin?"
+      },
+      {
+        "id": "Q10",
+        "jenis": "cq",
+        "target": [
+          "S1_c010",
+          "S1_c024",
+          "S1_c040",
+          "S3_c03",
+          "S3_c10",
+          "S3_c13",
+          "S3_c14"
+        ],
+        "recall": 0.42857142857142855,
+        "hit": 1.0,
+        "aturan": 0.5,
+        "hilang": [
+          "S1_c010",
+          "S1_c024",
+          "S3_c03",
+          "S3_c10"
+        ],
+        "terambil": [
+          "S1_c040",
+          "S1_c071",
+          "S1_c078",
+          "S1_c153",
+          "S1_c157",
+          "S2_c06",
+          "S3_c13",
+          "S3_c14"
+        ],
+        "konsep": [
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Sebuah foto yang memuat dua orang dipakai untuk iklan komersial. Hanya satu dari dua orang itu yang memberi persetujuan. Apakah persetujuan yang diperlukan sudah terpenuhi?"
+      },
+      {
+        "id": "Q11",
+        "jenis": "cq",
+        "target": [
+          "S1_c074",
+          "S3_c15"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c064",
+          "S1_c073",
+          "S1_c074",
+          "S1_c075",
+          "S1_c079",
+          "S3_c07",
+          "S3_c10",
+          "S3_c15"
+        ],
+        "konsep": [
+          "Pendidikan"
+        ],
+        "kueri": "Dua penggunaan Ciptaan untuk pendidikan: yang satu mencantumkan sumber secara lengkap, yang lain tidak mencantumkan sumber. Penggunaan mana yang tidak dianggap pelanggaran?"
+      },
+      {
+        "id": "Q12",
+        "jenis": "cq",
+        "target": [
+          "S1_c024",
+          "S3_c10"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c024",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c10"
+        ],
+        "konsep": [
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Warta IFN memakai sebuah foto untuk iklan produk berbayar, sedangkan seorang dosen memakai foto yang sama untuk slide kuliah tanpa tujuan komersial. Penggunaan mana yang tergolong Penggunaan Secara Komersial?"
+      },
+      {
+        "id": "Q13",
+        "jenis": "cq",
+        "target": [
+          "S1_c065",
+          "S3_c06"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c043",
+          "S1_c057",
+          "S1_c061",
+          "S1_c064",
+          "S1_c065",
+          "S1_c083",
+          "S1_c112",
+          "S3_c06"
+        ],
+        "konsep": [
+          "Pencipta"
+        ],
+        "kueri": "Siapa Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain?"
+      },
+      {
+        "id": "Q14",
+        "jenis": "cq",
+        "target": [
+          "S1_c032",
+          "S1_c065",
+          "S3_c06",
+          "S3_c07"
+        ],
+        "recall": 0.75,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S1_c032"
+        ],
+        "terambil": [
+          "S1_c043",
+          "S1_c057",
+          "S1_c065",
+          "S1_c112",
+          "S2_c02",
+          "S2_c04",
+          "S3_c06",
+          "S3_c07"
+        ],
+        "konsep": [
+          "Fotografer"
+        ],
+        "kueri": "Pihak mana yang berhak mencantumkan atau tidak mencantumkan namanya pada sebuah foto yang dibuat fotografer berdasarkan pesanan, kecuali diperjanjikan lain?"
+      },
+      {
+        "id": "Q15",
+        "jenis": "cq",
+        "target": [
+          "S1_c037",
+          "S3_c08"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c036",
+          "S1_c037",
+          "S1_c039",
+          "S1_c045",
+          "S1_c058",
+          "S1_c071",
+          "S1_c093",
+          "S3_c08"
+        ],
+        "konsep": [
+          "PerbuatanHakEkonomi"
+        ],
+        "kueri": "Perbuatan apa saja yang tergolong perbuatan hak ekonomi atas sebuah Ciptaan?"
+      },
+      {
+        "id": "Q16",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c071",
+          "S3_c04"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c063",
+          "S1_c066",
+          "S1_c068",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S1_c079",
+          "S3_c04"
+        ],
+        "konsep": [],
+        "kueri": "Kalau seseorang baru punya gagasan atau konsep, apakah itu sudah menjadi Ciptaan yang dilindungi Hak Cipta?"
+      },
+      {
+        "id": "Q17",
+        "jenis": "parafrase",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c020",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Sejak lisensi internal atas sebuah foto diberikan kepada Warta IFN, berapa lama lisensi itu berlaku?"
+      },
+      {
+        "id": "Q18",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c091",
+          "S3_c09"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c090",
+          "S1_c091",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S3_c09",
+          "S3_c17"
+        ],
+        "konsep": [],
+        "kueri": "Sebuah foto pertama kali dipublikasikan pada 1970. Apakah pelindungan hak ciptanya sudah habis pada 2026?"
+      },
+      {
+        "id": "Q19",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c035",
+          "S3_c16"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c035",
+          "S1_c041",
+          "S1_c079",
+          "S1_c086",
+          "S1_c144",
+          "S2_c05",
+          "S2_c06",
+          "S3_c16"
+        ],
+        "konsep": [
+          "Pencipta"
+        ],
+        "kueri": "Seorang editor menghapus keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto. Apakah itu termasuk pelanggaran?"
+      },
+      {
+        "id": "Q20",
+        "jenis": "twist",
+        "target": [
+          "S2_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "PublikasiMediaKampus"
+        ],
+        "kueri": "Seorang staf redaksi Warta IFN memotret kegiatan kampus sebagai bagian dari tugasnya. Warta IFN memublikasikan foto itu di situs webnya hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tersebut. Apakah publikasi itu memenuhi kebijakan Warta IFN?"
+      },
+      {
+        "id": "Q21",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Fotografer",
+          "Lisensi"
+        ],
+        "kueri": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 5 Mei 2026 tanpa menyebutkan jangka waktu dalam izinnya. Menurut kebijakan Warta IFN, apakah lisensi itu masih berlaku pada 1 Juni 2027?"
+      },
+      {
+        "id": "Q22",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Fotografer",
+          "Lisensi"
+        ],
+        "kueri": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 10 September 2026. Sampai tanggal berapa lisensi itu berlaku menurut kebijakan Warta IFN?"
+      },
+      {
+        "id": "Q23",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c020",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Lisensi internal atas sebuah foto diberikan kepada Warta IFN pada 15 Januari 2026. Warta IFN ingin memakai foto itu untuk publikasi pada 20 Februari 2027. Apakah lisensinya masih berlaku saat itu?"
+      },
+      {
+        "id": "Q28",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c112",
+          "S2_c03",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "recall": 0.8,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S3_c12"
+        ],
+        "terambil": [
+          "S1_c112",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Siapa yang dapat memberikan lisensi internal atas foto kepada Warta IFN, dan sampai tanggal berapa berlakunya lisensi yang diberikan pada 15 Juni 2026?"
+      },
+      {
+        "id": "Q29",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c010",
+          "S1_c040",
+          "S3_c03",
+          "S3_c13"
+        ],
+        "recall": 0.25,
+        "hit": 1.0,
+        "aturan": 0.5,
+        "hilang": [
+          "S1_c010",
+          "S3_c03",
+          "S3_c13"
+        ],
+        "terambil": [
+          "S1_c040",
+          "S1_c043",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06"
+        ],
+        "konsep": [
+          "Gambar",
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Warta IFN ingin memakai foto seorang mahasiswa sebagai gambar utama iklan komersial penerimaan mahasiswa baru. Foto itu termasuk karya apa, dan persetujuan apa yang diperlukan?"
+      },
+      {
+        "id": "Q30",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c069",
+          "S2_c02",
+          "S3_c02",
+          "S3_c17"
+        ],
+        "recall": 0.5,
+        "hit": 1.0,
+        "aturan": 0.5,
+        "hilang": [
+          "S1_c069",
+          "S3_c02"
+        ],
+        "terambil": [
+          "S1_c071",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c17"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Seorang mahasiswa menggambar sebuah ilustrasi digital yang kemudian dimuat di situs web Warta IFN tanpa nama pembuatnya. Apakah gambar itu dilindungi Hak Cipta, dan apakah pemuatannya memenuhi kebijakan Warta IFN?"
+      },
+      {
+        "id": "Q31",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c069",
+          "S1_c070",
+          "S2_c02",
+          "S3_c05",
+          "S3_c17"
+        ],
+        "recall": 0.4,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S1_c070",
+          "S3_c05",
+          "S3_c17"
+        ],
+        "terambil": [
+          "S1_c069",
+          "S1_c071",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06"
+        ],
+        "konsep": [
+          "Gambar",
+          "KaryaTurunan"
+        ],
+        "kueri": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN?"
+      }
+    ],
+    "b02": [
+      {
+        "id": "Q01",
+        "jenis": "cq",
+        "target": [
+          "S1_c069",
+          "S3_c02"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c003",
+          "S1_c043",
+          "S1_c069",
+          "S1_c071",
+          "S1_c072",
+          "S1_c089",
+          "S3_c01",
+          "S3_c02"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Apakah gambar atau ilustrasi dilindungi sebagai Ciptaan? karya seni rupa R2"
+      },
+      {
+        "id": "Q02",
+        "jenis": "cq",
+        "target": [
+          "S1_c010",
+          "S1_c069",
+          "S3_c01",
+          "S3_c03"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c010",
+          "S1_c043",
+          "S1_c069",
+          "S1_c070",
+          "S2_c01",
+          "S3_c01",
+          "S3_c03",
+          "S3_c09"
+        ],
+        "konsep": [
+          "Potret"
+        ],
+        "kueri": "Apakah foto yang objeknya manusia termasuk Potret, dan apakah foto itu dilindungi sebagai Ciptaan? karya fotografi kelompok R1 R3 R9"
+      },
+      {
+        "id": "Q03",
+        "jenis": "cq",
+        "target": [
+          "S1_c071",
+          "S3_c04"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S1_c084",
+          "S1_c091",
+          "S3_c01",
+          "S3_c04"
+        ],
+        "konsep": [],
+        "kueri": "Apakah ide, konsep, atau data dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q04",
+        "jenis": "cq",
+        "target": [
+          "S1_c069",
+          "S1_c070",
+          "S3_c01",
+          "S3_c05"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S1_c091",
+          "S3_c01",
+          "S3_c02",
+          "S3_c05"
+        ],
+        "konsep": [],
+        "kueri": "Sebuah foto asli dimodifikasi menjadi karya kedua, lalu karya kedua itu diadaptasi lagi menjadi karya ketiga. Apakah karya kedua dan ketiga dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q05",
+        "jenis": "cq",
+        "target": [
+          "S2_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c02",
+          "S3_c17"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Warta IFN memuat sebuah ilustrasi karya Sari dengan keterangan \"Ilustrasi: Sari\" dan sebuah foto karya Budi tanpa keterangan nama apa pun. Publikasi mana yang memenuhi kewajiban mencantumkan nama pembuat? gambar seni rupa R2"
+      },
+      {
+        "id": "Q06",
+        "jenis": "cq",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Berapa masa berlaku Lisensi internal atas foto di Warta IFN? R12 R18"
+      },
+      {
+        "id": "Q07",
+        "jenis": "cq",
+        "target": [
+          "S1_c091",
+          "S3_c09"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c010",
+          "S1_c090",
+          "S1_c091",
+          "S1_c092",
+          "S1_c095",
+          "S3_c01",
+          "S3_c03",
+          "S3_c09"
+        ],
+        "konsep": [
+          "KaryaFotografi"
+        ],
+        "kueri": "Apakah karya fotografi yang pertama kali diumumkan pada tahun 1970 masih berada dalam masa pelindungan pada tahun 2026? ciptaan dilindungi potret R1 R3 R9"
+      },
+      {
+        "id": "Q08",
+        "jenis": "cq",
+        "target": [
+          "S1_c035",
+          "S3_c16"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c034",
+          "S1_c035",
+          "S1_c079",
+          "S1_c152",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c16"
+        ],
+        "konsep": [
+          "InformasiElektronikHakCipta",
+          "Pencipta"
+        ],
+        "kueri": "Seseorang mengubah informasi elektronik Hak Cipta yang dilekatkan Pencipta pada sebuah foto. Apakah perbuatan itu pelanggaran? fotografer ilustrator R16"
+      },
+      {
+        "id": "Q09",
+        "jenis": "cq",
+        "target": [
+          "S1_c020",
+          "S1_c037",
+          "S1_c112",
+          "S3_c11",
+          "S3_c12"
+        ],
+        "recall": 0.6,
+        "hit": 1.0,
+        "aturan": 0.6666666666666666,
+        "hilang": [
+          "S1_c020",
+          "S1_c037"
+        ],
+        "terambil": [
+          "S1_c112",
+          "S1_c119",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c11",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "PenggunaanBerizin",
+          "Pencipta",
+          "Lisensi",
+          "PemegangHakCipta"
+        ],
+        "kueri": "Satu pengguna memakai foto dengan izin langsung dari Pencipta, dan pengguna lain memakai foto yang sama berdasarkan Lisensi dari Pemegang Hak Cipta. Apakah keduanya Penggunaan Berizin? fotografer ilustrator R11 R12 R18"
+      },
+      {
+        "id": "Q10",
+        "jenis": "cq",
+        "target": [
+          "S1_c010",
+          "S1_c024",
+          "S1_c040",
+          "S3_c03",
+          "S3_c10",
+          "S3_c13",
+          "S3_c14"
+        ],
+        "recall": 0.5714285714285714,
+        "hit": 1.0,
+        "aturan": 0.75,
+        "hilang": [
+          "S1_c010",
+          "S1_c024",
+          "S3_c03"
+        ],
+        "terambil": [
+          "S1_c040",
+          "S1_c153",
+          "S1_c157",
+          "S1_c158",
+          "S1_c160",
+          "S3_c10",
+          "S3_c13",
+          "S3_c14"
+        ],
+        "konsep": [
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Sebuah foto yang memuat dua orang dipakai untuk iklan komersial. Hanya satu dari dua orang itu yang memberi persetujuan. Apakah persetujuan yang diperlukan sudah terpenuhi? periklanan penggunaan R13 R10"
+      },
+      {
+        "id": "Q11",
+        "jenis": "cq",
+        "target": [
+          "S1_c074",
+          "S3_c15"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c064",
+          "S1_c073",
+          "S1_c074",
+          "S1_c075",
+          "S1_c079",
+          "S3_c07",
+          "S3_c10",
+          "S3_c15"
+        ],
+        "konsep": [
+          "Pendidikan"
+        ],
+        "kueri": "Dua penggunaan Ciptaan untuk pendidikan: yang satu mencantumkan sumber secara lengkap, yang lain tidak mencantumkan sumber. Penggunaan mana yang tidak dianggap pelanggaran? R15"
+      },
+      {
+        "id": "Q12",
+        "jenis": "cq",
+        "target": [
+          "S1_c024",
+          "S3_c10"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c024",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S3_c10",
+          "S3_c13"
+        ],
+        "konsep": [
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Warta IFN memakai sebuah foto untuk iklan produk berbayar, sedangkan seorang dosen memakai foto yang sama untuk slide kuliah tanpa tujuan komersial. Penggunaan mana yang tergolong Penggunaan Secara Komersial? periklanan R13 R10"
+      },
+      {
+        "id": "Q13",
+        "jenis": "cq",
+        "target": [
+          "S1_c065",
+          "S3_c06"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c061",
+          "S1_c064",
+          "S1_c065",
+          "S1_c112",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c06"
+        ],
+        "konsep": [
+          "Pencipta"
+        ],
+        "kueri": "Siapa Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain? fotografer ilustrator"
+      },
+      {
+        "id": "Q14",
+        "jenis": "cq",
+        "target": [
+          "S1_c032",
+          "S1_c065",
+          "S3_c06",
+          "S3_c07"
+        ],
+        "recall": 0.75,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S1_c032"
+        ],
+        "terambil": [
+          "S1_c043",
+          "S1_c057",
+          "S1_c065",
+          "S1_c112",
+          "S2_c02",
+          "S2_c04",
+          "S3_c06",
+          "S3_c07"
+        ],
+        "konsep": [
+          "Fotografer"
+        ],
+        "kueri": "Pihak mana yang berhak mencantumkan atau tidak mencantumkan namanya pada sebuah foto yang dibuat fotografer berdasarkan pesanan, kecuali diperjanjikan lain? pencipta R6"
+      },
+      {
+        "id": "Q15",
+        "jenis": "cq",
+        "target": [
+          "S1_c037",
+          "S3_c08"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c037",
+          "S1_c040",
+          "S1_c041",
+          "S1_c042",
+          "S1_c051",
+          "S1_c073",
+          "S1_c079",
+          "S3_c08"
+        ],
+        "konsep": [
+          "PerbuatanHakEkonomi"
+        ],
+        "kueri": "Perbuatan apa saja yang tergolong perbuatan hak ekonomi atas sebuah Ciptaan? komunikasi pengadaptasian penggandaan pengumuman R8"
+      },
+      {
+        "id": "Q16",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c071",
+          "S3_c04"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c063",
+          "S1_c066",
+          "S1_c068",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S1_c079",
+          "S3_c04"
+        ],
+        "konsep": [],
+        "kueri": "Kalau seseorang baru punya gagasan atau konsep, apakah itu sudah menjadi Ciptaan yang dilindungi Hak Cipta?"
+      },
+      {
+        "id": "Q17",
+        "jenis": "parafrase",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Sejak lisensi internal atas sebuah foto diberikan kepada Warta IFN, berapa lama lisensi itu berlaku? R12 R18"
+      },
+      {
+        "id": "Q18",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c091",
+          "S3_c09"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c090",
+          "S1_c091",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S3_c09",
+          "S3_c17"
+        ],
+        "konsep": [],
+        "kueri": "Sebuah foto pertama kali dipublikasikan pada 1970. Apakah pelindungan hak ciptanya sudah habis pada 2026?"
+      },
+      {
+        "id": "Q19",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c035",
+          "S3_c16"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c035",
+          "S1_c041",
+          "S1_c079",
+          "S1_c144",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c16"
+        ],
+        "konsep": [
+          "Pencipta"
+        ],
+        "kueri": "Seorang editor menghapus keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto. Apakah itu termasuk pelanggaran? fotografer ilustrator"
+      },
+      {
+        "id": "Q20",
+        "jenis": "twist",
+        "target": [
+          "S2_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "PublikasiMediaKampus"
+        ],
+        "kueri": "Seorang staf redaksi Warta IFN memotret kegiatan kampus sebagai bagian dari tugasnya. Warta IFN memublikasikan foto itu di situs webnya hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tersebut. Apakah publikasi itu memenuhi kebijakan Warta IFN? media R17"
+      },
+      {
+        "id": "Q21",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Fotografer",
+          "Lisensi"
+        ],
+        "kueri": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 5 Mei 2026 tanpa menyebutkan jangka waktu dalam izinnya. Menurut kebijakan Warta IFN, apakah lisensi itu masih berlaku pada 1 Juni 2027? pencipta R6 R12 R18"
+      },
+      {
+        "id": "Q22",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Fotografer",
+          "Lisensi"
+        ],
+        "kueri": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 10 September 2026. Sampai tanggal berapa lisensi itu berlaku menurut kebijakan Warta IFN? pencipta R6 R12 R18"
+      },
+      {
+        "id": "Q23",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Lisensi internal atas sebuah foto diberikan kepada Warta IFN pada 15 Januari 2026. Warta IFN ingin memakai foto itu untuk publikasi pada 20 Februari 2027. Apakah lisensinya masih berlaku saat itu? R12 R18"
+      },
+      {
+        "id": "Q28",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c112",
+          "S2_c03",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "recall": 0.8,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S1_c112"
+        ],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Siapa yang dapat memberikan lisensi internal atas foto kepada Warta IFN, dan sampai tanggal berapa berlakunya lisensi yang diberikan pada 15 Juni 2026? R12 R18"
+      },
+      {
+        "id": "Q29",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c010",
+          "S1_c040",
+          "S3_c03",
+          "S3_c13"
+        ],
+        "recall": 0.25,
+        "hit": 1.0,
+        "aturan": 0.5,
+        "hilang": [
+          "S1_c010",
+          "S1_c040",
+          "S3_c03"
+        ],
+        "terambil": [
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c02",
+          "S3_c10",
+          "S3_c13"
+        ],
+        "konsep": [
+          "Gambar",
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Warta IFN ingin memakai foto seorang mahasiswa sebagai gambar utama iklan komersial penerimaan mahasiswa baru. Foto itu termasuk karya apa, dan persetujuan apa yang diperlukan? seni rupa periklanan penggunaan R2 R13 R10"
+      },
+      {
+        "id": "Q30",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c069",
+          "S2_c02",
+          "S3_c02",
+          "S3_c17"
+        ],
+        "recall": 0.75,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S3_c17"
+        ],
+        "terambil": [
+          "S1_c069",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c02"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Seorang mahasiswa menggambar sebuah ilustrasi digital yang kemudian dimuat di situs web Warta IFN tanpa nama pembuatnya. Apakah gambar itu dilindungi Hak Cipta, dan apakah pemuatannya memenuhi kebijakan Warta IFN? karya seni rupa R2"
+      },
+      {
+        "id": "Q31",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c069",
+          "S1_c070",
+          "S2_c02",
+          "S3_c05",
+          "S3_c17"
+        ],
+        "recall": 0.6,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S1_c070",
+          "S3_c17"
+        ],
+        "terambil": [
+          "S1_c069",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c02",
+          "S3_c05"
+        ],
+        "konsep": [
+          "Gambar",
+          "KaryaTurunan"
+        ],
+        "kueri": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN? gambar seni rupa turunan R2 R5"
+      }
+    ],
+    "b03": [
+      {
+        "id": "Q01",
+        "jenis": "cq",
+        "target": [
+          "S1_c069",
+          "S3_c02"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S2_c02",
+          "S3_c01",
+          "S3_c02",
+          "S3_c05"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Apakah gambar atau ilustrasi dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q02",
+        "jenis": "cq",
+        "target": [
+          "S1_c010",
+          "S1_c069",
+          "S3_c01",
+          "S3_c03"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c010",
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S2_c02",
+          "S3_c01",
+          "S3_c03",
+          "S3_c09"
+        ],
+        "konsep": [
+          "Potret"
+        ],
+        "kueri": "Apakah foto yang objeknya manusia termasuk Potret, dan apakah foto itu dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q03",
+        "jenis": "cq",
+        "target": [
+          "S1_c071",
+          "S3_c04"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c091",
+          "S3_c01",
+          "S3_c02",
+          "S3_c04",
+          "S3_c05"
+        ],
+        "konsep": [],
+        "kueri": "Apakah ide, konsep, atau data dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q04",
+        "jenis": "cq",
+        "target": [
+          "S1_c069",
+          "S1_c070",
+          "S3_c01",
+          "S3_c05"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c091",
+          "S3_c01",
+          "S3_c02",
+          "S3_c04",
+          "S3_c05"
+        ],
+        "konsep": [],
+        "kueri": "Sebuah foto asli dimodifikasi menjadi karya kedua, lalu karya kedua itu diadaptasi lagi menjadi karya ketiga. Apakah karya kedua dan ketiga dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q05",
+        "jenis": "cq",
+        "target": [
+          "S2_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c071",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c06",
+          "S3_c02",
+          "S3_c17"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Warta IFN memuat sebuah ilustrasi karya Sari dengan keterangan \"Ilustrasi: Sari\" dan sebuah foto karya Budi tanpa keterangan nama apa pun. Publikasi mana yang memenuhi kewajiban mencantumkan nama pembuat?"
+      },
+      {
+        "id": "Q06",
+        "jenis": "cq",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Berapa masa berlaku Lisensi internal atas foto di Warta IFN?"
+      },
+      {
+        "id": "Q07",
+        "jenis": "cq",
+        "target": [
+          "S1_c091",
+          "S3_c09"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c010",
+          "S1_c069",
+          "S1_c090",
+          "S1_c091",
+          "S1_c095",
+          "S3_c01",
+          "S3_c03",
+          "S3_c09"
+        ],
+        "konsep": [
+          "KaryaFotografi"
+        ],
+        "kueri": "Apakah karya fotografi yang pertama kali diumumkan pada tahun 1970 masih berada dalam masa pelindungan pada tahun 2026?"
+      },
+      {
+        "id": "Q08",
+        "jenis": "cq",
+        "target": [
+          "S1_c035",
+          "S3_c16"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c034",
+          "S1_c035",
+          "S1_c079",
+          "S1_c085",
+          "S1_c086",
+          "S1_c152",
+          "S2_c06",
+          "S3_c16"
+        ],
+        "konsep": [
+          "InformasiElektronikHakCipta",
+          "Pencipta"
+        ],
+        "kueri": "Seseorang mengubah informasi elektronik Hak Cipta yang dilekatkan Pencipta pada sebuah foto. Apakah perbuatan itu pelanggaran?"
+      },
+      {
+        "id": "Q09",
+        "jenis": "cq",
+        "target": [
+          "S1_c020",
+          "S1_c037",
+          "S1_c112",
+          "S3_c11",
+          "S3_c12"
+        ],
+        "recall": 0.8,
+        "hit": 1.0,
+        "aturan": 0.6666666666666666,
+        "hilang": [
+          "S1_c020"
+        ],
+        "terambil": [
+          "S1_c037",
+          "S1_c065",
+          "S1_c076",
+          "S1_c112",
+          "S1_c119",
+          "S2_c06",
+          "S3_c11",
+          "S3_c12"
+        ],
+        "konsep": [
+          "PenggunaanBerizin",
+          "Pencipta",
+          "Lisensi",
+          "PemegangHakCipta"
+        ],
+        "kueri": "Satu pengguna memakai foto dengan izin langsung dari Pencipta, dan pengguna lain memakai foto yang sama berdasarkan Lisensi dari Pemegang Hak Cipta. Apakah keduanya Penggunaan Berizin?"
+      },
+      {
+        "id": "Q10",
+        "jenis": "cq",
+        "target": [
+          "S1_c010",
+          "S1_c024",
+          "S1_c040",
+          "S3_c03",
+          "S3_c10",
+          "S3_c13",
+          "S3_c14"
+        ],
+        "recall": 0.7142857142857143,
+        "hit": 1.0,
+        "aturan": 0.75,
+        "hilang": [
+          "S1_c010",
+          "S3_c03"
+        ],
+        "terambil": [
+          "S1_c024",
+          "S1_c040",
+          "S1_c071",
+          "S1_c157",
+          "S2_c06",
+          "S3_c10",
+          "S3_c13",
+          "S3_c14"
+        ],
+        "konsep": [
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Sebuah foto yang memuat dua orang dipakai untuk iklan komersial. Hanya satu dari dua orang itu yang memberi persetujuan. Apakah persetujuan yang diperlukan sudah terpenuhi?"
+      },
+      {
+        "id": "Q11",
+        "jenis": "cq",
+        "target": [
+          "S1_c074",
+          "S3_c15"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c024",
+          "S1_c032",
+          "S1_c074",
+          "S1_c075",
+          "S1_c079",
+          "S3_c07",
+          "S3_c10",
+          "S3_c15"
+        ],
+        "konsep": [
+          "Pendidikan"
+        ],
+        "kueri": "Dua penggunaan Ciptaan untuk pendidikan: yang satu mencantumkan sumber secara lengkap, yang lain tidak mencantumkan sumber. Penggunaan mana yang tidak dianggap pelanggaran?"
+      },
+      {
+        "id": "Q12",
+        "jenis": "cq",
+        "target": [
+          "S1_c024",
+          "S3_c10"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c024",
+          "S1_c040",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S3_c10",
+          "S3_c13"
+        ],
+        "konsep": [
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Warta IFN memakai sebuah foto untuk iklan produk berbayar, sedangkan seorang dosen memakai foto yang sama untuk slide kuliah tanpa tujuan komersial. Penggunaan mana yang tergolong Penggunaan Secara Komersial?"
+      },
+      {
+        "id": "Q13",
+        "jenis": "cq",
+        "target": [
+          "S1_c065",
+          "S3_c06"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c043",
+          "S1_c057",
+          "S1_c061",
+          "S1_c064",
+          "S1_c065",
+          "S1_c112",
+          "S3_c06",
+          "S3_c12"
+        ],
+        "konsep": [
+          "Pencipta"
+        ],
+        "kueri": "Siapa Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain?"
+      },
+      {
+        "id": "Q14",
+        "jenis": "cq",
+        "target": [
+          "S1_c032",
+          "S1_c065",
+          "S3_c06",
+          "S3_c07"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c032",
+          "S1_c065",
+          "S1_c112",
+          "S2_c02",
+          "S2_c04",
+          "S3_c06",
+          "S3_c07",
+          "S3_c12"
+        ],
+        "konsep": [
+          "Fotografer"
+        ],
+        "kueri": "Pihak mana yang berhak mencantumkan atau tidak mencantumkan namanya pada sebuah foto yang dibuat fotografer berdasarkan pesanan, kecuali diperjanjikan lain?"
+      },
+      {
+        "id": "Q15",
+        "jenis": "cq",
+        "target": [
+          "S1_c037",
+          "S3_c08"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c036",
+          "S1_c037",
+          "S1_c045",
+          "S1_c058",
+          "S1_c071",
+          "S3_c04",
+          "S3_c08",
+          "S3_c11"
+        ],
+        "konsep": [
+          "PerbuatanHakEkonomi"
+        ],
+        "kueri": "Perbuatan apa saja yang tergolong perbuatan hak ekonomi atas sebuah Ciptaan?"
+      },
+      {
+        "id": "Q16",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c071",
+          "S3_c04"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c063",
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S1_c079",
+          "S3_c04",
+          "S3_c05"
+        ],
+        "konsep": [],
+        "kueri": "Kalau seseorang baru punya gagasan atau konsep, apakah itu sudah menjadi Ciptaan yang dilindungi Hak Cipta?"
+      },
+      {
+        "id": "Q17",
+        "jenis": "parafrase",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Sejak lisensi internal atas sebuah foto diberikan kepada Warta IFN, berapa lama lisensi itu berlaku?"
+      },
+      {
+        "id": "Q18",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c091",
+          "S3_c09"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c090",
+          "S1_c091",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S3_c09",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [],
+        "kueri": "Sebuah foto pertama kali dipublikasikan pada 1970. Apakah pelindungan hak ciptanya sudah habis pada 2026?"
+      },
+      {
+        "id": "Q19",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c035",
+          "S3_c16"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c035",
+          "S1_c041",
+          "S1_c079",
+          "S1_c086",
+          "S1_c144",
+          "S2_c05",
+          "S2_c06",
+          "S3_c16"
+        ],
+        "konsep": [
+          "Pencipta"
+        ],
+        "kueri": "Seorang editor menghapus keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto. Apakah itu termasuk pelanggaran?"
+      },
+      {
+        "id": "Q20",
+        "jenis": "twist",
+        "target": [
+          "S2_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "PublikasiMediaKampus"
+        ],
+        "kueri": "Seorang staf redaksi Warta IFN memotret kegiatan kampus sebagai bagian dari tugasnya. Warta IFN memublikasikan foto itu di situs webnya hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tersebut. Apakah publikasi itu memenuhi kebijakan Warta IFN?"
+      },
+      {
+        "id": "Q21",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c065",
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c06",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Fotografer",
+          "Lisensi"
+        ],
+        "kueri": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 5 Mei 2026 tanpa menyebutkan jangka waktu dalam izinnya. Menurut kebijakan Warta IFN, apakah lisensi itu masih berlaku pada 1 Juni 2027?"
+      },
+      {
+        "id": "Q22",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c065",
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c06",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Fotografer",
+          "Lisensi"
+        ],
+        "kueri": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 10 September 2026. Sampai tanggal berapa lisensi itu berlaku menurut kebijakan Warta IFN?"
+      },
+      {
+        "id": "Q23",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Lisensi internal atas sebuah foto diberikan kepada Warta IFN pada 15 Januari 2026. Warta IFN ingin memakai foto itu untuk publikasi pada 20 Februari 2027. Apakah lisensinya masih berlaku saat itu?"
+      },
+      {
+        "id": "Q28",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c112",
+          "S2_c03",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Siapa yang dapat memberikan lisensi internal atas foto kepada Warta IFN, dan sampai tanggal berapa berlakunya lisensi yang diberikan pada 15 Juni 2026?"
+      },
+      {
+        "id": "Q29",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c010",
+          "S1_c040",
+          "S3_c03",
+          "S3_c13"
+        ],
+        "recall": 0.25,
+        "hit": 1.0,
+        "aturan": 0.5,
+        "hilang": [
+          "S1_c010",
+          "S3_c03",
+          "S3_c13"
+        ],
+        "terambil": [
+          "S1_c040",
+          "S1_c069",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c02"
+        ],
+        "konsep": [
+          "Gambar",
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Warta IFN ingin memakai foto seorang mahasiswa sebagai gambar utama iklan komersial penerimaan mahasiswa baru. Foto itu termasuk karya apa, dan persetujuan apa yang diperlukan?"
+      },
+      {
+        "id": "Q30",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c069",
+          "S2_c02",
+          "S3_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c071",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S3_c02",
+          "S3_c17"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Seorang mahasiswa menggambar sebuah ilustrasi digital yang kemudian dimuat di situs web Warta IFN tanpa nama pembuatnya. Apakah gambar itu dilindungi Hak Cipta, dan apakah pemuatannya memenuhi kebijakan Warta IFN?"
+      },
+      {
+        "id": "Q31",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c069",
+          "S1_c070",
+          "S2_c02",
+          "S3_c05",
+          "S3_c17"
+        ],
+        "recall": 0.6,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [
+          "S1_c070",
+          "S3_c17"
+        ],
+        "terambil": [
+          "S1_c069",
+          "S1_c071",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c02",
+          "S3_c05"
+        ],
+        "konsep": [
+          "Gambar",
+          "KaryaTurunan"
+        ],
+        "kueri": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN?"
+      }
+    ],
+    "b02+b03": [
+      {
+        "id": "Q01",
+        "jenis": "cq",
+        "target": [
+          "S1_c069",
+          "S3_c02"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c043",
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c089",
+          "S3_c01",
+          "S3_c02",
+          "S3_c05"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Apakah gambar atau ilustrasi dilindungi sebagai Ciptaan? karya seni rupa R2"
+      },
+      {
+        "id": "Q02",
+        "jenis": "cq",
+        "target": [
+          "S1_c010",
+          "S1_c069",
+          "S3_c01",
+          "S3_c03"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c010",
+          "S1_c069",
+          "S1_c070",
+          "S1_c091",
+          "S3_c01",
+          "S3_c02",
+          "S3_c03",
+          "S3_c09"
+        ],
+        "konsep": [
+          "Potret"
+        ],
+        "kueri": "Apakah foto yang objeknya manusia termasuk Potret, dan apakah foto itu dilindungi sebagai Ciptaan? karya fotografi kelompok R1 R3 R9"
+      },
+      {
+        "id": "Q03",
+        "jenis": "cq",
+        "target": [
+          "S1_c071",
+          "S3_c04"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c091",
+          "S3_c01",
+          "S3_c02",
+          "S3_c04",
+          "S3_c05"
+        ],
+        "konsep": [],
+        "kueri": "Apakah ide, konsep, atau data dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q04",
+        "jenis": "cq",
+        "target": [
+          "S1_c069",
+          "S1_c070",
+          "S3_c01",
+          "S3_c05"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c091",
+          "S3_c01",
+          "S3_c02",
+          "S3_c04",
+          "S3_c05"
+        ],
+        "konsep": [],
+        "kueri": "Sebuah foto asli dimodifikasi menjadi karya kedua, lalu karya kedua itu diadaptasi lagi menjadi karya ketiga. Apakah karya kedua dan ketiga dilindungi sebagai Ciptaan?"
+      },
+      {
+        "id": "Q05",
+        "jenis": "cq",
+        "target": [
+          "S2_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c06",
+          "S3_c02",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Warta IFN memuat sebuah ilustrasi karya Sari dengan keterangan \"Ilustrasi: Sari\" dan sebuah foto karya Budi tanpa keterangan nama apa pun. Publikasi mana yang memenuhi kewajiban mencantumkan nama pembuat? gambar seni rupa R2"
+      },
+      {
+        "id": "Q06",
+        "jenis": "cq",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Berapa masa berlaku Lisensi internal atas foto di Warta IFN? R12 R18"
+      },
+      {
+        "id": "Q07",
+        "jenis": "cq",
+        "target": [
+          "S1_c091",
+          "S3_c09"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c010",
+          "S1_c069",
+          "S1_c090",
+          "S1_c091",
+          "S1_c095",
+          "S3_c01",
+          "S3_c03",
+          "S3_c09"
+        ],
+        "konsep": [
+          "KaryaFotografi"
+        ],
+        "kueri": "Apakah karya fotografi yang pertama kali diumumkan pada tahun 1970 masih berada dalam masa pelindungan pada tahun 2026? ciptaan dilindungi potret R1 R3 R9"
+      },
+      {
+        "id": "Q08",
+        "jenis": "cq",
+        "target": [
+          "S1_c035",
+          "S3_c16"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c034",
+          "S1_c035",
+          "S1_c079",
+          "S1_c152",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c16"
+        ],
+        "konsep": [
+          "InformasiElektronikHakCipta",
+          "Pencipta"
+        ],
+        "kueri": "Seseorang mengubah informasi elektronik Hak Cipta yang dilekatkan Pencipta pada sebuah foto. Apakah perbuatan itu pelanggaran? fotografer ilustrator R16"
+      },
+      {
+        "id": "Q09",
+        "jenis": "cq",
+        "target": [
+          "S1_c020",
+          "S1_c037",
+          "S1_c112",
+          "S3_c11",
+          "S3_c12"
+        ],
+        "recall": 0.8,
+        "hit": 1.0,
+        "aturan": 0.6666666666666666,
+        "hilang": [
+          "S1_c020"
+        ],
+        "terambil": [
+          "S1_c037",
+          "S1_c112",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c11",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "PenggunaanBerizin",
+          "Pencipta",
+          "Lisensi",
+          "PemegangHakCipta"
+        ],
+        "kueri": "Satu pengguna memakai foto dengan izin langsung dari Pencipta, dan pengguna lain memakai foto yang sama berdasarkan Lisensi dari Pemegang Hak Cipta. Apakah keduanya Penggunaan Berizin? fotografer ilustrator R11 R12 R18"
+      },
+      {
+        "id": "Q10",
+        "jenis": "cq",
+        "target": [
+          "S1_c010",
+          "S1_c024",
+          "S1_c040",
+          "S3_c03",
+          "S3_c10",
+          "S3_c13",
+          "S3_c14"
+        ],
+        "recall": 0.7142857142857143,
+        "hit": 1.0,
+        "aturan": 0.75,
+        "hilang": [
+          "S1_c010",
+          "S3_c03"
+        ],
+        "terambil": [
+          "S1_c024",
+          "S1_c040",
+          "S1_c153",
+          "S1_c157",
+          "S1_c158",
+          "S3_c10",
+          "S3_c13",
+          "S3_c14"
+        ],
+        "konsep": [
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Sebuah foto yang memuat dua orang dipakai untuk iklan komersial. Hanya satu dari dua orang itu yang memberi persetujuan. Apakah persetujuan yang diperlukan sudah terpenuhi? periklanan penggunaan R13 R10"
+      },
+      {
+        "id": "Q11",
+        "jenis": "cq",
+        "target": [
+          "S1_c074",
+          "S3_c15"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c024",
+          "S1_c032",
+          "S1_c074",
+          "S1_c075",
+          "S1_c079",
+          "S3_c07",
+          "S3_c10",
+          "S3_c15"
+        ],
+        "konsep": [
+          "Pendidikan"
+        ],
+        "kueri": "Dua penggunaan Ciptaan untuk pendidikan: yang satu mencantumkan sumber secara lengkap, yang lain tidak mencantumkan sumber. Penggunaan mana yang tidak dianggap pelanggaran? R15"
+      },
+      {
+        "id": "Q12",
+        "jenis": "cq",
+        "target": [
+          "S1_c024",
+          "S3_c10"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c024",
+          "S1_c040",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S3_c10",
+          "S3_c13",
+          "S3_c17"
+        ],
+        "konsep": [
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Warta IFN memakai sebuah foto untuk iklan produk berbayar, sedangkan seorang dosen memakai foto yang sama untuk slide kuliah tanpa tujuan komersial. Penggunaan mana yang tergolong Penggunaan Secara Komersial? periklanan R13 R10"
+      },
+      {
+        "id": "Q13",
+        "jenis": "cq",
+        "target": [
+          "S1_c065",
+          "S3_c06"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c061",
+          "S1_c064",
+          "S1_c065",
+          "S1_c112",
+          "S2_c04",
+          "S2_c05",
+          "S3_c06",
+          "S3_c12"
+        ],
+        "konsep": [
+          "Pencipta"
+        ],
+        "kueri": "Siapa Pencipta foto yang dibuat berdasarkan pesanan, kecuali diperjanjikan lain? fotografer ilustrator"
+      },
+      {
+        "id": "Q14",
+        "jenis": "cq",
+        "target": [
+          "S1_c032",
+          "S1_c065",
+          "S3_c06",
+          "S3_c07"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c032",
+          "S1_c065",
+          "S1_c112",
+          "S2_c02",
+          "S2_c04",
+          "S3_c06",
+          "S3_c07",
+          "S3_c12"
+        ],
+        "konsep": [
+          "Fotografer"
+        ],
+        "kueri": "Pihak mana yang berhak mencantumkan atau tidak mencantumkan namanya pada sebuah foto yang dibuat fotografer berdasarkan pesanan, kecuali diperjanjikan lain? pencipta R6"
+      },
+      {
+        "id": "Q15",
+        "jenis": "cq",
+        "target": [
+          "S1_c037",
+          "S3_c08"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c037",
+          "S1_c040",
+          "S1_c041",
+          "S1_c073",
+          "S1_c079",
+          "S3_c08",
+          "S3_c11",
+          "S3_c13"
+        ],
+        "konsep": [
+          "PerbuatanHakEkonomi"
+        ],
+        "kueri": "Perbuatan apa saja yang tergolong perbuatan hak ekonomi atas sebuah Ciptaan? komunikasi pengadaptasian penggandaan pengumuman R8"
+      },
+      {
+        "id": "Q16",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c071",
+          "S3_c04"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c063",
+          "S1_c069",
+          "S1_c070",
+          "S1_c071",
+          "S1_c072",
+          "S1_c079",
+          "S3_c04",
+          "S3_c05"
+        ],
+        "konsep": [],
+        "kueri": "Kalau seseorang baru punya gagasan atau konsep, apakah itu sudah menjadi Ciptaan yang dilindungi Hak Cipta?"
+      },
+      {
+        "id": "Q17",
+        "jenis": "parafrase",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Sejak lisensi internal atas sebuah foto diberikan kepada Warta IFN, berapa lama lisensi itu berlaku? R12 R18"
+      },
+      {
+        "id": "Q18",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c091",
+          "S3_c09"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c090",
+          "S1_c091",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S3_c09",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [],
+        "kueri": "Sebuah foto pertama kali dipublikasikan pada 1970. Apakah pelindungan hak ciptanya sudah habis pada 2026?"
+      },
+      {
+        "id": "Q19",
+        "jenis": "parafrase",
+        "target": [
+          "S1_c035",
+          "S3_c16"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c035",
+          "S1_c041",
+          "S1_c079",
+          "S1_c144",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c16"
+        ],
+        "konsep": [
+          "Pencipta"
+        ],
+        "kueri": "Seorang editor menghapus keterangan hak cipta elektronik yang dipasang Pencipta pada sebuah foto. Apakah itu termasuk pelanggaran? fotografer ilustrator"
+      },
+      {
+        "id": "Q20",
+        "jenis": "twist",
+        "target": [
+          "S2_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S2_c05",
+          "S2_c06",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "PublikasiMediaKampus"
+        ],
+        "kueri": "Seorang staf redaksi Warta IFN memotret kegiatan kampus sebagai bagian dari tugasnya. Warta IFN memublikasikan foto itu di situs webnya hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tersebut. Apakah publikasi itu memenuhi kebijakan Warta IFN? media R17"
+      },
+      {
+        "id": "Q21",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c065",
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S3_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Fotografer",
+          "Lisensi"
+        ],
+        "kueri": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 5 Mei 2026 tanpa menyebutkan jangka waktu dalam izinnya. Menurut kebijakan Warta IFN, apakah lisensi itu masih berlaku pada 1 Juni 2027? pencipta R6 R12 R18"
+      },
+      {
+        "id": "Q22",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c065",
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S3_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Fotografer",
+          "Lisensi"
+        ],
+        "kueri": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 10 September 2026. Sampai tanggal berapa lisensi itu berlaku menurut kebijakan Warta IFN? pencipta R6 R12 R18"
+      },
+      {
+        "id": "Q23",
+        "jenis": "twist",
+        "target": [
+          "S2_c03",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Lisensi internal atas sebuah foto diberikan kepada Warta IFN pada 15 Januari 2026. Warta IFN ingin memakai foto itu untuk publikasi pada 20 Februari 2027. Apakah lisensinya masih berlaku saat itu? R12 R18"
+      },
+      {
+        "id": "Q28",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c112",
+          "S2_c03",
+          "S2_c06",
+          "S3_c12",
+          "S3_c18"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c112",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c12",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Lisensi"
+        ],
+        "kueri": "Siapa yang dapat memberikan lisensi internal atas foto kepada Warta IFN, dan sampai tanggal berapa berlakunya lisensi yang diberikan pada 15 Juni 2026? R12 R18"
+      },
+      {
+        "id": "Q29",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c010",
+          "S1_c040",
+          "S3_c03",
+          "S3_c13"
+        ],
+        "recall": 0.5,
+        "hit": 1.0,
+        "aturan": 0.5,
+        "hilang": [
+          "S1_c010",
+          "S3_c03"
+        ],
+        "terambil": [
+          "S1_c040",
+          "S1_c069",
+          "S2_c02",
+          "S2_c03",
+          "S2_c05",
+          "S3_c02",
+          "S3_c10",
+          "S3_c13"
+        ],
+        "konsep": [
+          "Gambar",
+          "Periklanan",
+          "PenggunaanKomersial"
+        ],
+        "kueri": "Warta IFN ingin memakai foto seorang mahasiswa sebagai gambar utama iklan komersial penerimaan mahasiswa baru. Foto itu termasuk karya apa, dan persetujuan apa yang diperlukan? seni rupa periklanan penggunaan R2 R13 R10"
+      },
+      {
+        "id": "Q30",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c069",
+          "S2_c02",
+          "S3_c02",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S2_c01",
+          "S2_c02",
+          "S2_c03",
+          "S2_c04",
+          "S3_c02",
+          "S3_c17",
+          "S3_c18"
+        ],
+        "konsep": [
+          "Gambar"
+        ],
+        "kueri": "Seorang mahasiswa menggambar sebuah ilustrasi digital yang kemudian dimuat di situs web Warta IFN tanpa nama pembuatnya. Apakah gambar itu dilindungi Hak Cipta, dan apakah pemuatannya memenuhi kebijakan Warta IFN? karya seni rupa R2"
+      },
+      {
+        "id": "Q31",
+        "jenis": "multi_sumber",
+        "target": [
+          "S1_c069",
+          "S1_c070",
+          "S2_c02",
+          "S3_c05",
+          "S3_c17"
+        ],
+        "recall": 1.0,
+        "hit": 1.0,
+        "aturan": 1.0,
+        "hilang": [],
+        "terambil": [
+          "S1_c069",
+          "S1_c070",
+          "S2_c02",
+          "S2_c03",
+          "S2_c06",
+          "S3_c02",
+          "S3_c05",
+          "S3_c17"
+        ],
+        "konsep": [
+          "Gambar",
+          "KaryaTurunan"
+        ],
+        "kueri": "Seorang mahasiswa memodifikasi foto karya orang lain menjadi sebuah ilustrasi, lalu Warta IFN memublikasikannya. Apakah hasil modifikasi itu dilindungi sebagai Ciptaan, dan apa yang wajib dicantumkan Warta IFN? gambar seni rupa turunan R2 R5"
+      }
+    ]
+  }
+}
