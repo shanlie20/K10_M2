@@ -127,9 +127,23 @@ Alur penilaian:
 1. `evaluasi.py` menyimpan keluaran sistem ke `eval/hasil_evaluasi.json`.
 2. Anggota kelompok mengisi `benar_rag`, `benar_tanpa_retrieval`, `kategori_kesalahan`, dan `catatan` secara manual. Model bahasa tidak menilai jawaban.
 3. `analisis.py` menghitung akurasi per jenis untuk tiga sistem (Prolog hanya untuk cq dan parafrase) dan jumlah kesalahan RAG per kategori. Kategori yang sah: `Retrieval gagal`, `Konteks diabaikan`, `Penalaran salah`, `Halusinasi`, dan `Gagal abstain`.
-4. Hasil baseline Prolog dibaca dari `eval/hasil_prolog.json`, berupa list `[{"id": "Q01", "benar": true}, ...]` untuk Q01 sampai Q19 (kolom lain diabaikan). Kolom `benar` diisi manual oleh kelompok. `src/eval_prolog.py` membuat berkas itu dari `src/prolog/` (`kb.pl`, `abox.pl`, `baseline.pl`, `kasus.json`) dan memerlukan SWI-Prolog 9 atau lebih baru (`swipl`) di PATH.
+4. `src/eval_prolog.py` membuat `eval/hasil_prolog.json` untuk Q01 sampai Q19 dari `kb.pl`, `abox.pl`, `baseline.pl`, dan `kasus.json` di `src/prolog/`. Skrip ini memerlukan SWI-Prolog 9 atau lebih baru (`swipl`) di PATH. Anggota kelompok mengisi kolom `benar` secara manual. Hasil yang sama juga tersedia pada field `prolog` di baris CQ dan parafrase dalam `eval/hasil_evaluasi.json`, sedangkan `analisis.py` membaca nilai dari `eval/hasil_prolog.json`.
 
 `evaluasi.py` membutuhkan waktu lama karena setiap pertanyaan memanggil Qwen dua kali sekitar 1 jam 1 menit pada mesin kelompok.
+
+### Verifikasi neuro-simbolik
+
+Jalankan pemeriksaan terpisah dengan SWI-Prolog untuk membandingkan keputusan RAG pada pertanyaan klasifikasi dengan hasil `classify/2`.
+
+```bash
+python src/verifikasi.py > eval/hasil_verifikasi.json
+```
+
+Skrip membaca keluaran RAG yang sudah tersimpan dan menggunakan fakta skenario serta kueri dari `src/prolog/kasus.json`. Pemetaan di `src/prolog/verifikasi.json` menunjukkan kueri yang membuktikan keputusan `ya` atau `tidak`. Gunakan `--swipl` jika program SWI-Prolog berada di luar PATH.
+
+Pemeriksaan membandingkan awalan `Ya` atau `Tidak` yang eksplisit. Status `bertentangan` menandai dua keputusan yang berbeda. Jika Prolog tidak membuktikan satu keputusan tunggal, statusnya `prolog_tidak_konklusif`. Status verifikasi disimpan terpisah dari penilaian manual.
+
+Pada keluaran resmi, 11 soal dapat dibandingkan. Sebanyak 10 keputusan selaras dan satu bertentangan (Q18). Delapan soal CQ dan parafrase lain berada di luar cakupan keputusan biner. Rincian kueri dan solusi tercatat di `eval/hasil_verifikasi.json`.
 
 ## Struktur Repositori
 
@@ -152,9 +166,10 @@ src/
   analisis.py          tabel eksperimen dan analisis kesalahan
   uji_faithfulness.py  uji faithfulness dengan --kecualikan
   eval_prolog.py       menjalankan baseline Prolog
-  uji_model.py         membandingkan qwen3:4b dan qwen3:8b pada lima soal
+  verifikasi.py        membandingkan keputusan RAG dengan klasifikasi Prolog
+  uji_model.py         mengukur waktu RAG dan alokasi qwen3:4b atau qwen3:8b pada lima soal
   statistik_validator.py  statistik perbaikan oleh validator
-  prolog/              kb.pl, abox.pl, baseline.pl, kasus.json
+  prolog/              KB, fakta, skenario, dan pemetaan keputusan verifikasi
 data/
   sumber/              S1, S2, S3
   chunks.jsonl         korpus hasil src/korpus.py
@@ -162,8 +177,9 @@ eval/
   pertanyaan.json      pertanyaan evaluasi
   gold_chunk.json      peta Pasal dan aturan ke ID chunk
   hasil_retrieval.json recall@k
-  hasil_evaluasi.json  keluaran sistem, penilaian manual, dan faithfulness
+  hasil_evaluasi.json  keluaran RAG, Qwen tanpa retrieval, Prolog, dan faithfulness beserta nilai
   hasil_prolog.json    hasil baseline Prolog
+  hasil_verifikasi.json  hasil perbandingan keputusan RAG dan Prolog
   statistik_validator.json  statistik validator
 contoh/                contoh format chunks.jsonl dari starter kit (tidak masuk korpus)
 doc/                   laporan

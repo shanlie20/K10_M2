@@ -95,6 +95,18 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(ilustrasi_01, ciptaan_dilindungi)",
+          "solusi": [
+            "classify(ilustrasi_01,ciptaan_dilindungi)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -218,6 +230,24 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(foto_01, potret)",
+          "solusi": [
+            "classify(foto_01,potret)"
+          ]
+        },
+        {
+          "kueri": "classify(foto_01, ciptaan_dilindungi)",
+          "solusi": [
+            "classify(foto_01,ciptaan_dilindungi)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -307,6 +337,22 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": false
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(ide_01, hasil_karya_tidak_dilindungi)",
+          "solusi": [
+            "classify(ide_01,hasil_karya_tidak_dilindungi)"
+          ]
+        },
+        {
+          "kueri": "classify(ide_01, ciptaan_dilindungi)",
+          "solusi": []
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -435,6 +481,30 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [
+        [
+          "karya_asli_01",
+          "rdf_type",
+          "karya_fotografi"
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(turunan_01, ciptaan_dilindungi)",
+          "solusi": [
+            "classify(turunan_01,ciptaan_dilindungi)"
+          ]
+        },
+        {
+          "kueri": "classify(turunan_02, ciptaan_dilindungi)",
+          "solusi": [
+            "classify(turunan_02,ciptaan_dilindungi)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -554,6 +624,43 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [
+        [
+          "publikasi_sari_q05",
+          "rdf_type",
+          "publikasi_media_kampus"
+        ],
+        [
+          "publikasi_sari_q05",
+          "mencantumkan_nama",
+          "sari_q05"
+        ],
+        [
+          "sari_q05",
+          "rdf_type",
+          "ilustrator"
+        ],
+        [
+          "publikasi_budi_q05",
+          "rdf_type",
+          "publikasi_media_kampus"
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(publikasi_sari_q05, publikasi_berkredit)",
+          "solusi": [
+            "classify(publikasi_sari_q05,publikasi_berkredit)"
+          ]
+        },
+        {
+          "kueri": "classify(publikasi_budi_q05, publikasi_berkredit)",
+          "solusi": []
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -644,6 +751,35 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [
+        [
+          "lisensi_03",
+          "berlaku_untuk_ciptaan",
+          "foto_2020"
+        ],
+        [
+          "lisensi_03",
+          "diberikan_kepada",
+          "pengguna_01"
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(lisensi_03, lisensi_internal)",
+          "solusi": [
+            "classify(lisensi_03,lisensi_internal)"
+          ]
+        },
+        {
+          "kueri": "relasi(lisensi_03, masa_lisensi_bulan, Bulan)",
+          "solusi": [
+            "relasi(lisensi_03,masa_lisensi_bulan,12)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -760,6 +896,28 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [
+        [
+          "foto_1970",
+          "tahun_acuan",
+          2026
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(foto_1970, dalam_masa_pelindungan)",
+          "solusi": []
+        },
+        {
+          "kueri": "classify(foto_1970, masa_pelindungan_berakhir)",
+          "solusi": [
+            "classify(foto_1970,masa_pelindungan_berakhir)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -855,6 +1013,18 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(penggunaan_ubah, pelanggaran_hak_cipta)",
+          "solusi": [
+            "classify(penggunaan_ubah,pelanggaran_hak_cipta)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -971,6 +1141,24 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(penggunaan_langsung, penggunaan_berizin)",
+          "solusi": [
+            "classify(penggunaan_langsung,penggunaan_berizin)"
+          ]
+        },
+        {
+          "kueri": "classify(penggunaan_lisensi, penggunaan_berizin)",
+          "solusi": [
+            "classify(penggunaan_lisensi,penggunaan_berizin)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1080,6 +1268,22 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(penggunaan_iklan_kelompok, persetujuan_lengkap)",
+          "solusi": []
+        },
+        {
+          "kueri": "classify(penggunaan_iklan_kelompok, persetujuan_tidak_lengkap)",
+          "solusi": [
+            "classify(penggunaan_iklan_kelompok,persetujuan_tidak_lengkap)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1175,6 +1379,22 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(penggunaan_pendidikan_ok, bukan_pelanggaran_hak_cipta)",
+          "solusi": [
+            "classify(penggunaan_pendidikan_ok,bukan_pelanggaran_hak_cipta)"
+          ]
+        },
+        {
+          "kueri": "classify(penggunaan_pendidikan_tanpa_sumber, bukan_pelanggaran_hak_cipta)",
+          "solusi": []
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1270,6 +1490,22 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(penggunaan_komersial_01, penggunaan_komersial)",
+          "solusi": [
+            "classify(penggunaan_komersial_01,penggunaan_komersial)"
+          ]
+        },
+        {
+          "kueri": "classify(penggunaan_nonkomersial_01, penggunaan_komersial)",
+          "solusi": []
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1351,6 +1587,34 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [
+        [
+          "foto_pesanan",
+          "rdf_type",
+          "karya_fotografi"
+        ],
+        [
+          "foto_pesanan",
+          "konteks_pembuatan",
+          "pesanan"
+        ],
+        [
+          "foto_pesanan",
+          "dibuat_oleh",
+          "pembuat_01"
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(pembuat_01, pencipta_karya)",
+          "solusi": [
+            "classify(pembuat_01,pencipta_karya)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1450,6 +1714,40 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [
+        [
+          "foto_pesanan",
+          "rdf_type",
+          "karya_fotografi"
+        ],
+        [
+          "foto_pesanan",
+          "konteks_pembuatan",
+          "pesanan"
+        ],
+        [
+          "foto_pesanan",
+          "dibuat_oleh",
+          "fotografer_01"
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(fotografer_01, pencipta_karya)",
+          "solusi": [
+            "classify(fotografer_01,pencipta_karya)"
+          ]
+        },
+        {
+          "kueri": "classify(fotografer_01, berhak_mencantumkan_nama)",
+          "solusi": [
+            "classify(fotografer_01,berhak_mencantumkan_nama)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1531,6 +1829,57 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": false
+    },
+    "prolog": {
+      "fakta": [
+        [
+          "aksi_penggandaan",
+          "rdf_type",
+          "penggandaan"
+        ],
+        [
+          "aksi_pengumuman",
+          "rdf_type",
+          "pengumuman"
+        ],
+        [
+          "aksi_komunikasi",
+          "rdf_type",
+          "komunikasi"
+        ],
+        [
+          "aksi_pengadaptasian",
+          "rdf_type",
+          "pengadaptasian"
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(aksi_penggandaan, perbuatan_hak_ekonomi)",
+          "solusi": [
+            "classify(aksi_penggandaan,perbuatan_hak_ekonomi)"
+          ]
+        },
+        {
+          "kueri": "classify(aksi_pengumuman, perbuatan_hak_ekonomi)",
+          "solusi": [
+            "classify(aksi_pengumuman,perbuatan_hak_ekonomi)"
+          ]
+        },
+        {
+          "kueri": "classify(aksi_komunikasi, perbuatan_hak_ekonomi)",
+          "solusi": [
+            "classify(aksi_komunikasi,perbuatan_hak_ekonomi)"
+          ]
+        },
+        {
+          "kueri": "classify(aksi_pengadaptasian, perbuatan_hak_ekonomi)",
+          "solusi": [
+            "classify(aksi_pengadaptasian,perbuatan_hak_ekonomi)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1626,6 +1975,22 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(ide_01, hasil_karya_tidak_dilindungi)",
+          "solusi": [
+            "classify(ide_01,hasil_karya_tidak_dilindungi)"
+          ]
+        },
+        {
+          "kueri": "classify(ide_01, ciptaan_dilindungi)",
+          "solusi": []
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1723,6 +2088,35 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [
+        [
+          "lisensi_03",
+          "berlaku_untuk_ciptaan",
+          "foto_2020"
+        ],
+        [
+          "lisensi_03",
+          "diberikan_kepada",
+          "pengguna_01"
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(lisensi_03, lisensi_internal)",
+          "solusi": [
+            "classify(lisensi_03,lisensi_internal)"
+          ]
+        },
+        {
+          "kueri": "relasi(lisensi_03, masa_lisensi_bulan, Bulan)",
+          "solusi": [
+            "relasi(lisensi_03,masa_lisensi_bulan,12)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1783,7 +2177,29 @@
     "benar_rag": false,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": "Penalaran salah",
-    "catatan": "Langkah penalaran benar (50 tahun, 1970+50=2020, lebih awal dari 2026) tetapi jawaban akhir Tidak, bertentangan dengan langkah 3. Pasangan Q07 dengan polaritas pertanyaan terbalik. Tanpa retrieval benar pada kesimpulan, tapi salah menyebut UU No. 28 Tahun 1999 (aturan ketat)."
+    "catatan": "Langkah penalaran benar (50 tahun, 1970+50=2020, lebih awal dari 2026) tetapi jawaban akhir Tidak, bertentangan dengan langkah 3. Pasangan Q07 dengan polaritas pertanyaan terbalik. Tanpa retrieval benar pada kesimpulan, tapi salah menyebut UU No. 28 Tahun 1999 (aturan ketat).",
+    "prolog": {
+      "fakta": [
+        [
+          "foto_1970",
+          "tahun_acuan",
+          2026
+        ]
+      ],
+      "hasil": [
+        {
+          "kueri": "classify(foto_1970, dalam_masa_pelindungan)",
+          "solusi": []
+        },
+        {
+          "kueri": "classify(foto_1970, masa_pelindungan_berakhir)",
+          "solusi": [
+            "classify(foto_1970,masa_pelindungan_berakhir)"
+          ]
+        }
+      ],
+      "benar": true
+    }
   },
   {
     "id": "Q19",
@@ -1886,6 +2302,18 @@
       },
       "peringatan": [],
       "tetap_sama_dan_benar": true
+    },
+    "prolog": {
+      "fakta": [],
+      "hasil": [
+        {
+          "kueri": "classify(penggunaan_hilang, pelanggaran_hak_cipta)",
+          "solusi": [
+            "classify(penggunaan_hilang,pelanggaran_hak_cipta)"
+          ]
+        }
+      ],
+      "benar": true
     }
   },
   {
@@ -1936,10 +2364,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Ya, publikasi tersebut memenuhi kebijakan Warta IFN karena keterangan \"Dok. Warta IFN\" telah memenuhi standar kredit yang ditetapkan organisasi untuk foto yang diambil oleh staf internal tanpa perlu menyebutkan nama individu.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG benar karena menerapkan Pasal K1 (R17, S2_c02), yang mewajibkan pencantuman nama pembuat foto. Kredit \"Dok. Warta IFN\" saja tidak memenuhi kewajiban itu. Tanpa retrieval salah karena menganggap kredit redaksi sudah cukup tanpa nama staf yang memotret."
   },
   {
     "id": "Q21",
@@ -1996,10 +2424,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tidak, karena lisensi berlaku selama 1 tahun sesuai kebijakan Warta IFN.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG salah karena salah satu langkah menyebut selang satu bulan dari 5 Mei ke 1 Juni 2027, padahal selangnya 27 hari. Kesimpulan bahwa lisensi sudah berakhir sesuai kunci. Tanpa retrieval benar karena menyatakan lisensi sudah tidak berlaku dan menyebut masa berlaku satu tahun sesuai Pasal K2 (R18)."
   },
   {
     "id": "Q22",
@@ -2049,10 +2477,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Sampai 9 September 2027",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG benar karena menetapkan tanggal berakhir pada 10 September 2027, tepat 12 bulan sejak lisensi diberikan pada 10 September 2026 sesuai Pasal K2 (R18, S2_c03). Tanpa retrieval salah karena menyebut 9 September 2027, satu hari lebih awal dari tanggal pada kunci."
   },
   {
     "id": "Q23",
@@ -2109,10 +2537,10 @@
     },
     "peringatan_rag": [],
     "tanpa_retrieval": "Tidak.",
-    "benar_rag": null,
-    "benar_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": null
+    "catatan": "RAG benar karena menghitung bahwa lisensi berakhir pada 15 Januari 2027 sesuai Pasal K2 (R18, S2_c03), sehingga lisensi sudah tidak berlaku pada tanggal publikasi yang direncanakan, 20 Februari 2027. Tanpa retrieval benar karena jawaban \"Tidak\" sesuai inti keputusan pada kunci."
   },
   {
     "id": "Q24",
