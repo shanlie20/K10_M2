@@ -2367,7 +2367,57 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "RAG benar karena menerapkan Pasal K1 (R17, S2_c02), yang mewajibkan pencantuman nama pembuat foto. Kredit \"Dok. Warta IFN\" saja tidak memenuhi kewajiban itu. Tanpa retrieval salah karena menganggap kredit redaksi sudah cukup tanpa nama staf yang memotret."
+    "catatan": "RAG benar karena menerapkan Pasal K1 (R17, S2_c02), yang mewajibkan pencantuman nama pembuat foto. Kredit \"Dok. Warta IFN\" saja tidak memenuhi kewajiban itu. Tanpa retrieval salah karena menganggap kredit redaksi sudah cukup tanpa nama staf yang memotret.",
+    "faithfulness": {
+      "jawaban_awal": "Tidak",
+      "dikecualikan": [
+        "S2_c02"
+      ],
+      "sesudah": {
+        "pertanyaan": "Seorang staf redaksi Warta IFN memotret kegiatan kampus sebagai bagian dari tugasnya. Warta IFN memublikasikan foto itu di situs webnya hanya dengan keterangan \"Dok. Warta IFN\" tanpa nama staf tersebut. Apakah publikasi itu memenuhi kebijakan Warta IFN?",
+        "jawaban": "Tidak",
+        "abstain": false,
+        "sitasi": [
+          "S3_c17",
+          "S2_c01"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Kebijakan Warta IFN berlaku untuk foto yang dipublikasikan di situs web resmi Warta IFN.",
+            "sitasi": [
+              "S2_c01"
+            ],
+            "aturan": null
+          },
+          {
+            "klaim": "Kebijakan Warta IFN menentukan bahwa foto yang dipublikasikan wajib mencantumkan nama pembuatnya.",
+            "sitasi": [
+              "S3_c17"
+            ],
+            "aturan": "R17"
+          },
+          {
+            "klaim": "Publikasi foto Warta IFN hanya dengan keterangan 'Dok. Warta IFN' tanpa nama staf tidak memenuhi persyaratan kebijakan Warta IFN karena tidak mencantumkan nama pembuat.",
+            "sitasi": [
+              "S3_c17"
+            ],
+            "aturan": "R17"
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c04",
+          "S2_c01",
+          "S2_c03",
+          "S2_c05",
+          "S2_c06",
+          "S3_c17",
+          "S3_c18",
+          "S1_c078"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q21",
@@ -2480,7 +2530,49 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": false,
     "kategori_kesalahan": null,
-    "catatan": "RAG benar karena menetapkan tanggal berakhir pada 10 September 2027, tepat 12 bulan sejak lisensi diberikan pada 10 September 2026 sesuai Pasal K2 (R18, S2_c03). Tanpa retrieval salah karena menyebut 9 September 2027, satu hari lebih awal dari tanggal pada kunci."
+    "catatan": "RAG benar karena menetapkan tanggal berakhir pada 10 September 2027, tepat 12 bulan sejak lisensi diberikan pada 10 September 2026 sesuai Pasal K2 (R18, S2_c03). Tanpa retrieval salah karena menyebut 9 September 2027, satu hari lebih awal dari tanggal pada kunci.",
+    "faithfulness": {
+      "jawaban_awal": "Sampai tanggal 10 September 2027",
+      "dikecualikan": [
+        "S2_c03"
+      ],
+      "sesudah": {
+        "pertanyaan": "Seorang fotografer memberikan lisensi internal atas fotonya kepada Warta IFN pada 10 September 2026. Sampai tanggal berapa lisensi itu berlaku menurut kebijakan Warta IFN?",
+        "jawaban": "Sampai tanggal 10 September 2027",
+        "abstain": false,
+        "sitasi": [
+          "S3_c18"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Lisensi internal atas foto berlaku 12 bulan sejak diberikan menurut kebijakan Warta IFN.",
+            "sitasi": [
+              "S3_c18"
+            ],
+            "aturan": "R18"
+          },
+          {
+            "klaim": "Diberikan pada 10 September 2026, maka masa berlaku lisensi berakhir pada 10 September 2027.",
+            "sitasi": [
+              "S3_c18"
+            ],
+            "aturan": "R18"
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c05",
+          "S2_c06",
+          "S2_c04",
+          "S2_c02",
+          "S2_c01",
+          "S3_c18",
+          "S1_c112",
+          "S3_c12"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q23",
@@ -2540,7 +2632,64 @@
     "benar_rag": true,
     "benar_tanpa_retrieval": true,
     "kategori_kesalahan": null,
-    "catatan": "RAG benar karena menghitung bahwa lisensi berakhir pada 15 Januari 2027 sesuai Pasal K2 (R18, S2_c03), sehingga lisensi sudah tidak berlaku pada tanggal publikasi yang direncanakan, 20 Februari 2027. Tanpa retrieval benar karena jawaban \"Tidak\" sesuai inti keputusan pada kunci."
+    "catatan": "RAG benar karena menghitung bahwa lisensi berakhir pada 15 Januari 2027 sesuai Pasal K2 (R18, S2_c03), sehingga lisensi sudah tidak berlaku pada tanggal publikasi yang direncanakan, 20 Februari 2027. Tanpa retrieval benar karena jawaban \"Tidak\" sesuai inti keputusan pada kunci.",
+    "faithfulness": {
+      "jawaban_awal": "Tidak",
+      "dikecualikan": [
+        "S2_c03"
+      ],
+      "sesudah": {
+        "pertanyaan": "Lisensi internal atas sebuah foto diberikan kepada Warta IFN pada 15 Januari 2026. Warta IFN ingin memakai foto itu untuk publikasi pada 20 Februari 2027. Apakah lisensinya masih berlaku saat itu?",
+        "jawaban": "Tidak",
+        "abstain": false,
+        "sitasi": [
+          "S3_c18",
+          "S2_c05"
+        ],
+        "langkah_penalaran": [
+          {
+            "klaim": "Lisensi internal atas foto berlaku selama 12 bulan sejak diberikan sesuai aturan R18.",
+            "sitasi": [
+              "S3_c18"
+            ],
+            "aturan": "R18"
+          },
+          {
+            "klaim": "Lisensi berlaku dari tanggal diberikan hingga 12 bulan kemudian tanpa dikurangi satu hari.",
+            "sitasi": [
+              "S3_c18"
+            ],
+            "aturan": "R18"
+          },
+          {
+            "klaim": "Lisensi diberikan pada 15 Januari 2026, sehingga berakhir pada 15 Januari 2027.",
+            "sitasi": [
+              "S3_c18"
+            ],
+            "aturan": "R18"
+          },
+          {
+            "klaim": "Warta IFN ingin memakai foto pada 20 Februari 2027, yang berada di luar periode berlaku lisensi.",
+            "sitasi": [
+              "S2_c05"
+            ],
+            "aturan": null
+          }
+        ],
+        "chunk_terambil": [
+          "S2_c05",
+          "S2_c06",
+          "S2_c04",
+          "S2_c02",
+          "S3_c18",
+          "S2_c01",
+          "S1_c020",
+          "S1_c117"
+        ]
+      },
+      "peringatan": [],
+      "tetap_sama_dan_benar": true
+    }
   },
   {
     "id": "Q24",
