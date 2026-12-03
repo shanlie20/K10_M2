@@ -131,6 +131,20 @@ Alur penilaian:
 
 `evaluasi.py` membutuhkan waktu lama karena setiap pertanyaan memanggil Qwen dua kali sekitar 1 jam 1 menit pada mesin kelompok.
 
+### Verifikasi neuro-simbolik
+
+Jalankan pemeriksaan terpisah dengan SWI-Prolog untuk membandingkan keputusan RAG pada pertanyaan klasifikasi dengan hasil `classify/2`.
+
+```bash
+python src/verifikasi.py > eval/hasil_verifikasi.json
+```
+
+Skrip membaca keluaran RAG yang sudah tersimpan dan menggunakan fakta skenario serta kueri dari `src/prolog/kasus.json`. Pemetaan di `src/prolog/verifikasi.json` menunjukkan kueri yang membuktikan keputusan `ya` atau `tidak`. Gunakan `--swipl` jika program SWI-Prolog berada di luar PATH.
+
+Pemeriksaan membandingkan awalan `Ya` atau `Tidak` yang eksplisit. Status `bertentangan` menandai dua keputusan yang berbeda. Jika Prolog tidak membuktikan satu keputusan tunggal, statusnya `prolog_tidak_konklusif`. Status verifikasi disimpan terpisah dari penilaian manual.
+
+Pada keluaran resmi, 11 soal dapat dibandingkan. Sebanyak 10 keputusan selaras dan satu bertentangan (Q18). Delapan soal CQ dan parafrase lain berada di luar cakupan keputusan biner. Rincian kueri dan solusi tercatat di `eval/hasil_verifikasi.json`.
+
 ## Struktur Repositori
 
 ```
@@ -152,9 +166,10 @@ src/
   analisis.py          tabel eksperimen dan analisis kesalahan
   uji_faithfulness.py  uji faithfulness dengan --kecualikan
   eval_prolog.py       menjalankan baseline Prolog
+  verifikasi.py        membandingkan keputusan RAG dengan klasifikasi Prolog
   uji_model.py         mengukur waktu RAG dan alokasi qwen3:4b atau qwen3:8b pada lima soal
   statistik_validator.py  statistik perbaikan oleh validator
-  prolog/              kb.pl, abox.pl, baseline.pl, kasus.json
+  prolog/              KB, fakta, skenario, dan pemetaan keputusan verifikasi
 data/
   sumber/              S1, S2, S3
   chunks.jsonl         korpus hasil src/korpus.py
@@ -164,6 +179,7 @@ eval/
   hasil_retrieval.json recall@k
   hasil_evaluasi.json  keluaran RAG, Qwen tanpa retrieval, Prolog, dan faithfulness beserta nilai
   hasil_prolog.json    hasil baseline Prolog
+  hasil_verifikasi.json  hasil perbandingan keputusan RAG dan Prolog
   statistik_validator.json  statistik validator
 contoh/                contoh format chunks.jsonl dari starter kit (tidak masuk korpus)
 doc/                   laporan

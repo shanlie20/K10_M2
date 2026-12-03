@@ -1,0 +1,295 @@
+{
+  "ringkasan": {
+    "selaras": 10,
+    "di_luar_cakupan": 8,
+    "bertentangan": 1
+  },
+  "hasil": [
+    {
+      "id": "Q01",
+      "jenis": "cq",
+      "jawaban_rag": "Ya",
+      "putusan_rag": "ya",
+      "putusan_prolog": "ya",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(ilustrasi_01, ciptaan_dilindungi)",
+          "solusi": [
+            "classify(ilustrasi_01,ciptaan_dilindungi)"
+          ]
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q02",
+      "jenis": "cq",
+      "jawaban_rag": "Ya, foto yang objeknya manusia termasuk Potret dan dilindungi sebagai Ciptaan.",
+      "putusan_rag": "ya",
+      "putusan_prolog": "ya",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(foto_01, potret)",
+          "solusi": [
+            "classify(foto_01,potret)"
+          ]
+        },
+        {
+          "kueri": "classify(foto_01, ciptaan_dilindungi)",
+          "solusi": [
+            "classify(foto_01,ciptaan_dilindungi)"
+          ]
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q03",
+      "jenis": "cq",
+      "jawaban_rag": "Tidak",
+      "putusan_rag": "tidak",
+      "putusan_prolog": "tidak",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(ide_01, hasil_karya_tidak_dilindungi)",
+          "solusi": [
+            "classify(ide_01,hasil_karya_tidak_dilindungi)"
+          ]
+        },
+        {
+          "kueri": "classify(ide_01, ciptaan_dilindungi)",
+          "solusi": []
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q04",
+      "jenis": "cq",
+      "jawaban_rag": "Ya, karya kedua dan ketiga dilindungi sebagai Ciptaan.",
+      "putusan_rag": "ya",
+      "putusan_prolog": "ya",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(turunan_01, ciptaan_dilindungi)",
+          "solusi": [
+            "classify(turunan_01,ciptaan_dilindungi)"
+          ]
+        },
+        {
+          "kueri": "classify(turunan_02, ciptaan_dilindungi)",
+          "solusi": [
+            "classify(turunan_02,ciptaan_dilindungi)"
+          ]
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q05",
+      "jenis": "cq",
+      "jawaban_rag": "Ilustrasi karya Sari memenuhi kewajiban mencantumkan nama pembuat.",
+      "putusan_rag": null,
+      "putusan_prolog": null,
+      "hasil_prolog": [],
+      "status": "di_luar_cakupan"
+    },
+    {
+      "id": "Q06",
+      "jenis": "cq",
+      "jawaban_rag": "12 bulan sejak tanggal pemberian",
+      "putusan_rag": null,
+      "putusan_prolog": null,
+      "hasil_prolog": [],
+      "status": "di_luar_cakupan"
+    },
+    {
+      "id": "Q07",
+      "jenis": "cq",
+      "jawaban_rag": "Tidak",
+      "putusan_rag": "tidak",
+      "putusan_prolog": "tidak",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(foto_1970, dalam_masa_pelindungan)",
+          "solusi": []
+        },
+        {
+          "kueri": "classify(foto_1970, masa_pelindungan_berakhir)",
+          "solusi": [
+            "classify(foto_1970,masa_pelindungan_berakhir)"
+          ]
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q08",
+      "jenis": "cq",
+      "jawaban_rag": "Ya",
+      "putusan_rag": "ya",
+      "putusan_prolog": "ya",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(penggunaan_ubah, pelanggaran_hak_cipta)",
+          "solusi": [
+            "classify(penggunaan_ubah,pelanggaran_hak_cipta)"
+          ]
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q09",
+      "jenis": "cq",
+      "jawaban_rag": "Ya",
+      "putusan_rag": "ya",
+      "putusan_prolog": "ya",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(penggunaan_langsung, penggunaan_berizin)",
+          "solusi": [
+            "classify(penggunaan_langsung,penggunaan_berizin)"
+          ]
+        },
+        {
+          "kueri": "classify(penggunaan_lisensi, penggunaan_berizin)",
+          "solusi": [
+            "classify(penggunaan_lisensi,penggunaan_berizin)"
+          ]
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q10",
+      "jenis": "cq",
+      "jawaban_rag": "Tidak",
+      "putusan_rag": "tidak",
+      "putusan_prolog": "tidak",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(penggunaan_iklan_kelompok, persetujuan_lengkap)",
+          "solusi": []
+        },
+        {
+          "kueri": "classify(penggunaan_iklan_kelompok, persetujuan_tidak_lengkap)",
+          "solusi": [
+            "classify(penggunaan_iklan_kelompok,persetujuan_tidak_lengkap)"
+          ]
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q11",
+      "jenis": "cq",
+      "jawaban_rag": "Penggunaan Ciptaan untuk pendidikan yang mencantumkan sumber secara lengkap tidak dianggap pelanggaran.",
+      "putusan_rag": null,
+      "putusan_prolog": null,
+      "hasil_prolog": [],
+      "status": "di_luar_cakupan"
+    },
+    {
+      "id": "Q12",
+      "jenis": "cq",
+      "jawaban_rag": "Penggunaan foto oleh Warta IFN untuk iklan produk berbayar tergolong Penggunaan Secara Komersial.",
+      "putusan_rag": null,
+      "putusan_prolog": null,
+      "hasil_prolog": [],
+      "status": "di_luar_cakupan"
+    },
+    {
+      "id": "Q13",
+      "jenis": "cq",
+      "jawaban_rag": "Pihak yang membuat foto tersebut",
+      "putusan_rag": null,
+      "putusan_prolog": null,
+      "hasil_prolog": [],
+      "status": "di_luar_cakupan"
+    },
+    {
+      "id": "Q14",
+      "jenis": "cq",
+      "jawaban_rag": "Pencipta",
+      "putusan_rag": null,
+      "putusan_prolog": null,
+      "hasil_prolog": [],
+      "status": "di_luar_cakupan"
+    },
+    {
+      "id": "Q15",
+      "jenis": "cq",
+      "jawaban_rag": "Perbuatan hak ekonomi atas Ciptaan meliputi penerbitan, penggandaan, penerjemahan, pengadaptasian, pengaransemenan, pentransformasian, pendistribusian, pertunjukan, pengumuman, komunikasi, dan penyewaan Ciptaan.",
+      "putusan_rag": null,
+      "putusan_prolog": null,
+      "hasil_prolog": [],
+      "status": "di_luar_cakupan"
+    },
+    {
+      "id": "Q16",
+      "jenis": "parafrase",
+      "jawaban_rag": "Tidak, gagasan atau konsep yang belum diwujudkan dalam bentuk nyata tidak dilindungi Hak Cipta.",
+      "putusan_rag": "tidak",
+      "putusan_prolog": "tidak",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(ide_01, hasil_karya_tidak_dilindungi)",
+          "solusi": [
+            "classify(ide_01,hasil_karya_tidak_dilindungi)"
+          ]
+        },
+        {
+          "kueri": "classify(ide_01, ciptaan_dilindungi)",
+          "solusi": []
+        }
+      ],
+      "status": "selaras"
+    },
+    {
+      "id": "Q17",
+      "jenis": "parafrase",
+      "jawaban_rag": "12 bulan",
+      "putusan_rag": null,
+      "putusan_prolog": null,
+      "hasil_prolog": [],
+      "status": "di_luar_cakupan"
+    },
+    {
+      "id": "Q18",
+      "jenis": "parafrase",
+      "jawaban_rag": "Tidak",
+      "putusan_rag": "tidak",
+      "putusan_prolog": "ya",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(foto_1970, dalam_masa_pelindungan)",
+          "solusi": []
+        },
+        {
+          "kueri": "classify(foto_1970, masa_pelindungan_berakhir)",
+          "solusi": [
+            "classify(foto_1970,masa_pelindungan_berakhir)"
+          ]
+        }
+      ],
+      "status": "bertentangan"
+    },
+    {
+      "id": "Q19",
+      "jenis": "parafrase",
+      "jawaban_rag": "Ya",
+      "putusan_rag": "ya",
+      "putusan_prolog": "ya",
+      "hasil_prolog": [
+        {
+          "kueri": "classify(penggunaan_hilang, pelanggaran_hak_cipta)",
+          "solusi": [
+            "classify(penggunaan_hilang,pelanggaran_hak_cipta)"
+          ]
+        }
+      ],
+      "status": "selaras"
+    }
+  ]
+}
