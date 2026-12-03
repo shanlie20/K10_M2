@@ -37,10 +37,8 @@
     }
   ],
   "kesalahan_rag": {
-    "Penalaran salah": 1,
+    "Penalaran salah": 2,
     "Retrieval gagal": 1
   },
-  "peringatan": [
-    "jawaban salah tanpa kategori: Q21"
-  ]
+  "peringatan": []
 }

@@ -2476,7 +2476,7 @@
     "tanpa_retrieval": "Tidak, karena lisensi berlaku selama 1 tahun sesuai kebijakan Warta IFN.",
     "benar_rag": false,
     "benar_tanpa_retrieval": true,
-    "kategori_kesalahan": null,
+    "kategori_kesalahan": "Penalaran salah",
     "catatan": "RAG salah karena salah satu langkah menyebut selang satu bulan dari 5 Mei ke 1 Juni 2027, padahal selangnya 27 hari. Kesimpulan bahwa lisensi sudah berakhir sesuai kunci. Tanpa retrieval benar karena menyatakan lisensi sudah tidak berlaku dan menyebut masa berlaku satu tahun sesuai Pasal K2 (R18)."
   },
   {
