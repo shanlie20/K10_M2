@@ -1,0 +1,49 @@
+{
+  "Q01": {
+    "ya": ["classify(ilustrasi_01, ciptaan_dilindungi)"]
+  },
+  "Q02": {
+    "ya": [
+      "classify(foto_01, potret)",
+      "classify(foto_01, ciptaan_dilindungi)"
+    ]
+  },
+  "Q03": {
+    "ya": ["classify(ide_01, ciptaan_dilindungi)"],
+    "tidak": ["classify(ide_01, hasil_karya_tidak_dilindungi)"]
+  },
+  "Q04": {
+    "ya": [
+      "classify(turunan_01, ciptaan_dilindungi)",
+      "classify(turunan_02, ciptaan_dilindungi)"
+    ]
+  },
+  "Q07": {
+    "ya": ["classify(foto_1970, dalam_masa_pelindungan)"],
+    "tidak": ["classify(foto_1970, masa_pelindungan_berakhir)"]
+  },
+  "Q08": {
+    "ya": ["classify(penggunaan_ubah, pelanggaran_hak_cipta)"]
+  },
+  "Q09": {
+    "ya": [
+      "classify(penggunaan_langsung, penggunaan_berizin)",
+      "classify(penggunaan_lisensi, penggunaan_berizin)"
+    ]
+  },
+  "Q10": {
+    "ya": ["classify(penggunaan_iklan_kelompok, persetujuan_lengkap)"],
+    "tidak": ["classify(penggunaan_iklan_kelompok, persetujuan_tidak_lengkap)"]
+  },
+  "Q16": {
+    "ya": ["classify(ide_01, ciptaan_dilindungi)"],
+    "tidak": ["classify(ide_01, hasil_karya_tidak_dilindungi)"]
+  },
+  "Q18": {
+    "ya": ["classify(foto_1970, masa_pelindungan_berakhir)"],
+    "tidak": ["classify(foto_1970, dalam_masa_pelindungan)"]
+  },
+  "Q19": {
+    "ya": ["classify(penggunaan_hilang, pelanggaran_hak_cipta)"]
+  }
+}
