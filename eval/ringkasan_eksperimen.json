@@ -18,28 +18,29 @@
       "jenis": "twist",
       "jumlah": 4,
       "prolog": "Tidak diuji",
-      "qwen_tanpa_retrieval": "0/0 (4 belum dinilai)",
-      "rag": "0/0 (4 belum dinilai)"
+      "qwen_tanpa_retrieval": "2/4",
+      "rag": "3/4"
     },
     {
       "jenis": "tak_terjawab",
       "jumlah": 4,
       "prolog": "Tidak diuji",
-      "qwen_tanpa_retrieval": "0/0 (4 belum dinilai)",
-      "rag": "0/0 (4 belum dinilai)"
+      "qwen_tanpa_retrieval": "0/4",
+      "rag": "4/4"
     },
     {
       "jenis": "multi_sumber",
       "jumlah": 4,
       "prolog": "Tidak diuji",
-      "qwen_tanpa_retrieval": "0/0 (4 belum dinilai)",
-      "rag": "0/0 (4 belum dinilai)"
+      "qwen_tanpa_retrieval": "2/4",
+      "rag": "3/4"
     }
   ],
   "kesalahan_rag": {
-    "Penalaran salah": 1
+    "Penalaran salah": 1,
+    "Retrieval gagal": 1
   },
   "peringatan": [
-    "benar_rag belum diisi: Q20, Q21, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29, Q30, Q31"
+    "jawaban salah tanpa kategori: Q21"
   ]
 }
