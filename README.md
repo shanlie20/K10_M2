@@ -79,6 +79,12 @@ Hasil pada 27 pertanyaan yang punya chunk target (`python src/eval_retrieval.py`
    python src/ask.py "Apa itu ontologi?" --tanpa-retrieval
    ```
 
+5. Hanya untuk fitur bonus B02 dan B03, pasang dependensi tambahan:
+
+   ```bash
+   pip install -r src/bonus/requirements_bonus.txt
+   ```
+
 ## Menjalankan
 
 ```bash
@@ -104,7 +110,7 @@ Format keluaran:
   "chunk_terambil": ["S3_c18", "S2_c03"]
 }
 ```
-Fitur bonus (antarmuka percakapan dengan sitasi yang bisa dibuka dan rantai penalaran): `python src/ui.py`, lalu buka http://127.0.0.1:8000 di browser. Antarmuka ini memakai fungsi `jalankan` dari `ask.py`, jadi keluarannya sama dengan command line.
+Fitur bonus antarmuka percakapan (sitasi yang bisa dibuka dan rantai penalaran): `python src/ui.py`, lalu buka http://127.0.0.1:8000 di browser. Antarmuka ini memakai fungsi `jalankan` dari `ask.py`, jadi keluarannya sama dengan command line. Fitur bonus lain dijelaskan pada bagian Bonus di bawah.
 
 ## Evaluasi
 
@@ -131,6 +137,8 @@ Alur penilaian:
 
 `evaluasi.py` membutuhkan waktu lama karena setiap pertanyaan memanggil Qwen dua kali sekitar 1 jam 1 menit pada mesin kelompok.
 
+Hasil resmi: RAG menjawab benar 28 dari 31 pertanyaan dan Qwen tanpa retrieval 17 dari 31. Tiga jawaban RAG yang salah adalah Q18 dan Q21 (Penalaran salah) serta Q30 (Retrieval gagal). Q21 dinilai salah karena satu langkah penalaran memuat hitungan selang yang keliru, walaupun jawaban akhirnya sesuai kunci. Kriteria ini dijelaskan di laporan.
+
 ### Verifikasi neuro-simbolik
 
 Jalankan pemeriksaan terpisah dengan SWI-Prolog untuk membandingkan keputusan RAG pada pertanyaan klasifikasi dengan hasil `classify/2`.
@@ -144,6 +152,34 @@ Skrip membaca keluaran RAG yang sudah tersimpan dan menggunakan fakta skenario s
 Pemeriksaan membandingkan awalan `Ya` atau `Tidak` yang eksplisit. Status `bertentangan` menandai dua keputusan yang berbeda. Jika Prolog tidak membuktikan satu keputusan tunggal, statusnya `prolog_tidak_konklusif`. Status verifikasi disimpan terpisah dari penilaian manual.
 
 Pada keluaran resmi, 11 soal dapat dibandingkan. Sebanyak 10 keputusan selaras dan satu bertentangan (Q18). Delapan soal CQ dan parafrase lain berada di luar cakupan keputusan biner. Rincian kueri dan solusi tercatat di `eval/hasil_verifikasi.json`.
+
+## Bonus Perluasan Kueri Ontologi dan Graf Pengetahuan
+
+B02 dan B03 bersifat opsional dan mati secara bawaan. Kodenya berada di `src/bonus/` dan tidak mengubah `rag.py`, `generasi.py`, `validator.py`, maupun `ask.py`, sehingga hasil evaluasi resmi di atas tidak berubah.
+
+- **B02, perluasan kueri dengan ontologi** (`src/bonus/ekspansi.py`). Ontologi Milestone 1 (`src/bonus/data/K10_M1P1_ontologi.owl`) dibaca dengan rdflib. Konsep dikenali dari nama kelas di pertanyaan dan dari tabel alias yang ditulis kelompok. Kueri retrieval ditambah kata dari kelas, superkelas, dan subkelas, serta paling banyak tiga ID aturan dari komentar kelas. Pertanyaan asli tetap dikirim ke Qwen.
+- **B03, graf pengetahuan ringan** (`src/bonus/graf.py`). Graf networkx dibangun di memori dari korpus dan ontologi, tanpa Neo4j. Isinya 18 simpul aturan, 193 simpul chunk, 38 simpul konsep, dan 86 sisi. Graf menambah retrieval vektor dan tidak menggantikannya. Sampai dua chunk berperingkat terendah yang tidak terkait diganti chunk tetangga aturan, dan jumlah akhir tetap 8.
+
+```bash
+python src/bonus/ask_bonus.py "pertanyaan"                  # sama dengan src/ask.py
+python src/bonus/ask_bonus.py "pertanyaan" --b02
+python src/bonus/ask_bonus.py "pertanyaan" --b03
+python src/bonus/ask_bonus.py "pertanyaan" --b02 --b03
+python src/bonus/eval_bonus.py                              # tambahkan --tanpa-embedding bila Ollama tidak aktif
+```
+
+Keluaran JSON sama dengan `src/ask.py`. Rincian bonus dicetak ke stderr sebagai baris `[BONUS]`. `eval_bonus.py` hanya menulis `eval/bonus/hasil_retrieval_bonus.json`.
+
+Hasil retrieval pada 27 pertanyaan yang punya chunk target, dengan k = 8 dan bobot embedding 0.2:
+
+| Varian | Recall | Hit@8 | Recall aturan | Recall multi_sumber |
+| --- | --- | --- | --- | --- |
+| Dasar | 0.879 | 1.000 | 0.944 | 0.488 |
+| B02 | 0.901 | 1.000 | 0.960 | 0.600 |
+| B03 | 0.939 | 1.000 | 0.960 | 0.713 |
+| B02 dan B03 | 0.963 | 1.000 | 0.960 | 0.875 |
+
+Keterbatasan. Pengukuran hanya mencakup retrieval, dan akurasi jawaban dengan bonus belum diukur. Chunk target dan sisi graf berasal dari teks Sumber yang sama pada daftar aturan S3, sehingga pengukuran B03 menguntungkan. Tabel alias B02 ditulis tangan dan set pertanyaannya sama dengan set perancangan. Kombinasi B02 dan B03 membuat Q25 (tak_terjawab) tidak lagi abstain.
 
 ## Struktur Repositori
 
@@ -170,6 +206,7 @@ src/
   uji_model.py         mengukur waktu RAG dan alokasi qwen3:4b atau qwen3:8b pada lima soal
   statistik_validator.py  statistik perbaikan oleh validator
   prolog/              KB, fakta, skenario, dan pemetaan keputusan verifikasi
+  bonus/               bonus B02 dan B03 (ekspansi.py, graf.py, ask_bonus.py, eval_bonus.py, requirements_bonus.txt, data/)
 data/
   sumber/              S1, S2, S3
   chunks.jsonl         korpus hasil src/korpus.py
@@ -181,6 +218,7 @@ eval/
   hasil_prolog.json    hasil baseline Prolog
   hasil_verifikasi.json  hasil perbandingan keputusan RAG dan Prolog
   statistik_validator.json  statistik validator
+  bonus/               keluaran bonus (hasil_retrieval_bonus.json)
 contoh/                contoh format chunks.jsonl dari starter kit (tidak masuk korpus)
 doc/                   laporan
 ```
