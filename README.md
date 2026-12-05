@@ -11,7 +11,7 @@ Sistem tanya jawab untuk domain hak cipta foto dan ilustrasi. Sistem mengambil c
 | Anggota | Shannon Aurellius Anastasya Lie (13523019), Muh. Rusmin Nurwadin (13523068), Jonathan Kenan Budianto (13523139) |
 | Model Qwen | `qwen3:4b` lewat Ollama, `temperature` 0 |
 | Model embedding | `nomic-embed-text` lewat Ollama |
-| Tautan video | [ISI: tautan Google Drive, akses untuk `wigaandini`] |
+| Tautan video | [Video penjelasan di Google Drive](https://drive.google.com/file/d/1w4fxuRFXJGYUU7WSTBhyZW_5Lvabawkp/view?usp=sharing) |
 | Laporan | `doc/K10_M2_Laporan.pdf` |
 
 ## Ringkasan Sistem
